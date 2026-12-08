@@ -178,20 +178,38 @@ export const BlogPostPage: React.FC = () => {
                     </ul>
                   )}
 
-                  {sec.whatsappCta && (
-                    <div className="pt-2">
-                      <a
-                        href={buildWhatsAppUrl(
-                          config.whatsapp.rawNumber,
-                          sec.whatsappCta.message || post.whatsappCustomMessage
-                        )}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shadow-md shadow-emerald-600/20 transition-all active:scale-[0.98]"
-                      >
-                        <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                        <span>{sec.whatsappCta.label}</span>
-                      </a>
+                  {sec.closingParagraphs &&
+                    sec.closingParagraphs.map((cp, cpIdx) => (
+                      <p key={cpIdx} className="text-base text-slate-700 leading-relaxed">
+                        {cp}
+                      </p>
+                    ))}
+
+                  {(sec.primaryLinkCta || sec.whatsappCta) && (
+                    <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
+                      {sec.primaryLinkCta && (
+                        <Link
+                          to={sec.primaryLinkCta.url}
+                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl shadow-md shadow-orange-500/20 transition-all active:scale-[0.98]"
+                        >
+                          <span>{sec.primaryLinkCta.label}</span>
+                          <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                        </Link>
+                      )}
+                      {sec.whatsappCta && (
+                        <a
+                          href={buildWhatsAppUrl(
+                            config.whatsapp.rawNumber,
+                            sec.whatsappCta.message || post.whatsappCustomMessage
+                          )}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shadow-md shadow-emerald-600/20 transition-all active:scale-[0.98]"
+                        >
+                          <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                          <span>{sec.whatsappCta.label}</span>
+                        </a>
+                      )}
                     </div>
                   )}
 
