@@ -51,12 +51,18 @@
   </url>
   <url>
     <loc>https://www.unitvportal.com.br/blog</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Artigos Estratégicos do Blog (Cauda Longa SEO - Mais recentes primeiro) -->
+  <url>
+    <loc>https://www.unitvportal.com.br/blog/unitv-preco-planos-e-como-contratar</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://www.unitvportal.com.br/blog/como-comprar-recarga-unitv-16-digitos</loc>
     <lastmod>2026-12-09</lastmod>

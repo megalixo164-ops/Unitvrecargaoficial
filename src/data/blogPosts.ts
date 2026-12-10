@@ -2108,12 +2108,156 @@ export const BLOG_POSTS: BlogPost[] = [
     whatsappCustomMessage:
       'Olá! Li o guia sobre como comprar recarga Unitv com código de 16 dígitos e gostaria de consultar os valores.',
     relatedSlugs: [
+      'unitv-preco-planos-e-como-contratar',
       'recarga-unitv-como-comprar-e-ativar',
       'onde-comprar-recarga-unitv-com-seguranca',
-      'como-ativar-unitv',
+    ],
+  },
+  {
+    id: '22',
+    slug: 'unitv-preco-planos-e-como-contratar',
+    title: 'Unitv: preço, planos e como contratar? Veja tudo antes de comprar',
+    seoTitle: 'Unitv: Preço, Planos e Como Contratar? Guia Completo',
+    metaDescription:
+      'Confira os preços e planos da Unitv (Mensal R$ 29,90 ao Anual), veja como contratar via WhatsApp, formas de pagamento e o teste grátis de 3 dias.',
+    category: 'Planos e Ativação',
+    publishedAt: '2026-12-10',
+    updatedAt: '2026-12-10',
+    readingTime: '6 min de leitura',
+    excerpt:
+      'Está pensando em assinar ou renovar a Unitv? Veja todos os planos disponíveis, os preços atualizados do Mensal ao Anual, o que conferir antes de comprar e como contratar pelo WhatsApp.',
+    coverImage: '/assets/aistudio/Unitv__Pre_os__Planos_e_Contrata__o_e496105f.png',
+    coverAlt:
+      'Unitv: Preço, Planos e Como Contratar? Veja tudo antes de comprar — Planos flexíveis, melhor custo-benefício, qualidade e estabilidade',
+    visualTheme: 'orange',
+    iconType: 'key',
+    sections: [
+      {
+        id: 'introducao-unitv-preco-planos-contratar',
+        heading: 'Tudo o que você precisa saber antes de contratar a Unitv',
+        paragraphs: [
+          'Quem pesquisa por Unitv preço, planos e como contratar geralmente quer duas respostas diretas: quanto custa cada período de assinatura e como funciona a ativação sem correr riscos ou cair em cobranças inesperadas.',
+          'Neste guia completo, reunimos os valores oficiais dos planos pré-pagos da Unitv, o que verificar no seu aparelho antes da compra e o passo a passo para contratar com atendimento humano pelo WhatsApp.',
+        ],
+        primaryLinkCta: {
+          label: 'VER TABELA DE PLANOS E VALORES',
+          url: '/planos',
+        },
+        whatsappCta: {
+          label: 'SOLICITAR ATENDIMENTO PELO WHATSAPP',
+          message: 'Olá! Li o artigo sobre preço e planos da Unitv e gostaria de atendimento para contratar.',
+        },
+      },
+      {
+        id: 'quais-sao-os-planos-e-precos-da-unitv',
+        heading: 'Quais são os planos e preços da Unitv?',
+        paragraphs: [
+          'A Unitv trabalha no modelo pré-pago sem fidelidade e sem cobrança automática no cartão. Você escolhe a duração que prefere e paga apenas pelo período selecionado:',
+        ],
+        bullets: [
+          'Plano Mensal (30 dias) — R$ 29,90: opção flexível mês a mês para quem quer experimentar sem compromisso de longo prazo.',
+          'Plano Trimestral (90 dias) — R$ 79,90 (equivalente a R$ 26,63/mês): ótimo equilíbrio entre economia e praticidade por 3 meses.',
+          'Plano Semestral (180 dias) — R$ 159,90 (equivalente a R$ 26,65/mês): comodidade de meio ano sem precisar renovar todo mês.',
+          'Plano Anual (365 dias) — R$ 289,90 (equivalente a R$ 24,15/mês): o menor valor mensal e melhor custo-benefício para uso contínuo.',
+        ],
+        closingParagraphs: [
+          'Todos os planos dão acesso completo à plataforma Unitv, código de recarga de 16 dígitos ou ativação direta e suporte passo a passo via WhatsApp.',
+        ],
+        internalLink: {
+          text: 'Confira também o comparativo: Qual o melhor plano UniTV para o seu perfil?',
+          url: '/blog/qual-o-melhor-plano-unitv',
+        },
+      },
+      {
+        id: 'o-que-conferir-antes-de-comprar',
+        heading: 'O que conferir antes de comprar sua assinatura Unitv?',
+        paragraphs: [
+          'Antes de fechar o pedido, vale confirmar quatro pontos simples para garantir uma ótima experiência na sua casa:',
+        ],
+        bullets: [
+          'Compatibilidade do aparelho: o aplicativo Unitv roda nativamente em Smart TVs Android TV / Google TV, TV Box Android, Amazon Fire TV Stick e celulares/tablets Android.',
+          'TVs Samsung, LG ou Roku: como utilizam sistemas fechados (Tizen, WebOS ou Roku OS), basta conectar um Fire TV Stick ou TV Box Android na entrada HDMI para usar a Unitv normalmente.',
+          'Velocidade da internet: recomenda-se conexão estável a partir de 15 Mbps para HD/Full HD e 30 Mbps ou mais para conteúdos 4K (de preferência via cabo Ethernet ou Wi-Fi 5GHz).',
+          'Teste grátis de 3 dias para novos usuários: se é o seu primeiro acesso no dispositivo, você pode pedir 72 horas gratuitas no WhatsApp antes mesmo de pagar qualquer plano.',
+        ],
+        internalLink: {
+          text: 'Verifique se a sua TV é compatível na página de Dispositivos Compatíveis',
+          url: '/dispositivos-compativeis',
+        },
+      },
+      {
+        id: 'como-contratar-a-unitv-passo-a-passo',
+        heading: 'Como contratar a Unitv pelo WhatsApp passo a passo',
+        paragraphs: [
+          'Contratar ou renovar sua Unitv pelo nosso portal leva apenas alguns minutos e conta com acompanhamento do início ao fim:',
+        ],
+        bullets: [
+          '1. Escolha o plano desejado (Mensal, Trimestral, Semestral ou Anual) ou solicite o teste grátis de 3 dias se for novo usuário.',
+          '2. Clique no botão de WhatsApp e informe qual é o seu dispositivo (Smart TV Android, TV Box, Fire Stick ou celular Android).',
+          '3. Caso ainda não tenha o app instalado, nossa equipe envia o código do Downloader ou o link atualizado para instalação rápida.',
+          '4. Escolha a forma de pagamento (Pix com confirmação imediata ou link seguro no cartão de crédito).',
+          '5. Receba seu código de recarga de 16 dígitos e ative em Perfil > Código de Recarga no aplicativo.',
+        ],
+        closingParagraphs: [
+          'Dica de segurança: após ativar, vincule um e-mail e senha na aba Perfil do aplicativo para proteger seus dias contratados na nuvem e garantir renovações cumulativas no futuro.',
+        ],
+      },
+      {
+        id: 'escolher-plano-com-atendimento-seguro',
+        heading: 'Pronto para escolher seu plano Unitv com suporte garantido?',
+        paragraphs: [
+          'Agora que você já conhece os preços, os períodos disponíveis e o que observar antes de comprar, fale diretamente com nossa equipe para tirar qualquer dúvida e ativar seu acesso com segurança.',
+        ],
+        primaryLinkCta: {
+          label: 'VER TODOS OS PLANOS UNITV',
+          url: '/planos',
+        },
+        whatsappCta: {
+          label: 'CONTRATAR OU TESTAR PELO WHATSAPP',
+          message: 'Olá! Vi os preços e planos da Unitv no blog e quero contratar ou pedir o teste grátis.',
+        },
+      },
+    ],
+    faqSnippet: [
+      {
+        question: 'Qual é o preço mais barato para assinar a Unitv?',
+        answer:
+          'O plano avulso de menor desembolso inicial é o Mensal (30 dias) por R$ 29,90. Já no custo mensal equivalente, o mais econômico é o Plano Anual (365 dias) por R$ 289,90, que equivale a R$ 24,15 por mês.',
+      },
+      {
+        question: 'Tem diferença de canais ou recursos entre o plano Mensal e o Anual?',
+        answer:
+          'Não. Todos os planos (Mensal, Trimestral, Semestral e Anual) oferecem acesso completo à plataforma Unitv; muda apenas a quantidade de dias contratados e o desconto progressivo.',
+      },
+      {
+        question: 'Posso testar a Unitv grátis antes de contratar um plano?',
+        answer:
+          'Sim. Novos usuários e aparelhos em primeiro acesso podem solicitar 3 dias de Teste Grátis (72 horas) pelo WhatsApp, sem cartão de crédito e sem compromisso.',
+      },
+      {
+        question: 'Quais formas de pagamento são aceitas na contratação?',
+        answer:
+          'Você pode pagar via Pix com envio rápido do código após confirmação ou consultar condições no cartão de crédito pelo WhatsApp.',
+      },
+      {
+        question: 'Os planos têm fidelidade ou renovação automática no cartão?',
+        answer:
+          'Não. A Unitv funciona no sistema pré-pago: você paga apenas pelo período escolhido e decide quando quer renovar novamente.',
+      },
+    ],
+    ctaTitle: 'Quer contratar seu plano Unitv ou pedir 3 dias grátis?',
+    ctaDescription:
+      'Chame nossa equipe no WhatsApp para confirmar seu aparelho, receber o instalador oficial e ativar seu acesso.',
+    whatsappCustomMessage:
+      'Olá! Li o guia Unitv: preço, planos e como contratar e gostaria de atendimento no WhatsApp.',
+    relatedSlugs: [
+      'qual-o-melhor-plano-unitv',
+      'como-comprar-recarga-unitv-16-digitos',
+      'recarga-unitv-como-comprar-e-ativar',
     ],
   },
 ];
+
 
 
 
