@@ -115,9 +115,9 @@ export const BlogPostPage: React.FC = () => {
       {/* Main Article Body + Sidebar */}
       <section className="py-12 lg:py-16 bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Article Content (8 cols) */}
-            <article className="lg:col-span-8 space-y-10">
+            <article className="min-w-0 lg:col-span-8 space-y-10">
               {/* Featured Article Cover Image */}
               <figure className="rounded-2xl overflow-hidden border border-slate-200 bg-slate-950 shadow-sm">
                 <div className="aspect-video w-full relative overflow-hidden">
@@ -190,7 +190,7 @@ export const BlogPostPage: React.FC = () => {
                       {sec.primaryLinkCta && (
                         <Link
                           to={sec.primaryLinkCta.url}
-                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl shadow-md shadow-orange-500/20 transition-all active:scale-[0.98]"
+                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl shadow-md shadow-orange-500/20 transition-all active:scale-[0.98] text-center"
                         >
                           <span>{sec.primaryLinkCta.label}</span>
                           <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -204,7 +204,7 @@ export const BlogPostPage: React.FC = () => {
                           )}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shadow-md shadow-emerald-600/20 transition-all active:scale-[0.98]"
+                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shadow-md shadow-emerald-600/20 transition-all active:scale-[0.98] text-center"
                         >
                           <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                           <span>{sec.whatsappCta.label}</span>
@@ -248,22 +248,22 @@ export const BlogPostPage: React.FC = () => {
               <div className="bg-slate-950 text-white rounded-2xl p-6 sm:p-8 space-y-4">
                 <h2 className="text-xl sm:text-2xl font-display font-bold">{post.ctaTitle}</h2>
                 <p className="text-sm text-slate-300 leading-relaxed">{post.ctaDescription}</p>
-                <div className="pt-2 flex flex-wrap items-center gap-3">
+                <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
                   <a
                     href={buildWhatsAppUrl(config.whatsapp.rawNumber, post.whatsappCustomMessage)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors text-center"
                   >
                     <MessageCircle className="w-4 h-4 shrink-0" />
                     <span>Falar no WhatsApp Agora</span>
                   </a>
                   <Link
                     to="/planos"
-                    className="inline-flex items-center gap-1.5 px-4 py-3 text-sm font-semibold text-white bg-slate-800 hover:bg-slate-700 rounded-xl transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-3 text-sm font-semibold text-white bg-slate-800 hover:bg-slate-700 rounded-xl transition-colors text-center"
                   >
                     <span>Conferir Planos e Preços</span>
-                    <ArrowRight className="w-4 h-4" />
+                    <ArrowRight className="w-4 h-4 shrink-0" />
                   </Link>
                 </div>
               </div>
@@ -280,7 +280,7 @@ export const BlogPostPage: React.FC = () => {
             </article>
 
             {/* Sidebar: Table of Contents & Strategic Internal Links (4 cols) */}
-            <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+            <aside className="min-w-0 lg:col-span-4 space-y-6 lg:sticky lg:top-24">
               {/* Table of Contents */}
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
                 <div className="text-xs font-bold uppercase tracking-wider text-slate-500">

@@ -36,7 +36,7 @@ export const CookieConsent: React.FC = () => {
     <div
       role="region"
       aria-label="Aviso de Privacidade e Cookies (LGPD)"
-      className="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-md z-40 bg-slate-900 text-slate-100 border border-slate-700 rounded-xl p-4 shadow-xl"
+      className="fixed bottom-20 md:bottom-5 left-4 right-4 sm:right-auto sm:max-w-md z-40 bg-slate-900 text-slate-100 border border-slate-700 rounded-xl p-4 shadow-xl"
     >
       <p className="text-xs text-slate-300 leading-relaxed mb-3">
         Utilizamos cookies essenciais e analíticos para melhorar sua experiência de navegação, de acordo com a Lei

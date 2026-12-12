@@ -19,7 +19,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, dark = false })
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
           return (
-            <li key={item.path} className="flex items-center gap-1.5">
+            <li key={item.path} className="flex items-center gap-1.5 min-w-0 max-w-full">
               {index > 0 && (
                 <ChevronRight
                   className={`w-3.5 h-3.5 shrink-0 ${dark ? 'text-slate-600' : 'text-slate-400'}`}
@@ -28,7 +28,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, dark = false })
               )}
               {isLast ? (
                 <span
-                  className={`font-medium ${dark ? 'text-slate-200' : 'text-slate-800'}`}
+                  className={`font-medium min-w-0 break-words ${dark ? 'text-slate-200' : 'text-slate-800'}`}
                   aria-current="page"
                 >
                   {item.name}
@@ -36,7 +36,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, dark = false })
               ) : (
                 <Link
                   to={item.path}
-                  className={`transition-colors ${
+                  className={`transition-colors shrink-0 ${
                     dark ? 'hover:text-white' : 'hover:text-slate-900'
                   }`}
                 >

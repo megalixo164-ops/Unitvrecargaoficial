@@ -81,28 +81,28 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
 
           {/* Quantitative Proof Metrics Box */}
           <div className="lg:col-span-5 relative rounded-2xl p-[1.5px] bg-gradient-to-br from-orange-500/60 via-rose-500/50 to-purple-600/60 shadow-lg">
-            <div className="bg-[#030712] text-white rounded-[14px] p-5 sm:p-6 grid grid-cols-3 gap-3 sm:gap-4">
-              <div>
+            <div className="bg-[#030712] text-white rounded-[14px] p-4 sm:p-6 grid grid-cols-3 gap-2 sm:gap-4">
+              <div className="min-w-0">
                 <div className="flex items-center gap-1 text-orange-400 mb-1">
                   <Users className="w-4 h-4 shrink-0" />
                 </div>
-                <div className="text-lg sm:text-2xl font-extrabold font-mono-tabular text-white">+10 mil</div>
+                <div className="text-base sm:text-2xl font-extrabold font-mono-tabular text-white">+10 mil</div>
                 <div className="text-[11px] text-slate-400 mt-0.5 leading-snug">Clientes atendidos no Brasil</div>
               </div>
 
-              <div className="border-l border-slate-800 pl-3 sm:pl-4">
+              <div className="min-w-0 border-l border-slate-800 pl-2.5 sm:pl-4">
                 <div className="flex items-center gap-1 text-amber-400 mb-1">
                   <Star className="w-4 h-4 fill-amber-400 shrink-0" />
                 </div>
-                <div className="text-lg sm:text-2xl font-extrabold font-mono-tabular text-white">4.9/5.0</div>
+                <div className="text-base sm:text-2xl font-extrabold font-mono-tabular text-white">4.9/5.0</div>
                 <div className="text-[11px] text-slate-400 mt-0.5 leading-snug">Satisfação com o suporte</div>
               </div>
 
-              <div className="border-l border-slate-800 pl-3 sm:pl-4">
+              <div className="min-w-0 border-l border-slate-800 pl-2.5 sm:pl-4">
                 <div className="flex items-center gap-1 text-emerald-400 mb-1">
                   <Clock className="w-4 h-4 shrink-0" />
                 </div>
-                <div className="text-lg sm:text-2xl font-extrabold font-mono-tabular text-white">3 Dias</div>
+                <div className="text-base sm:text-2xl font-extrabold font-mono-tabular text-white">3 Dias</div>
                 <div className="text-[11px] text-slate-400 mt-0.5 leading-snug">Teste grátis p/ novos usuários</div>
               </div>
             </div>
@@ -218,7 +218,7 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
               href={getWhatsAppLink('freeTrial')}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-md shadow-emerald-600/20 active:scale-[0.98] whitespace-nowrap shrink-0"
+              className="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-md shadow-emerald-600/20 active:scale-[0.98] text-center md:whitespace-nowrap shrink-0"
             >
               <MessageCircle className="w-4 h-4 shrink-0" />
               <span>Solicitar Meu Teste de 3 Dias no WhatsApp</span>

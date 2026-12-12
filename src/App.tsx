@@ -26,7 +26,7 @@ import { PrivacyPolicyPage, TermsOfUsePage, ContactPage } from './pages/LegalPag
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
   }, [pathname]);
   return null;
 };
@@ -36,10 +36,10 @@ export default function App() {
     <ConfigProvider>
       <BrowserRouter>
         <ScrollToTop />
-        <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 pb-16 md:pb-0">
+        <div className="min-h-screen min-h-[100dvh] w-full max-w-full overflow-x-clip flex flex-col bg-slate-50 text-slate-900 pb-16 md:pb-0">
           <Header />
           <MobileNavigation />
-          <main className="flex-1">
+          <main className="flex-1 w-full max-w-full min-w-0">
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/teste-gratis" element={<FreeTrialPage />} />

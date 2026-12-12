@@ -207,7 +207,7 @@ export const HowItWorksPage: React.FC = () => {
           </div>
 
           {/* CTA Box */}
-          <div className="bg-slate-900 text-white rounded-2xl p-8 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div className="bg-slate-900 text-white rounded-2xl p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
               <h2 className="text-2xl font-display font-bold">
                 Restou alguma dúvida sobre como a UniTV funciona no seu aparelho?
@@ -221,9 +221,9 @@ export const HowItWorksPage: React.FC = () => {
               href={getWhatsAppLink('howItWorks')}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors whitespace-nowrap shrink-0"
+              className="w-full lg:w-auto inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors text-center lg:whitespace-nowrap shrink-0"
             >
-              <MessageCircle className="w-5 h-5" />
+              <MessageCircle className="w-5 h-5 shrink-0" />
               <span>Tirar Dúvidas no WhatsApp</span>
             </a>
           </div>

@@ -49,15 +49,15 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-[0_1px_3px_rgba(15,23,42,0.04)]">
+    <header className="sticky top-0 z-40 w-full max-w-full overflow-x-clip bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-[0_1px_3px_rgba(15,23,42,0.04)]">
       {/* Top Sales Conversion & Authenticity Strip */}
       <div className="bg-slate-950 text-white border-b border-slate-800/80 text-[11px] sm:text-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-2 overflow-hidden">
-          <div className="flex items-center gap-2 truncate font-medium text-slate-200">
+          <div className="flex items-center gap-2 min-w-0 flex-1 font-medium text-slate-200">
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" aria-hidden="true" />
-            <span className="font-bold text-orange-400">UNITV OFICIAL</span>
-            <span aria-hidden="true" className="text-slate-600">|</span>
-            <span className="truncate">
+            <span className="font-bold text-orange-400 shrink-0">UNITV OFICIAL</span>
+            <span aria-hidden="true" className="text-slate-600 shrink-0">|</span>
+            <span className="truncate min-w-0">
               <strong className="text-white">R$ 24,15/mês</strong> (no Anual) · Código na hora após o PIX
             </span>
           </div>
@@ -157,7 +157,7 @@ export const Header: React.FC = () => {
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-2xl max-h-[calc(100vh-4.25rem)] overflow-y-auto">
+        <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-2xl max-h-[calc(100vh-4.25rem)] max-h-[calc(100dvh-4.25rem)] overflow-y-auto">
           <div className="grid grid-cols-1 gap-1.5">
             {allMobileLinks.map((item) => {
               const active = isActive(item.path);
@@ -167,7 +167,7 @@ export const Header: React.FC = () => {
                   key={item.path}
                   to={item.path}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`min-h-[48px] flex items-center justify-between px-4 py-3 rounded-xl text-sm font-semibold transition-all active:scale-[0.99] ${
+                  className={`min-h-[48px] flex items-center justify-between gap-2 px-4 py-3 rounded-xl text-sm font-semibold transition-all active:scale-[0.99] ${
                     isPlans
                       ? active
                         ? 'bg-gradient-to-r from-orange-600 via-rose-600 to-purple-700 text-white shadow-sm'
@@ -177,11 +177,11 @@ export const Header: React.FC = () => {
                         : 'bg-slate-50/80 text-slate-800 hover:bg-slate-100 border border-slate-200/60'
                   }`}
                 >
-                  <div className="flex items-center gap-2">
-                    <span>{item.label}</span>
+                  <div className="flex items-center gap-2 min-w-0 flex-wrap">
+                    <span className="truncate">{item.label}</span>
                     {isPlans && (
                       <span
-                        className={`text-[11px] font-mono-tabular font-bold px-2 py-0.5 rounded-md ${
+                        className={`text-[11px] font-mono-tabular font-bold px-2 py-0.5 rounded-md shrink-0 ${
                           active
                             ? 'bg-white/20 text-white'
                             : 'bg-orange-100/90 text-orange-700'

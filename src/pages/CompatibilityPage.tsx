@@ -166,8 +166,8 @@ export const CompatibilityPage: React.FC = () => {
 
               {/* Diagnostic Result Panel (6 cols) */}
               <div className="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-5">
-                <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-                  <div>
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+                  <div className="min-w-0">
                     <div className="text-xs text-slate-500">Sistema Identificado:</div>
                     <div className="text-sm font-bold text-slate-900">{selectedBrand.system}</div>
                   </div>
@@ -178,12 +178,12 @@ export const CompatibilityPage: React.FC = () => {
                   >
                     {selectedBrand.compatibleDirect ? (
                       <>
-                        <Check className="w-4 h-4" />
+                        <Check className="w-4 h-4 shrink-0" />
                         <span>Instalação Direta Nativa</span>
                       </>
                     ) : (
                       <>
-                        <AlertCircle className="w-4 h-4" />
+                        <AlertCircle className="w-4 h-4 shrink-0" />
                         <span>Requer Aparelho HDMI Android</span>
                       </>
                     )}
@@ -195,21 +195,21 @@ export const CompatibilityPage: React.FC = () => {
                   <p className="text-sm text-slate-600 leading-relaxed">{selectedBrand.recommendation}</p>
                 </div>
 
-                <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center gap-3">
+                <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
                   <Link
                     to={`/como-instalar?dispositivo=${selectedBrand.tutorialDeviceId}`}
-                    className="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-slate-900 hover:bg-slate-800 rounded-xl transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-slate-900 hover:bg-slate-800 rounded-xl transition-colors text-center"
                   >
                     <span>Ver Tutorial Passo a Passo</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                   </Link>
                   <a
                     href={getWhatsAppLink('compatibility')}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl transition-colors text-center"
                   >
-                    <MessageCircle className="w-3.5 h-3.5" />
+                    <MessageCircle className="w-3.5 h-3.5 shrink-0" />
                     <span>Tirar Dúvida no WhatsApp</span>
                   </a>
                 </div>
@@ -232,7 +232,40 @@ export const CompatibilityPage: React.FC = () => {
             </p>
           </div>
 
-          <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+          {/* Mobile Cards View (Zero Horizontal Overflow) */}
+          <div className="md:hidden space-y-3.5">
+            {DEVICE_GUIDES.map((device) => (
+              <div key={device.id} className="bg-white border border-slate-200 rounded-2xl p-5 space-y-3 shadow-2xs">
+                <div className="space-y-1">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-orange-600">
+                    {device.compatibilityStatus}
+                  </div>
+                  <h3 className="text-base font-bold text-slate-950">{device.name}</h3>
+                </div>
+                <div className="space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                  <div>
+                    <strong className="text-slate-900">Sistema:</strong> {device.systemRequirement}
+                  </div>
+                  <div>
+                    <strong className="text-slate-900">Internet recomendada:</strong>{' '}
+                    <span className="font-mono-tabular">{device.minInternetSpeed}</span>
+                  </div>
+                </div>
+                <div className="pt-1">
+                  <Link
+                    to={`/como-instalar?dispositivo=${device.id}`}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-600 hover:text-orange-700"
+                  >
+                    <span>Como instalar</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop Table View */}
+          <div className="hidden md:block bg-white border border-slate-200 rounded-2xl overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>

@@ -181,14 +181,14 @@ export const HomePage: React.FC = () => {
         className="relative bg-[#030712] text-white overflow-hidden border-b border-slate-800/90"
       >
         <div
-          className="pointer-events-none absolute -top-36 right-1/4 w-[520px] h-[520px] rounded-full bg-gradient-to-tr from-orange-600/20 via-rose-600/15 to-purple-600/20 blur-3xl"
+          className="pointer-events-none absolute -top-36 right-1/4 w-[min(520px,100vw)] h-[520px] rounded-full bg-gradient-to-tr from-orange-600/20 via-rose-600/15 to-purple-600/20 blur-3xl"
           aria-hidden="true"
         />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-14 lg:py-16 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Column: Direct Sales Pitch + Plan Shortcuts (7 cols) */}
-            <div className="lg:col-span-7 space-y-5">
+            <div className="min-w-0 lg:col-span-7 space-y-5">
               <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider">
                 <span className="text-orange-400">Aplicativo UniTV Oficial</span>
                 <span aria-hidden="true" className="text-slate-600">·</span>
@@ -197,7 +197,7 @@ export const HomePage: React.FC = () => {
 
               <h1
                 className="font-display font-extrabold tracking-tight text-white leading-[1.11]"
-                style={{ fontSize: 'clamp(1.95rem, 4.1vw, 3.25rem)' }}
+                style={{ fontSize: 'clamp(1.75rem, 4.1vw, 3.25rem)' }}
               >
                 UniTV com{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-rose-400 to-purple-400">
@@ -218,7 +218,7 @@ export const HomePage: React.FC = () => {
                   href={getWhatsAppLink('freeTrial')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="min-h-[54px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm sm:text-base font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98]"
+                  className="min-h-[54px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm sm:text-base font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98] text-center"
                 >
                   <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
                   <span>Pedir Teste Grátis de 3 Dias</span>
@@ -228,7 +228,7 @@ export const HomePage: React.FC = () => {
                   href={buildWhatsAppUrl(config.whatsapp.rawNumber, annualPlan.whatsappMessage)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="min-h-[54px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-bold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl transition-all shadow-lg shadow-orange-500/20 active:scale-[0.98]"
+                  className="min-h-[54px] inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 text-sm sm:text-base font-bold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl transition-all shadow-lg shadow-orange-500/20 active:scale-[0.98] text-center"
                 >
                   <span>Comprar Anual + Suporte VIP</span>
                   <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -301,11 +301,11 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Right Column: Official App Interface Preview (5 cols) */}
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <div className="rounded-2xl p-[1.5px] bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 shadow-2xl">
                 <div className="bg-slate-950 rounded-[14px] p-3.5 sm:p-4 space-y-3">
-                  <div className="flex items-center justify-between gap-2 px-1">
-                    <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+                    <div className="flex items-center gap-2 min-w-0">
                       <picture className="shrink-0 bg-white p-1 rounded-md">
                         <source srcSet="/assets/images/logo_unitv.webp" type="image/webp" />
                         <img
@@ -344,11 +344,11 @@ export const HomePage: React.FC = () => {
                     </picture>
                   </div>
 
-                  <div className="flex items-center justify-between px-1 text-xs text-slate-400">
+                  <div className="flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-slate-400">
                     <span>Canais SD/HD/FHD/4K, Filmes, Séries e Kids</span>
                     <Link
                       to="/como-instalar"
-                      className="text-orange-400 hover:text-orange-300 font-bold inline-flex items-center gap-1"
+                      className="text-orange-400 hover:text-orange-300 font-bold inline-flex items-center gap-1 shrink-0"
                     >
                       <span>Baixar App</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -502,7 +502,7 @@ export const HomePage: React.FC = () => {
                       href={buildWhatsAppUrl(config.whatsapp.rawNumber, plan.whatsappMessage)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 text-xs sm:text-sm font-bold rounded-xl transition-all whitespace-nowrap shadow-md active:scale-[0.98] ${
+                      className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 text-xs sm:text-sm font-bold rounded-xl transition-all text-center sm:whitespace-nowrap shadow-md active:scale-[0.98] ${
                         plan.featured
                           ? 'bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 text-white shadow-orange-500/25'
                           : 'bg-slate-950 hover:bg-gradient-to-r hover:from-orange-500 hover:via-rose-500 hover:to-purple-600 text-white'
@@ -872,9 +872,9 @@ export const HomePage: React.FC = () => {
                 <Link
                   key={guide.path}
                   to={guide.path}
-                  className="min-h-[44px] px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-orange-50/70 border border-slate-200/80 hover:border-orange-300 text-xs font-semibold text-slate-700 hover:text-slate-950 flex items-center justify-between gap-2 transition-colors"
+                  className="min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-orange-50/70 border border-slate-200/80 hover:border-orange-300 text-xs font-semibold text-slate-700 hover:text-slate-950 flex items-center justify-between gap-2 transition-colors"
                 >
-                  <span className="truncate">{guide.label}</span>
+                  <span className="truncate min-w-0">{guide.label}</span>
                   <ArrowRight className="w-3.5 h-3.5 text-orange-500 shrink-0" />
                 </Link>
               ))}
@@ -947,7 +947,7 @@ export const HomePage: React.FC = () => {
       {/* 8. CHAMADA FINAL COM BOTÕES DIRETOS POR PLANO (ESTILO CHECKOUT RÁPIDO) */}
       <section className="relative py-14 lg:py-20 bg-[#030712] text-white overflow-hidden">
         <div
-          className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[520px] h-[260px] rounded-full bg-gradient-to-r from-orange-500/20 via-rose-500/15 to-purple-600/20 blur-3xl"
+          className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[min(520px,100vw)] h-[260px] rounded-full bg-gradient-to-r from-orange-500/20 via-rose-500/15 to-purple-600/20 blur-3xl"
           aria-hidden="true"
         />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">

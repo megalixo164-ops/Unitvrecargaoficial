@@ -52,7 +52,7 @@ export const FreeTrialPage: React.FC = () => {
         className="relative bg-[#030712] text-white py-12 sm:py-16 lg:py-20 border-b border-slate-800/90 overflow-hidden"
       >
         <div
-          className="pointer-events-none absolute -top-28 right-1/4 w-[480px] h-[480px] rounded-full bg-gradient-to-tr from-emerald-600/15 via-orange-600/15 to-purple-600/15 blur-3xl"
+          className="pointer-events-none absolute -top-28 right-1/4 w-[min(480px,100vw)] h-[480px] rounded-full bg-gradient-to-tr from-emerald-600/15 via-orange-600/15 to-purple-600/15 blur-3xl"
           aria-hidden="true"
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -77,17 +77,17 @@ export const FreeTrialPage: React.FC = () => {
                   href={getWhatsAppLink('freeTrial')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="min-h-[52px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm sm:text-base font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98]"
+                  className="min-h-[52px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm sm:text-base font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98] text-center"
                 >
                   <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
                   <span>Solicitar Teste Grátis de 3 Dias no WhatsApp</span>
                 </a>
                 <Link
                   to="/como-instalar"
-                  className="min-h-[52px] inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm sm:text-base font-semibold text-white bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded-xl transition-all active:scale-[0.98]"
+                  className="min-h-[52px] inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm sm:text-base font-semibold text-white bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded-xl transition-all active:scale-[0.98] text-center"
                 >
                   <span>Ver Tutorial de Instalação</span>
-                  <ArrowRight className="w-4 h-4 text-orange-400" />
+                  <ArrowRight className="w-4 h-4 text-orange-400 shrink-0" />
                 </Link>
               </div>
             </div>

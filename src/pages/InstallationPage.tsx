@@ -62,7 +62,7 @@ export const InstallationPage: React.FC = () => {
       {/* Page Hero */}
       <section className="relative bg-[#030712] text-white py-12 sm:py-16 lg:py-20 border-b border-slate-800/90 overflow-hidden">
         <div
-          className="pointer-events-none absolute -top-28 right-1/4 w-[460px] h-[460px] rounded-full bg-gradient-to-tr from-orange-600/15 via-rose-600/15 to-purple-600/15 blur-3xl"
+          className="pointer-events-none absolute -top-28 right-1/4 w-[min(460px,100vw)] h-[460px] rounded-full bg-gradient-to-tr from-orange-600/15 via-rose-600/15 to-purple-600/15 blur-3xl"
           aria-hidden="true"
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -87,7 +87,7 @@ export const InstallationPage: React.FC = () => {
                 href={getWhatsAppLink('installation')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2.5 px-6 py-4 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98] whitespace-nowrap"
+                className="w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-4 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98] text-center"
               >
                 <MessageCircle className="w-5 h-5 shrink-0" />
                 <span>Pedir Ajuda para Instalar no WhatsApp</span>
@@ -156,11 +156,11 @@ export const InstallationPage: React.FC = () => {
                     key={step.stepNumber}
                     className="bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-6 space-y-3 shadow-2xs hover:shadow-md transition-all"
                   >
-                    <div className="flex items-center gap-3">
+                    <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-3">
                       <span className="font-mono-tabular text-xs font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 px-2.5 py-1 rounded-lg shrink-0 shadow-xs">
                         PASSO {step.stepNumber}
                       </span>
-                      <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950">
+                      <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950 min-w-0">
                         {step.title}
                       </h3>
                     </div>

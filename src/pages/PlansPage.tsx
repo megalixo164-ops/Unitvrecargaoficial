@@ -192,7 +192,7 @@ export const PlansPage: React.FC = () => {
                       href={buildWhatsAppUrl(config.whatsapp.rawNumber, plan.whatsappMessage)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 text-xs sm:text-sm font-bold rounded-xl transition-all whitespace-nowrap shadow-md active:scale-[0.98] ${
+                      className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 text-xs sm:text-sm font-bold rounded-xl transition-all text-center sm:whitespace-nowrap shadow-md active:scale-[0.98] ${
                         plan.featured
                           ? 'bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 text-white shadow-orange-500/25'
                           : 'bg-slate-950 hover:bg-gradient-to-r hover:from-orange-500 hover:via-rose-500 hover:to-purple-600 text-white'
@@ -256,7 +256,7 @@ export const PlansPage: React.FC = () => {
               <div className="space-y-4">
                 {config.paymentMethods.map((method, index) => (
                   <div key={index} className="bg-white border border-slate-200 rounded-xl p-5 space-y-1.5">
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
                       <h3 className="text-base font-bold text-slate-900">{method.name}</h3>
                       <span className="text-xs text-emerald-700 font-medium">{method.releaseTime}</span>
                     </div>
@@ -302,9 +302,9 @@ export const PlansPage: React.FC = () => {
                     href={getWhatsAppLink('plans')}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors text-center"
                   >
-                    <MessageCircle className="w-4 h-4" />
+                    <MessageCircle className="w-4 h-4 shrink-0" />
                     <span>Falar com Setor de Planos</span>
                   </a>
                 </div>

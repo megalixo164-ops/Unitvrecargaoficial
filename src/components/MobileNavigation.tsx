@@ -233,12 +233,12 @@ export const MobileNavigation: React.FC = () => {
       {/* MOBILE BOTTOM THUMB BAR (Optimized for Android & iOS one-handed navigation) */}
       <nav
         aria-label="Barra Inferior de Navegação Mobile"
-        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-xl border-t border-slate-200/90 pb-safe shadow-[0_-8px_28px_rgba(15,23,42,0.08)]"
+        className="md:hidden fixed bottom-0 left-0 right-0 w-full max-w-full z-40 bg-white/95 backdrop-blur-xl border-t border-slate-200/90 pb-safe shadow-[0_-8px_28px_rgba(15,23,42,0.08)]"
       >
-        <div className="grid grid-cols-5 items-center h-16 px-1.5">
+        <div className="grid grid-cols-5 items-center h-16 px-1">
           <Link
             to="/"
-            className={`relative flex flex-col items-center justify-center min-h-[48px] rounded-xl transition-all active:scale-[0.95] ${
+            className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
               isBottomTabActive('/') ? 'text-orange-600 font-bold' : 'text-slate-600 hover:text-slate-950'
             }`}
           >
@@ -254,7 +254,7 @@ export const MobileNavigation: React.FC = () => {
 
           <Link
             to="/teste-gratis"
-            className={`relative flex flex-col items-center justify-center min-h-[48px] rounded-xl transition-all active:scale-[0.95] ${
+            className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
               isBottomTabActive('/teste-gratis')
                 ? 'text-orange-600 font-bold'
                 : 'text-slate-600 hover:text-slate-950'
@@ -272,7 +272,7 @@ export const MobileNavigation: React.FC = () => {
 
           <Link
             to="/planos"
-            className={`relative flex flex-col items-center justify-center min-h-[48px] rounded-xl transition-all active:scale-[0.95] ${
+            className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
               isBottomTabActive('/planos') ? 'text-orange-600 font-bold' : 'text-slate-600 hover:text-slate-950'
             }`}
           >
@@ -289,7 +289,7 @@ export const MobileNavigation: React.FC = () => {
           <button
             type="button"
             onClick={() => setSheetOpen(true)}
-            className={`relative flex flex-col items-center justify-center min-h-[48px] rounded-xl transition-all active:scale-[0.95] ${
+            className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
               sheetOpen ? 'text-orange-600 font-bold' : 'text-slate-600 hover:text-slate-950'
             }`}
           >
@@ -301,7 +301,7 @@ export const MobileNavigation: React.FC = () => {
             href={getWhatsAppLink(getPageMessageKey())}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex flex-col items-center justify-center min-h-[46px] mx-1 py-1 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl shadow-sm shadow-emerald-600/25 active:scale-[0.95] transition-all"
+            className="flex flex-col items-center justify-center min-w-0 min-h-[46px] mx-0.5 px-0.5 py-1 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl shadow-sm shadow-emerald-600/25 active:scale-[0.95] transition-all"
           >
             <MessageCircle className="w-5 h-5" />
             <span className="text-[10px] font-bold tracking-tight mt-0.5 whitespace-nowrap">WhatsApp</span>
@@ -319,7 +319,7 @@ export const MobileNavigation: React.FC = () => {
           onClick={() => setSheetOpen(false)}
         >
           <div
-            className="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl max-h-[86vh] flex flex-col shadow-2xl overflow-hidden"
+            className="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl max-h-[86vh] max-h-[86dvh] flex flex-col shadow-2xl overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Drag Handle & Sheet Header */}
@@ -407,13 +407,13 @@ export const MobileNavigation: React.FC = () => {
                         onClick={() => setSheetOpen(false)}
                         className="flex items-center justify-between gap-3 px-4 py-3.5 hover:bg-slate-50 transition-colors min-h-[58px]"
                       >
-                        <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-3 min-w-0 flex-1">
                           <div className="w-10 h-10 rounded-xl bg-orange-50 border border-orange-100 flex items-center justify-center shrink-0">
                             <IconComponent className="w-4 h-4 text-orange-600" />
                           </div>
-                          <div>
-                            <div className="text-xs font-bold text-slate-900">{item.label}</div>
-                            <div className="text-[11px] text-slate-500">{item.sub}</div>
+                          <div className="min-w-0 flex-1">
+                            <div className="text-xs font-bold text-slate-900 leading-snug">{item.label}</div>
+                            <div className="text-[11px] text-slate-500 leading-snug">{item.sub}</div>
                           </div>
                         </div>
                         <ChevronRight className="w-4 h-4 text-slate-400 shrink-0" />
@@ -469,7 +469,7 @@ export const MobileNavigation: React.FC = () => {
                 href={getWhatsAppLink(getPageMessageKey())}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 min-h-[46px] px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold inline-flex items-center justify-center gap-2 shadow-sm shadow-emerald-600/20 active:scale-[0.98]"
+                className="flex-1 min-w-0 min-h-[46px] px-3 sm:px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold inline-flex items-center justify-center gap-2 text-center leading-tight shadow-sm shadow-emerald-600/20 active:scale-[0.98]"
               >
                 <MessageCircle className="w-4 h-4 shrink-0" />
                 <span>Atendimento Rápido no WhatsApp</span>

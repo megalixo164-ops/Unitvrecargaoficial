@@ -180,7 +180,7 @@ export const BlogIndexPage: React.FC = () => {
                   </Link>
 
                   {/* Unboxed metadata with typographic separators */}
-                  <div className="flex items-center gap-2 text-xs text-slate-500 mb-2.5">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 mb-2.5">
                     <span>{post.category}</span>
                     <span aria-hidden="true">·</span>
                     <span>{post.readingTime}</span>
@@ -224,9 +224,9 @@ export const BlogIndexPage: React.FC = () => {
               href={getWhatsAppLink('blog')}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors whitespace-nowrap shrink-0"
+              className="w-full lg:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors text-center lg:whitespace-nowrap shrink-0"
             >
-              <MessageCircle className="w-4 h-4" />
+              <MessageCircle className="w-4 h-4 shrink-0" />
               <span>Falar com Suporte no WhatsApp</span>
             </a>
           </div>

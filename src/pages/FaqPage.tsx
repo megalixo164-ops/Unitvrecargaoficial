@@ -143,10 +143,10 @@ export const FaqPage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setOpenId(isOpen ? null : faq.id)}
-                      className="w-full px-6 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-100/70 transition-colors"
+                      className="w-full px-4 sm:px-6 py-4 text-left flex items-center justify-between gap-3 sm:gap-4 hover:bg-slate-100/70 transition-colors"
                       aria-expanded={isOpen}
                     >
-                      <div>
+                      <div className="min-w-0">
                         <div className="text-[11px] text-orange-600 font-medium mb-0.5">
                           {faq.categoryLabel}
                         </div>
@@ -159,7 +159,7 @@ export const FaqPage: React.FC = () => {
                       />
                     </button>
                     {isOpen && (
-                      <div className="px-6 pb-5 pt-2 bg-white text-sm text-slate-600 leading-relaxed border-t border-slate-200/70">
+                      <div className="px-4 sm:px-6 pb-5 pt-2 bg-white text-sm text-slate-600 leading-relaxed border-t border-slate-200/70">
                         <p>{faq.answer}</p>
                         {faq.relatedLink && (
                           <div className="mt-3 pt-2 border-t border-slate-100">
@@ -192,9 +192,9 @@ export const FaqPage: React.FC = () => {
               href={getWhatsAppLink('faq')}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors whitespace-nowrap shrink-0"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors text-center sm:whitespace-nowrap shrink-0"
             >
-              <MessageCircle className="w-4 h-4" />
+              <MessageCircle className="w-4 h-4 shrink-0" />
               <span>Falar com Suporte no WhatsApp</span>
             </a>
           </div>
