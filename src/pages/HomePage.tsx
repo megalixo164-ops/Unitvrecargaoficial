@@ -21,7 +21,6 @@ import { SEOHead } from '../components/SEOHead';
 import { FAQ_ITEMS } from '../data/faqData';
 import { CustomerTestimonialsSection } from '../components/CustomerTestimonialsSection';
 import { PlanGiftCardGrid } from '../components/PlanGiftCardGrid';
-import { buildWhatsAppUrl } from '../config/siteConfig';
 
 export const HomePage: React.FC = () => {
   const { config, getWhatsAppLink } = useSiteConfig();
@@ -175,137 +174,123 @@ export const HomePage: React.FC = () => {
         schemaData={homeSchema}
       />
 
-      {/* 1. HERO DE VENDAS DIRETO COM ATALHOS DE OFERTA E 3 PILARES DE CONFIANÇA */}
+      {/* 1. HERO EDITORIAL MIDNIGHT OBSIDIAN */}
       <section
         id="sec-hero"
-        className="relative bg-[#030712] text-white overflow-hidden border-b border-slate-800/90"
+        className="relative bg-[#070b14] obsidian-hero-glow text-white overflow-hidden border-b border-white/[0.08]"
       >
-        <div
-          className="pointer-events-none absolute -top-36 right-1/4 w-[min(520px,100vw)] h-[520px] rounded-full bg-gradient-to-tr from-orange-600/20 via-rose-600/15 to-purple-600/20 blur-3xl"
-          aria-hidden="true"
-        />
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-14 lg:py-16 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-22 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Column: Direct Sales Pitch + Plan Shortcuts (7 cols) */}
-            <div className="min-w-0 lg:col-span-7 space-y-5">
-              <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider">
-                <span className="text-orange-400">Aplicativo UniTV Oficial</span>
+            <div className="min-w-0 lg:col-span-7 space-y-6">
+              <div className="flex flex-wrap items-center gap-2 text-xs font-semibold tracking-[0.03em] text-slate-400">
+                <span className="text-orange-400 uppercase">Aplicativo UniTV Oficial</span>
                 <span aria-hidden="true" className="text-slate-600">·</span>
-                <span className="text-emerald-400">Código Entregue na Hora após o PIX</span>
+                <span>Código entregue na hora após o PIX</span>
               </div>
 
               <h1
-                className="font-display font-extrabold tracking-tight text-white leading-[1.11]"
-                style={{ fontSize: 'clamp(1.75rem, 4.1vw, 3.25rem)' }}
+                className="font-display font-bold tracking-[-0.035em] text-white leading-[1.06]"
+                style={{ fontSize: 'clamp(2rem, 4.4vw, 3.55rem)' }}
               >
                 UniTV com{' '}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-rose-400 to-purple-400">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-rose-400">
                   suporte humanizado
                 </span>{' '}
                 e ajuda especializada na ativação.
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                Compre sua <strong className="text-white">renovação ou recarga no app da UniTV</strong> com código de
+              <p className="text-base sm:text-[17px] text-slate-300 leading-[1.7] max-w-2xl">
+                Compre sua <strong className="text-white font-semibold">renovação ou recarga no app da UniTV</strong> com código de
                 16 dígitos enviado na hora pelo WhatsApp após o PIX, além de auxílio passo a passo na ativação.
               </p>
 
-              {/* Main Sales Action Buttons */}
-              <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              {/* Main Sales Action Buttons (1 primary emerald, 1 calm hairline) */}
+              <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
                 <a
                   href={getWhatsAppLink('renewal')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="min-h-[54px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm sm:text-base font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98] text-center"
+                  className="min-h-[54px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-[14px] sm:text-[15px] font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all duration-150 shadow-[0_8px_24px_-8px_rgba(5,150,105,0.55)] active:scale-[0.98] text-center"
                 >
                   <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
                   <span>Comprar Recarga ou Renovação</span>
                 </a>
 
-                <a
-                  href={buildWhatsAppUrl(config.whatsapp.rawNumber, annualPlan.whatsappMessage)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[54px] inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 text-sm sm:text-base font-bold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl transition-all shadow-lg shadow-orange-500/20 active:scale-[0.98] text-center"
+                <Link
+                  to="/planos/anual"
+                  className="min-h-[54px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[14px] sm:text-[15px] font-semibold text-white bg-white/[0.05] hover:bg-white/[0.09] border border-white/[0.12] rounded-xl transition-all duration-150 active:scale-[0.98] text-center"
                 >
-                  <span>Comprar Anual + Suporte VIP</span>
-                  <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-                </a>
+                  <span>Anual ({annualPlan.price})</span>
+                  <ArrowRight className="w-4 h-4 text-orange-400 shrink-0" aria-hidden="true" />
+                </Link>
               </div>
 
-              {/* Quick Plan Offer Buttons (Inspired by reference site) */}
-              <div className="flex flex-wrap items-center gap-2.5 pt-0.5">
-                <a
-                  href={buildWhatsAppUrl(config.whatsapp.rawNumber, monthlyPlan.whatsappMessage)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[40px] px-3.5 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700/90 hover:border-orange-500/60 text-xs font-bold text-slate-200 inline-flex items-center gap-1.5 transition-all active:scale-[0.98]"
+              {/* Clean unboxed quick plan shortcuts (no colored bullet dots) */}
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-[13px] text-slate-400">
+                <Link
+                  to="/planos/mensal"
+                  className="hover:text-white transition-colors font-medium inline-flex items-center gap-1"
                 >
-                  <span className="w-2 h-2 rounded-full bg-orange-400" aria-hidden="true" />
-                  <span>Comprar Mensal ({monthlyPlan.price}) + Ajuda</span>
-                </a>
-
-                <a
-                  href={buildWhatsAppUrl(config.whatsapp.rawNumber, quarterlyPlan.whatsappMessage)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[40px] px-3.5 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700/90 hover:border-orange-500/60 text-xs font-bold text-slate-200 inline-flex items-center gap-1.5 transition-all active:scale-[0.98]"
+                  <span>Mensal <span className="font-mono-tabular text-slate-200">{monthlyPlan.price}</span></span>
+                </Link>
+                <span aria-hidden="true" className="text-slate-700">·</span>
+                <Link
+                  to="/planos/trimestral"
+                  className="hover:text-white transition-colors font-medium inline-flex items-center gap-1"
                 >
-                  <span className="w-2 h-2 rounded-full bg-rose-400" aria-hidden="true" />
-                  <span>Comprar Trimestral ({quarterlyPlan.price}) + Suporte</span>
-                </a>
-
+                  <span>Trimestral <span className="font-mono-tabular text-slate-200">{quarterlyPlan.price}</span></span>
+                </Link>
+                <span aria-hidden="true" className="text-slate-700">·</span>
                 <a
                   href="#planos"
-                  className="min-h-[40px] px-3.5 py-2 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-orange-400 inline-flex items-center gap-1 transition-all"
+                  className="text-orange-400 hover:text-orange-300 font-semibold inline-flex items-center gap-1 transition-colors"
                 >
-                  <span>Comparar todos os planos</span>
+                  <span>Comparar Gift Cards</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
 
-              {/* 3 Pillar Cards inside Hero (Suporte Humanizado, Guia de Instalação, Acesso Protegido) */}
-              <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <div className="bg-slate-900/80 border border-slate-800/90 rounded-xl p-3.5 space-y-1">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-orange-400">
+              {/* 3 Quiet Hairline Pillars inside Hero */}
+              <div className="pt-5 border-t border-white/[0.08] grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <div className="space-y-1">
+                  <div className="text-[11px] font-semibold uppercase tracking-[0.04em] text-orange-400">
                     Pagamento &amp; PIX
                   </div>
-                  <div className="text-xs sm:text-sm font-extrabold text-white">Suporte Humanizado</div>
-                  <div className="text-xs text-slate-400 leading-snug">
-                    Atendimento completo via WhatsApp com entrega na hora
+                  <div className="text-sm font-bold text-white">Suporte Humanizado</div>
+                  <div className="text-xs text-slate-400 leading-relaxed">
+                    Atendimento direto no WhatsApp com envio na hora
                   </div>
                 </div>
 
-                <div className="bg-slate-900/80 border border-slate-800/90 rounded-xl p-3.5 space-y-1">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-rose-400">
-                    Código UniTV
+                <div className="space-y-1">
+                  <div className="text-[11px] font-semibold uppercase tracking-[0.04em] text-slate-300">
+                    Código 16 Dígitos
                   </div>
-                  <div className="text-xs sm:text-sm font-extrabold text-white">Guia de Instalação</div>
-                  <div className="text-xs text-slate-400 leading-snug">
-                    Auxílio passo a passo para configurar na TV ou Celular
+                  <div className="text-sm font-bold text-white">Guia de Instalação</div>
+                  <div className="text-xs text-slate-400 leading-relaxed">
+                    Auxílio passo a passo para TV Box, Smart TV e Celular
                   </div>
                 </div>
 
-                <div className="bg-slate-900/80 border border-slate-800/90 rounded-xl p-3.5 space-y-1">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">
+                <div className="space-y-1">
+                  <div className="text-[11px] font-semibold uppercase tracking-[0.04em] text-emerald-400">
                     Assinatura UniTV
                   </div>
-                  <div className="text-xs sm:text-sm font-extrabold text-white">Conta Vinculada</div>
-                  <div className="text-xs text-slate-400 leading-snug">
-                    Segurança total da sua recarga e renovação cumulativa
+                  <div className="text-sm font-bold text-white">Conta Vinculada</div>
+                  <div className="text-xs text-slate-400 leading-relaxed">
+                    Segurança da sua recarga e renovação cumulativa
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Right Column: Official App Interface Preview (5 cols) */}
+            {/* Right Column: Official App Interface Preview (Clean Glass Hairline Frame) */}
             <div className="min-w-0 lg:col-span-5">
-              <div className="rounded-2xl p-[1.5px] bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 shadow-2xl">
-                <div className="bg-slate-950 rounded-[14px] p-3.5 sm:p-4 space-y-3">
-                  <div className="flex flex-wrap items-center justify-between gap-2 px-1">
-                    <div className="flex items-center gap-2 min-w-0">
-                      <picture className="shrink-0 bg-white p-1 rounded-md">
+              <div className="obsidian-panel rounded-2xl p-4 sm:p-5 space-y-3.5 shadow-[0_28px_70px_-30px_rgba(0,0,0,0.8)]">
+                <div className="flex flex-wrap items-center justify-between gap-2 px-0.5">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <picture className="shrink-0 bg-white p-1 rounded-md">
                         <source srcSet="/assets/images/logo_unitv.webp" type="image/webp" />
                         <img
                           src={config.officialLogoUrl}
@@ -354,161 +339,134 @@ export const HomePage: React.FC = () => {
                     </Link>
                   </div>
                 </div>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* 2. PLANOS E PREÇOS - VITRINE PROFISSIONAL EM FORMATO GIFT CARD */}
-      <section id="planos" className="py-14 lg:py-20 bg-[#050a18] text-white border-b border-slate-800/90">
+      <section id="planos" className="py-16 lg:py-24 bg-[#070b14] text-white border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-            <div className="text-xs font-bold uppercase tracking-wider text-sky-400 mb-2">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-sky-400 mb-2.5">
               UniTV Planos e Preços · Gift Cards Oficiais de 16 Dígitos
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[40px] font-display font-bold text-white tracking-[-0.03em] leading-[1.12]">
               Escolha seu Gift Card e Recarregue sua UniTV
             </h2>
-            <p className="mt-2.5 text-sm sm:text-base text-slate-400">
+            <p className="mt-3 text-sm sm:text-base text-slate-400 leading-relaxed">
               Clique em qualquer plano para ver todos os detalhes, tirar dúvidas e finalizar sua recarga pelo WhatsApp via PIX.
             </p>
           </div>
 
           <PlanGiftCardGrid headingLevel="h3" />
 
-          {/* Fast Renewal Callout Strip right under Plans */}
+          {/* Fast Renewal Callout Strip right under Plans (Clean Obsidian Hairline) */}
           <div
             id="sec-teste-gratis"
-            className="mt-10 rounded-2xl p-[1.5px] bg-gradient-to-r from-emerald-500/60 via-orange-500/50 to-purple-600/60 shadow-md"
+            className="mt-12 obsidian-panel rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6"
           >
-            <div className="bg-slate-950 text-white rounded-[14px] p-5 sm:p-7 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
-              <div className="space-y-1.5 max-w-2xl">
-                <div className="text-xs font-bold uppercase tracking-wider text-emerald-400">
-                  Recarga e Renovação Rápida no App UniTV
-                </div>
-                <h3 className="text-lg sm:text-xl font-display font-extrabold">
-                  Compre sua Renovação ou Recarga na Hora via PIX
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Receba seu código de 16 dígitos pelo WhatsApp para renovar ou recarregar sua conta no app da UniTV
-                  sem perder nenhum dia acumulado.
-                </p>
+            <div className="space-y-1.5 max-w-2xl">
+              <div className="text-xs font-semibold tracking-[0.04em] uppercase text-emerald-400">
+                Recarga e Renovação Rápida no App UniTV
               </div>
-              <div className="w-full lg:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
-                <a
-                  href={getWhatsAppLink('renewal')}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[48px] px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold rounded-xl inline-flex items-center justify-center gap-2 shadow-md active:scale-[0.98]"
-                >
-                  <MessageCircle className="w-4 h-4 shrink-0" />
-                  <span>Comprar Recarga ou Renovação</span>
-                </a>
-                <Link
-                  to="/planos"
-                  className="min-h-[48px] px-4 py-3 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs sm:text-sm font-semibold rounded-xl inline-flex items-center justify-center gap-1.5 active:scale-[0.98]"
-                >
-                  <span>Ver planos</span>
-                  <ArrowRight className="w-4 h-4 text-orange-400" />
-                </Link>
-              </div>
+              <h3 className="text-lg sm:text-xl font-display font-bold tracking-[-0.02em] text-white">
+                Compre sua Renovação ou Recarga na Hora via PIX
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Receba seu código de 16 dígitos pelo WhatsApp para renovar ou recarregar sua conta no app da UniTV
+                sem perder nenhum dia acumulado.
+              </p>
+            </div>
+            <div className="w-full lg:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+              <a
+                href={getWhatsAppLink('renewal')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[48px] px-6 py-3 bg-[#059669] hover:bg-[#047857] text-white text-[13px] font-bold rounded-xl inline-flex items-center justify-center gap-2 shadow-[0_6px_20px_-8px_rgba(5,150,105,0.55)] active:scale-[0.98]"
+              >
+                <MessageCircle className="w-4 h-4 shrink-0" />
+                <span>Comprar Recarga ou Renovação</span>
+              </a>
+              <Link
+                to="/planos"
+                className="min-h-[48px] px-5 py-3 bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.12] text-slate-100 text-[13px] font-semibold rounded-xl inline-flex items-center justify-center gap-1.5 active:scale-[0.98]"
+              >
+                <span>Ver planos</span>
+                <ArrowRight className="w-4 h-4 text-orange-400" />
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
       {/* 3. COMO COMPRAR E ATIVAR SUA RECARGA UNITV — PASSO A PASSO EM 4 ETAPAS */}
-      <section id="sec-como-funciona" className="py-14 lg:py-18 bg-slate-50/80 border-b border-slate-200/90">
+      <section id="sec-como-funciona" className="py-16 lg:py-24 bg-[#f6f8fb] border-b border-slate-200/75">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <div className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-2">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-[#ea580c] mb-2.5">
               Fluxo Rápido · Do PIX até o Código de 16 Dígitos
             </div>
-            <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-slate-950 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[40px] font-display font-bold text-slate-950 tracking-[-0.03em] leading-[1.14]">
               Como Comprar e Ativar sua Recarga UniTV
             </h2>
-            <p className="mt-2 text-xs sm:text-sm text-slate-600">
+            <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
               Comprar sua assinatura ou recarga UniTV oficial é simples, seguro e acompanhado no WhatsApp:
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <div className="relative bg-white border border-slate-200/90 rounded-2xl p-6 space-y-3 shadow-2xs overflow-hidden">
-              <div
-                className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                aria-hidden="true"
-              />
-              <div className="inline-flex items-center px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200/70 text-xs font-mono-tabular font-bold text-orange-600">
-                PASSO 01
-              </div>
-              <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-3.5">
+              <div className="text-xs font-mono-tabular font-semibold text-[#ea580c]">01.</div>
+              <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 tracking-[-0.02em]">
                 Escolha seu Plano UniTV
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-relaxed">
                 Veja os planos UniTV:{' '}
-                <Link to="/planos/mensal" className="font-bold text-orange-600 hover:underline">
+                <Link to="/planos/mensal" className="font-semibold text-[#ea580c] hover:underline">
                   Mensal ({monthlyPlan.price})
                 </Link>
                 ,{' '}
-                <Link to="/planos/trimestral" className="font-bold text-orange-600 hover:underline">
+                <Link to="/planos/trimestral" className="font-semibold text-[#ea580c] hover:underline">
                   Trimestral ({quarterlyPlan.price})
                 </Link>{' '}
                 ou{' '}
-                <Link to="/planos/anual" className="font-bold text-orange-600 hover:underline">
+                <Link to="/planos/anual" className="font-semibold text-[#ea580c] hover:underline">
                   Anual ({annualPlan.price})
                 </Link>
                 , para ativar ou renovar no app da UniTV.
               </p>
             </div>
 
-            <div className="relative bg-white border border-slate-200/90 rounded-2xl p-6 space-y-3 shadow-2xs overflow-hidden">
-              <div
-                className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                aria-hidden="true"
-              />
-              <div className="inline-flex items-center px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200/70 text-xs font-mono-tabular font-bold text-orange-600">
-                PASSO 02
-              </div>
-              <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-3.5">
+              <div className="text-xs font-mono-tabular font-semibold text-[#ea580c]">02.</div>
+              <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 tracking-[-0.02em]">
                 Pague via PIX com Segurança
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-relaxed">
                 Comprar recarga UniTV via PIX é imediato. A confirmação do pagamento acontece em poucos instantes direto
                 no atendimento.
               </p>
             </div>
 
-            <div className="relative bg-white border border-slate-200/90 rounded-2xl p-6 space-y-3 shadow-2xs overflow-hidden">
-              <div
-                className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                aria-hidden="true"
-              />
-              <div className="inline-flex items-center px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200/70 text-xs font-mono-tabular font-bold text-orange-600">
-                PASSO 03
-              </div>
-              <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-3.5">
+              <div className="text-xs font-mono-tabular font-semibold text-[#ea580c]">03.</div>
+              <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 tracking-[-0.02em]">
                 Código UniTV na Hora
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-relaxed">
                 Assim que confirmado, você recebe imediatamente no WhatsApp seu código oficial de recarga de 16 dígitos
                 pronto para uso.
               </p>
             </div>
 
-            <div className="relative bg-white border border-slate-200/90 rounded-2xl p-6 space-y-3 shadow-2xs overflow-hidden">
-              <div
-                className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                aria-hidden="true"
-              />
-              <div className="inline-flex items-center px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200/70 text-xs font-mono-tabular font-bold text-orange-600">
-                PASSO 04
-              </div>
-              <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-3.5">
+              <div className="text-xs font-mono-tabular font-semibold text-[#ea580c]">04.</div>
+              <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 tracking-[-0.02em]">
                 Ative e Vincule sua Conta
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Abra o app UniTV em <strong>Perfil &gt; Código de Recarga</strong>, digite os 16 números, vincule sua
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Abra o app UniTV em <strong className="text-slate-900">Perfil &gt; Código de Recarga</strong>, digite os 16 números, vincule sua
                 conta e aproveite todo o catálogo!
               </p>
             </div>
@@ -543,23 +501,23 @@ export const HomePage: React.FC = () => {
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
               {quickInstallDevices.map((dev) => {
                 const DevIcon = dev.icon;
                 return (
                   <Link
                     key={dev.title}
                     to={dev.path}
-                    className="group bg-slate-950 hover:bg-slate-900 text-white rounded-2xl p-5 border border-slate-800 hover:border-orange-500/70 transition-all flex items-start justify-between gap-3 shadow-sm active:scale-[0.99]"
+                    className="group bg-[#070b14] hover:bg-[#0d1426] text-white rounded-2xl p-6 border border-white/[0.08] hover:border-orange-400/50 transition-all duration-200 flex items-start justify-between gap-3 active:scale-[0.99]"
                   >
-                    <div className="space-y-2">
-                      <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 flex items-center justify-center text-white shadow-xs">
+                    <div className="space-y-3">
+                      <div className="w-10 h-10 rounded-xl bg-white/[0.06] border border-white/[0.1] flex items-center justify-center text-orange-400 group-hover:bg-orange-500/15 transition-colors">
                         <DevIcon className="w-5 h-5" />
                       </div>
-                      <h3 className="text-sm sm:text-base font-display font-extrabold text-white group-hover:text-orange-400 transition-colors">
+                      <h3 className="text-sm sm:text-base font-display font-bold text-white group-hover:text-orange-300 transition-colors">
                         {dev.title}
                       </h3>
-                      <p className="text-xs text-slate-400">{dev.subtitle}</p>
+                      <p className="text-xs text-slate-400 leading-relaxed">{dev.subtitle}</p>
                     </div>
                     <ArrowRight className="w-4 h-4 text-slate-500 group-hover:text-orange-400 group-hover:translate-x-0.5 transition-all shrink-0 mt-1" />
                   </Link>
@@ -568,18 +526,18 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Connection Tip Bar */}
-            <div className="mt-4 bg-orange-50/70 border border-orange-200/80 rounded-xl px-4 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-700">
-              <div className="flex items-center gap-2">
-                <Wifi className="w-4 h-4 text-orange-600 shrink-0" />
+            <div className="mt-5 bg-[#f6f8fb] border border-slate-200/80 rounded-xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-[13px] text-slate-700">
+              <div className="flex items-center gap-2.5">
+                <Wifi className="w-4 h-4 text-[#ea580c] shrink-0" />
                 <span>
-                  <strong className="text-slate-950">Dica rápida de estabilidade:</strong> Para melhor qualidade na TV
+                  <strong className="text-slate-950 font-semibold">Dica rápida de estabilidade:</strong> Para melhor qualidade na TV
                   Box ou Smart TV, use internet via cabo de rede (Ethernet) ou Wi-Fi 5GHz com pelo menos 15 Mbps
                   estáveis.
                 </span>
               </div>
               <a
                 href="#planos"
-                className="font-bold text-orange-600 hover:text-orange-700 shrink-0 inline-flex items-center gap-1"
+                className="font-bold text-[#ea580c] hover:text-orange-700 shrink-0 inline-flex items-center gap-1"
               >
                 <span>Escolher plano</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -588,39 +546,39 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* 3 Pro Tips Cards (Vincular Conta, Estabilidade TV Box, Aparelho Recomendado) */}
-          <div id="sec-dicas-uso" className="pt-4 border-t border-slate-200/80">
+          <div id="sec-dicas-uso" className="pt-8 border-t border-slate-200/80">
             <div className="max-w-2xl mb-8">
-              <div className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-2">
+              <div className="text-xs font-semibold tracking-[0.04em] uppercase text-[#ea580c] mb-2">
                 Dicas Essenciais para Usar sua Assinatura UniTV
               </div>
-              <h2 className="text-xl sm:text-2xl font-display font-extrabold text-slate-950 tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-display font-bold text-slate-950 tracking-[-0.03em]">
                 Prepare seu aparelho e proteja seu código de recarga
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6">
               {usageProTips.map((tip) => {
                 const TipIcon = tip.icon;
                 return (
                   <div
                     key={tip.title}
-                    className="bg-slate-50/90 border border-slate-200/90 rounded-2xl p-5 sm:p-6 flex flex-col justify-between space-y-4"
+                    className="studio-card rounded-2xl p-6 flex flex-col justify-between space-y-5"
                   >
-                    <div className="space-y-2.5">
+                    <div className="space-y-3">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-orange-600">
+                        <span className="text-[11px] font-semibold uppercase tracking-[0.04em] text-[#ea580c]">
                           {tip.kicker}
                         </span>
                         <TipIcon className="w-4 h-4 text-slate-400" />
                       </div>
-                      <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950">
+                      <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 tracking-[-0.02em]">
                         {tip.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{tip.description}</p>
+                      <p className="text-sm text-slate-600 leading-relaxed">{tip.description}</p>
                     </div>
                     <Link
                       to={tip.linkPath}
-                      className="inline-flex items-center gap-1 text-xs font-bold text-orange-600 hover:text-orange-700 pt-2 border-t border-slate-200/70"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#ea580c] hover:text-orange-700 pt-3.5 border-t border-slate-100"
                     >
                       <span>{tip.linkLabel}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -637,40 +595,40 @@ export const HomePage: React.FC = () => {
       <CustomerTestimonialsSection showAllByDefault={false} />
 
       {/* 6. NAVEGAÇÃO POR TÓPICOS (TUDO ORGANIZADO EM SUAS PÁGINAS) */}
-      <section id="sec-topicos" className="py-14 lg:py-20 bg-white border-b border-slate-200/90">
+      <section id="sec-topicos" className="py-16 lg:py-24 bg-white border-b border-slate-200/75">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
-            <div className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-2">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-[#ea580c] mb-2">
               Central Completa do Portal
             </div>
-            <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-slate-950 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[40px] font-display font-bold text-slate-950 tracking-[-0.03em] leading-[1.15]">
               Mais informações organizadas por tópico
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-slate-600">
+            <p className="mt-2.5 text-sm sm:text-base text-slate-600">
               Acesse diretamente qualquer seção do portal para consultar tutoriais detalhados, regras e artigos:
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
             {topicHubCards.map((item) => {
               const IconComponent = item.icon;
               return (
                 <Link
                   key={item.path}
                   to={item.path}
-                  className="group bg-slate-50/90 hover:bg-white border border-slate-200/90 hover:border-orange-500/60 rounded-2xl p-5 sm:p-6 flex flex-col justify-between shadow-2xs hover:shadow-md transition-all active:scale-[0.99]"
+                  className="group studio-card rounded-2xl p-6 flex flex-col justify-between active:scale-[0.99]"
                 >
-                  <div className="space-y-3">
-                    <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 flex items-center justify-center text-white shadow-xs">
+                  <div className="space-y-3.5">
+                    <div className="w-10 h-10 rounded-xl bg-[#f6f8fb] border border-slate-200/80 flex items-center justify-center text-[#ea580c] group-hover:bg-[#070b14] group-hover:text-white group-hover:border-[#070b14] transition-colors">
                       <IconComponent className="w-5 h-5" aria-hidden="true" />
                     </div>
-                    <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950 group-hover:text-orange-600 transition-colors">
+                    <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 group-hover:text-[#ea580c] transition-colors tracking-[-0.02em]">
                       {item.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{item.description}</p>
+                    <p className="text-sm text-slate-600 leading-relaxed">{item.description}</p>
                   </div>
 
-                  <div className="mt-5 pt-3 border-t border-slate-200/70 inline-flex items-center justify-between text-xs font-bold text-orange-600">
+                  <div className="mt-5 pt-3.5 border-t border-slate-100 inline-flex items-center justify-between text-xs font-bold text-slate-900 group-hover:text-[#ea580c] transition-colors">
                     <span>{item.linkText}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                   </div>
@@ -713,10 +671,10 @@ export const HomePage: React.FC = () => {
                 <Link
                   key={guide.path}
                   to={guide.path}
-                  className="min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-orange-50/70 border border-slate-200/80 hover:border-orange-300 text-xs font-semibold text-slate-700 hover:text-slate-950 flex items-center justify-between gap-2 transition-colors"
+                  className="min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl bg-[#f6f8fb] hover:bg-orange-50/60 border border-slate-200/80 hover:border-orange-300/80 text-xs font-semibold text-slate-700 hover:text-slate-950 flex items-center justify-between gap-2 transition-colors"
                 >
                   <span className="truncate min-w-0">{guide.label}</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-orange-500 shrink-0" />
+                  <ArrowRight className="w-3.5 h-3.5 text-[#ea580c] shrink-0" />
                 </Link>
               ))}
             </div>
@@ -725,13 +683,13 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 7. DÚVIDAS RÁPIDAS ANTES DE ASSINAR */}
-      <section id="sec-faq" className="py-14 lg:py-20 bg-slate-50/70 border-b border-slate-200/90">
+      <section id="sec-faq" className="py-16 lg:py-24 bg-[#f6f8fb] border-b border-slate-200/70">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-8 sm:mb-10">
-            <div className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-2">
+          <div className="text-center mb-10 sm:mb-12">
+            <div className="text-xs font-semibold uppercase tracking-[0.06em] text-[#ea580c] mb-2.5">
               Dúvidas sobre Recarga e Assinatura UniTV
             </div>
-            <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-slate-950 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-bold text-[#070b14] tracking-[-0.03em]">
               Perguntas Frequentes Antes de Comprar
             </h2>
           </div>
@@ -742,29 +700,27 @@ export const HomePage: React.FC = () => {
               return (
                 <div
                   key={faq.id}
-                  className={`rounded-2xl overflow-hidden transition-all border ${
-                    isOpen
-                      ? 'bg-white border-orange-500/60 shadow-md'
-                      : 'bg-white border-slate-200/90 hover:border-slate-300'
+                  className={`rounded-2xl overflow-hidden transition-all studio-card ${
+                    isOpen ? 'border-[#ea580c]/40 ring-1 ring-[#ea580c]/15' : 'hover:border-slate-300'
                   }`}
                 >
                   <button
                     type="button"
                     onClick={() => setOpenFaqId(isOpen ? null : faq.id)}
-                    className="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4"
+                    className="w-full px-5 sm:px-6 py-4.5 text-left flex items-center justify-between gap-4"
                     aria-expanded={isOpen}
                   >
-                    <span className="text-sm sm:text-base font-bold text-slate-950 leading-snug">
+                    <span className="text-sm sm:text-[15px] font-bold text-[#070b14] leading-snug">
                       {faq.question}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 text-slate-500 shrink-0 transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-orange-600' : ''
+                      className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#ea580c]' : ''
                       }`}
                     />
                   </button>
                   {isOpen && (
-                    <div className="px-5 sm:px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                    <div className="px-5 sm:px-6 pb-5 pt-2 text-sm text-slate-600 leading-[1.7] border-t border-slate-100">
                       <p>{faq.answer}</p>
                     </div>
                   )}
@@ -773,10 +729,10 @@ export const HomePage: React.FC = () => {
             })}
           </div>
 
-          <div className="mt-6 text-center">
+          <div className="mt-8 text-center">
             <Link
               to="/duvidas-frequentes"
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-orange-600 hover:text-orange-700 py-2 px-4"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#ea580c] hover:text-[#c2410c] py-2 px-4 transition-colors"
             >
               <span>Ver todas as perguntas frequentes</span>
               <ArrowRight className="w-4 h-4" />
@@ -785,66 +741,56 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 8. CHAMADA FINAL COM BOTÕES DIRETOS POR PLANO (ESTILO CHECKOUT RÁPIDO) */}
-      <section className="relative py-14 lg:py-20 bg-[#030712] text-white overflow-hidden">
-        <div
-          className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[min(520px,100vw)] h-[260px] rounded-full bg-gradient-to-r from-orange-500/20 via-rose-500/15 to-purple-600/20 blur-3xl"
-          aria-hidden="true"
-        />
+      {/* 8. CHAMADA FINAL OBSIDIAN */}
+      <section className="relative py-16 lg:py-24 bg-[#070b14] obsidian-hero-glow text-white overflow-hidden">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.04em] uppercase text-emerald-400">
             <ShieldCheck className="w-4 h-4" />
             <span>Comprar Recarga UniTV Oficial · Ativação na Hora via PIX</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold tracking-tight leading-tight">
+          <h2 className="text-2xl sm:text-3xl lg:text-[42px] font-display font-bold tracking-[-0.03em] leading-[1.12] max-w-3xl mx-auto">
             Escolha seu plano para comprar a renovação ou recarga no app da UniTV
           </h2>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto leading-[1.7]">
             Receba seu código oficial de 16 dígitos imediatamente no WhatsApp após a confirmação do PIX, com suporte
             humano para ativar e renovar.
           </p>
 
-          {/* Direct Plan Checkout Buttons */}
-          <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          {/* Direct Plan Checkout Buttons (1 primary emerald + 3 calm hairline) */}
+          <div className="pt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             <a
               href={getWhatsAppLink('renewal')}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/20 active:scale-[0.98]"
+              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[13px] font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all shadow-[0_8px_24px_-8px_rgba(5,150,105,0.55)] active:scale-[0.98]"
             >
               <MessageCircle className="w-4 h-4 shrink-0" />
-              <span>Renovar ou Recarregar Agora</span>
+              <span>Renovar Agora</span>
             </a>
 
-            <a
-              href={buildWhatsAppUrl(config.whatsapp.rawNumber, monthlyPlan.whatsappMessage)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-bold text-white bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-orange-500/60 rounded-xl transition-all active:scale-[0.98]"
+            <Link
+              to="/planos/mensal"
+              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[13px] font-semibold text-white bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.1] hover:border-white/[0.2] rounded-xl transition-all active:scale-[0.98]"
             >
-              <span>Recarga Mensal ({monthlyPlan.price})</span>
-            </a>
+              <span>Mensal · <span className="font-mono-tabular">{monthlyPlan.price}</span></span>
+            </Link>
 
-            <a
-              href={buildWhatsAppUrl(config.whatsapp.rawNumber, quarterlyPlan.whatsappMessage)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-bold text-white bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-orange-500/60 rounded-xl transition-all active:scale-[0.98]"
+            <Link
+              to="/planos/trimestral"
+              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[13px] font-semibold text-white bg-white/[0.04] hover:bg-white/[0.09] border border-violet-400/40 hover:border-violet-400/70 rounded-xl transition-all active:scale-[0.98]"
             >
-              <span>Recarga Trimestral ({quarterlyPlan.price})</span>
-            </a>
+              <span>Trimestral · <span className="font-mono-tabular">{quarterlyPlan.price}</span></span>
+            </Link>
 
-            <a
-              href={buildWhatsAppUrl(config.whatsapp.rawNumber, annualPlan.whatsappMessage)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl transition-all shadow-lg shadow-orange-500/20 active:scale-[0.98]"
+            <Link
+              to="/planos/anual"
+              className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[13px] font-semibold text-white bg-white/[0.04] hover:bg-white/[0.09] border border-orange-400/40 hover:border-orange-400/70 rounded-xl transition-all active:scale-[0.98]"
             >
-              <span>Recarga Anual ({annualPlan.price})</span>
-            </a>
+              <span>Anual · <span className="font-mono-tabular">{annualPlan.price}</span></span>
+            </Link>
           </div>
 
-          <p className="text-xs text-slate-400 pt-1">
+          <p className="text-xs text-slate-400 pt-2">
             Precisa renovar sua assinatura UniTV ou tirar dúvidas antes de comprar?{' '}
             <Link to="/duvidas-frequentes" className="text-orange-400 hover:text-orange-300 font-semibold underline">
               Consulte nossas perguntas frequentes

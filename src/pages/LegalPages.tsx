@@ -21,10 +21,10 @@ export const PrivacyPolicyPage: React.FC = () => {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-slate-950 text-white py-12 lg:py-16 border-b border-slate-800">
+      <section className="bg-[#070b14] obsidian-hero-glow text-white py-14 lg:py-20 border-b border-white/[0.08]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
-          <h1 className="text-3xl sm:text-4xl font-display font-extrabold tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-display font-bold tracking-[-0.03em] leading-[1.1]">
             Política de Privacidade e Proteção de Dados (LGPD)
           </h1>
           <p className="mt-3 text-sm text-slate-300">
@@ -34,8 +34,8 @@ export const PrivacyPolicyPage: React.FC = () => {
       </section>
 
       <section className="py-14 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm sm:text-base text-slate-700 leading-relaxed">
-          <h2 className="text-xl font-bold text-slate-950">1. Compromisso com a Privacidade</h2>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm sm:text-base text-slate-700 leading-[1.75]">
+          <h2 className="text-xl font-display font-bold text-[#070b14]">1. Compromisso com a Privacidade</h2>
           <p>
             Este portal comercial autorizado da <strong>{config.brandName}</strong> respeita a privacidade de todos
             os visitantes e atua em estrita observância à Lei Geral de Proteção de Dados Pessoais (LGPD — Lei
@@ -96,10 +96,10 @@ export const TermsOfUsePage: React.FC = () => {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-slate-950 text-white py-12 lg:py-16 border-b border-slate-800">
+      <section className="bg-[#070b14] obsidian-hero-glow text-white py-14 lg:py-20 border-b border-white/[0.08]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
-          <h1 className="text-3xl sm:text-4xl font-display font-extrabold tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-display font-bold tracking-[-0.03em] leading-[1.1]">
             Termos de Uso e Avisos Comerciais
           </h1>
           <p className="mt-3 text-sm text-slate-300">
@@ -109,8 +109,8 @@ export const TermsOfUsePage: React.FC = () => {
       </section>
 
       <section className="py-14 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm sm:text-base text-slate-700 leading-relaxed">
-          <h2 className="text-xl font-bold text-slate-950">1. Natureza do Portal Comercial</h2>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm sm:text-base text-slate-700 leading-[1.75]">
+          <h2 className="text-xl font-display font-bold text-[#070b14]">1. Natureza do Portal Comercial</h2>
           <p>{config.commercialDisclaimer}</p>
 
           <h2 className="text-xl font-bold text-slate-950">2. Requisitos de Compatibilidade e Internet</h2>
@@ -167,17 +167,17 @@ export const ContactPage: React.FC = () => {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-slate-950 text-white py-14 lg:py-20 border-b border-slate-800">
+      <section className="bg-[#070b14] obsidian-hero-glow text-white py-14 lg:py-20 border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
           <div className="max-w-3xl space-y-4">
-            <div className="text-xs font-semibold text-orange-400">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-orange-400">
               Canal Oficial de Atendimento · Resposta Rápida via WhatsApp
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-[-0.035em] leading-[1.08]">
               Fale com Nossa Equipe pelo WhatsApp
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-300 leading-[1.7]">
               Precisa de ajuda para instalar a UniTV na sua TV, quer consultar o teste grátis ou adquirir seu código
               de recarga de 16 dígitos? Nosso atendimento é rápido e humanizado.
             </p>
@@ -185,36 +185,36 @@ export const ContactPage: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-14 lg:py-20 bg-white">
+      <section className="py-14 lg:py-20 bg-[#f6f8fb]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             {/* Direct Contact Info (5 cols) */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-5">
-                <h2 className="text-xl font-display font-bold text-slate-950">
+              <div className="studio-card rounded-2xl p-6 sm:p-8 space-y-5">
+                <h2 className="text-xl font-display font-bold tracking-[-0.02em] text-[#070b14]">
                   Informações de Atendimento Direto
                 </h2>
                 <div className="space-y-4 text-sm text-slate-600">
                   <div className="flex items-start gap-3">
-                    <MessageCircle className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                    <MessageCircle className="w-5 h-5 text-[#059669] shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-slate-900">WhatsApp Oficial</div>
+                      <div className="font-bold text-[#070b14]">WhatsApp Oficial</div>
                       <div className="font-mono-tabular text-base text-slate-800 mt-0.5">
                         {config.whatsapp.formattedNumber}
                       </div>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
-                    <Clock className="w-5 h-5 text-orange-600 shrink-0 mt-0.5" />
+                    <Clock className="w-5 h-5 text-[#ea580c] shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-slate-900">Horário de Atendimento</div>
+                      <div className="font-bold text-[#070b14]">Horário de Atendimento</div>
                       <div className="mt-0.5">{config.whatsapp.supportHours}</div>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
-                    <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                    <ShieldCheck className="w-5 h-5 text-[#059669] shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-slate-900">Atendimento Seguro</div>
+                      <div className="font-bold text-[#070b14]">Atendimento Seguro</div>
                       <div className="mt-0.5">
                         Suporte completo para instalação, ativação de código de 16 dígitos e renovação.
                       </div>
@@ -227,7 +227,7 @@ export const ContactPage: React.FC = () => {
                     href={getWhatsAppLink('contact')}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl transition-colors text-center"
+                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all shadow-[0_8px_24px_-8px_rgba(5,150,105,0.5)] text-center"
                   >
                     <MessageCircle className="w-4 h-4 shrink-0" />
                     <span>Abrir Conversa no WhatsApp Agora</span>
@@ -238,8 +238,8 @@ export const ContactPage: React.FC = () => {
 
             {/* Interactive Pre-Fill Form for WhatsApp (7 cols) */}
             <div className="lg:col-span-7">
-              <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
-                <h2 className="text-xl font-display font-bold text-slate-950 mb-2">
+              <div className="studio-card rounded-2xl p-6 sm:p-8">
+                <h2 className="text-xl font-display font-bold tracking-[-0.02em] text-[#070b14] mb-2">
                   Iniciar Atendimento Personalizado
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 mb-6">
@@ -312,7 +312,7 @@ export const ContactPage: React.FC = () => {
                   <div className="pt-2">
                     <button
                       type="submit"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-slate-950 hover:bg-slate-800 rounded-xl transition-colors"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-[#070b14] hover:bg-slate-800 rounded-xl transition-colors"
                     >
                       <Send className="w-4 h-4" />
                       <span>Enviar Mensagem para o WhatsApp</span>

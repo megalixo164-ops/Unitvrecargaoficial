@@ -90,12 +90,7 @@ export const PlanDetailPage: React.FC = () => {
       />
 
       {/* Hero Product Showcase (Dark Gift Card Theme) */}
-      <section className="relative bg-[#050a18] text-white py-10 sm:py-14 lg:py-20 border-b border-slate-800/90 overflow-hidden">
-        <div
-          className="pointer-events-none absolute -top-32 left-1/3 w-[min(560px,100vw)] h-[560px] rounded-full bg-gradient-to-tr from-sky-600/15 via-violet-600/20 to-orange-500/15 blur-3xl"
-          aria-hidden="true"
-        />
-
+      <section className="relative bg-[#070b14] obsidian-hero-glow text-white py-10 sm:py-14 lg:py-20 border-b border-white/[0.08] overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Breadcrumbs items={breadcrumbs} dark />
 
@@ -347,7 +342,7 @@ export const PlanDetailPage: React.FC = () => {
       </section>
 
       {/* Compare Other Gift Cards */}
-      <section className="py-12 sm:py-16 bg-[#050a18] text-white border-b border-slate-800">
+      <section className="py-14 sm:py-18 bg-[#070b14] text-white border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>

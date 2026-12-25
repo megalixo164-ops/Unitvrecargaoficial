@@ -8,7 +8,6 @@ export const Header: React.FC = () => {
   const location = useLocation();
   const { config, getWhatsAppLink } = useSiteConfig();
 
-  // Map current route to contextual WhatsApp message key
   const getPageMessageKey = () => {
     const path = location.pathname;
     if (path.startsWith('/teste-gratis')) return 'freeTrial';
@@ -49,46 +48,36 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full max-w-full overflow-x-clip bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-[0_1px_3px_rgba(15,23,42,0.04)]">
-      {/* Top Sales Conversion & Authenticity Strip */}
-      <div className="bg-slate-950 text-white border-b border-slate-800/80 text-[11px] sm:text-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-2 overflow-hidden">
-          <div className="flex items-center gap-2 min-w-0 flex-1 font-medium text-slate-200">
-            <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" aria-hidden="true" />
-            <span className="font-bold text-orange-400 shrink-0">UNITV OFICIAL</span>
-            <span aria-hidden="true" className="text-slate-600 shrink-0">|</span>
-            <span className="truncate min-w-0">
-              <strong className="text-white">R$ 24,15/mês</strong> (no Anual) · Código na hora após o PIX
+    <header className="sticky top-0 z-40 w-full max-w-full overflow-x-clip bg-white/92 backdrop-blur-xl border-b border-slate-200/75">
+      {/* Slim editorial announcement bar (no decorative status dots or rainbow bar) */}
+      <div className="bg-[#070b14] text-slate-300 border-b border-white/[0.06] text-[11px] sm:text-xs">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-3 overflow-hidden">
+          <div className="flex items-center gap-2 min-w-0 flex-1 tracking-[0.01em]">
+            <span className="font-semibold text-white shrink-0">UniTV Oficial</span>
+            <span aria-hidden="true" className="text-slate-600 shrink-0">·</span>
+            <span className="truncate min-w-0 text-slate-300">
+              A partir de <strong className="font-mono-tabular text-white font-semibold">R$ 24,15/mês</strong> no Anual · Código entregue na hora via PIX
             </span>
           </div>
-          <div className="hidden sm:flex items-center gap-3 shrink-0 font-semibold">
-            <Link to="/teste-gratis" className="text-emerald-400 hover:text-emerald-300 transition-colors">
+          <div className="hidden sm:flex items-center gap-4 shrink-0 font-medium">
+            <Link to="/teste-gratis" className="text-slate-300 hover:text-white transition-colors">
               Teste Grátis 3 Dias
             </Link>
             <span aria-hidden="true" className="text-slate-700">·</span>
-            <Link to="/como-instalar" className="text-slate-300 hover:text-white transition-colors">
-              Baixar App
-            </Link>
-            <span aria-hidden="true" className="text-slate-700">·</span>
             <Link to="/planos" className="text-orange-400 hover:text-orange-300 transition-colors">
-              Explorar Ofertas →
+              Ver Planos →
             </Link>
           </div>
         </div>
       </div>
 
-      {/* Subtle Top Brand Gradient Accent Line */}
-      <div
-        className="h-[2.5px] w-full bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-        aria-hidden="true"
-      />
-
-      <div className="max-w-7xl mx-auto flex items-center justify-between gap-3 sm:gap-8 px-4 sm:px-6 lg:px-8 h-16">
-        {/* Zone 1: Brand Title / Official Logo (single-line) */}
+      {/* Main 3-zone top bar: clean typography links with underline indicator */}
+      <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 sm:gap-8 px-4 sm:px-6 lg:px-8 h-[68px]">
+        {/* Zone 1: Brand lockup */}
         <Link
           to="/"
           onClick={() => setMobileMenuOpen(false)}
-          className="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-950 whitespace-nowrap shrink-0 min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 rounded-lg"
+          className="flex items-center gap-2.5 text-slate-950 whitespace-nowrap shrink-0 min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 rounded-lg"
           aria-label="UniTV Página Inicial"
         >
           <picture className="shrink-0">
@@ -96,57 +85,60 @@ export const Header: React.FC = () => {
             <img
               src={config.officialLogoUrl}
               alt="Logotipo Oficial UniTV"
-              width={36}
-              height={36}
+              width={34}
+              height={34}
               loading="eager"
               decoding="async"
               fetchPriority="high"
-              className="h-9 w-9 object-contain mix-blend-multiply"
+              className="h-8.5 w-8.5 object-contain mix-blend-multiply"
             />
           </picture>
-          <span className="font-display text-xl tracking-tight">UniTV</span>
+          <span className="font-display font-bold text-[22px] tracking-[-0.03em]">UniTV</span>
         </Link>
 
-        {/* Zone 2: 5 Concise Single-Line Navigation Links */}
-        <nav aria-label="Navegação Principal" className="hidden md:flex items-center gap-1 lg:gap-2 text-sm font-medium">
+        {/* Zone 2: Clean typographic nav links with subtle active underline */}
+        <nav aria-label="Navegação Principal" className="hidden md:flex items-center gap-7 lg:gap-8 text-[14px]">
           {primaryNavLinks.map((item) => {
             const active = isActive(item.path);
-            const isPlans = item.path === '/planos';
             return (
               <Link
                 key={item.path}
                 to={item.path}
-                className={`whitespace-nowrap shrink-0 px-3.5 py-2 rounded-xl transition-all ${
+                className={`relative py-2 whitespace-nowrap shrink-0 transition-colors duration-150 ${
                   active
-                    ? 'bg-slate-950 text-white font-semibold shadow-xs'
-                    : isPlans
-                      ? 'bg-orange-50/90 text-orange-700 border border-orange-200/80 hover:bg-orange-100/80 font-semibold'
-                      : 'text-slate-600 hover:text-slate-950 hover:bg-slate-100/80'
+                    ? 'text-slate-950 font-bold'
+                    : 'text-slate-600 font-medium hover:text-slate-950'
                 }`}
               >
                 {item.label}
+                <span
+                  aria-hidden="true"
+                  className={`absolute inset-x-0 -bottom-[1px] h-[2px] rounded-full transition-opacity duration-150 ${
+                    active ? 'bg-[#ea580c] opacity-100' : 'opacity-0'
+                  }`}
+                />
               </Link>
             );
           })}
         </nav>
 
-        {/* Zone 3: 1 Primary Action + Mobile Menu Trigger */}
+        {/* Zone 3: Single crisp primary action + mobile trigger */}
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <a
             href={getWhatsAppLink(getPageMessageKey())}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 min-h-[42px] px-3.5 sm:px-4 py-2 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all whitespace-nowrap shrink-0 shadow-sm shadow-emerald-600/20 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
+            className="inline-flex items-center justify-center gap-2 min-h-[42px] px-4 sm:px-5 py-2 text-[13px] font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all duration-150 whitespace-nowrap shrink-0 shadow-[0_1px_2px_rgba(5,150,105,0.2),0_6px_16px_-6px_rgba(5,150,105,0.45)] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
           >
             <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span className="hidden sm:inline">Atendimento WhatsApp</span>
+            <span className="hidden sm:inline">WhatsApp</span>
             <span className="sm:hidden">WhatsApp</span>
           </a>
 
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden inline-flex items-center justify-center min-h-[44px] min-w-[44px] p-2 rounded-xl text-slate-700 hover:text-slate-950 bg-slate-100/80 hover:bg-slate-200/70 transition-colors active:scale-[0.96]"
+            className="md:hidden inline-flex items-center justify-center min-h-[44px] min-w-[44px] p-2 rounded-xl text-slate-800 hover:text-slate-950 bg-slate-100 hover:bg-slate-200/80 transition-colors active:scale-[0.96]"
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
           >
@@ -157,8 +149,8 @@ export const Header: React.FC = () => {
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-2xl max-h-[calc(100vh-4.25rem)] max-h-[calc(100dvh-4.25rem)] overflow-y-auto">
-          <div className="grid grid-cols-1 gap-1.5">
+        <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-2xl max-h-[calc(100dvh-6rem)] overflow-y-auto">
+          <div className="divide-y divide-slate-100 border border-slate-200/80 rounded-2xl overflow-hidden bg-white">
             {allMobileLinks.map((item) => {
               const active = isActive(item.path);
               const isPlans = item.path === '/planos';
@@ -167,39 +159,25 @@ export const Header: React.FC = () => {
                   key={item.path}
                   to={item.path}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`min-h-[48px] flex items-center justify-between gap-2 px-4 py-3 rounded-xl text-sm font-semibold transition-all active:scale-[0.99] ${
-                    isPlans
-                      ? active
-                        ? 'bg-gradient-to-r from-orange-600 via-rose-600 to-purple-700 text-white shadow-sm'
-                        : 'bg-gradient-to-r from-orange-50 via-rose-50/70 to-purple-50/60 text-orange-950 border border-orange-300/80 shadow-2xs'
-                      : active
-                        ? 'bg-slate-950 text-white shadow-xs'
-                        : 'bg-slate-50/80 text-slate-800 hover:bg-slate-100 border border-slate-200/60'
+                  className={`min-h-[48px] flex items-center justify-between gap-2 px-4 py-3 text-sm font-semibold transition-colors ${
+                    active
+                      ? 'bg-[#070b14] text-white'
+                      : isPlans
+                        ? 'bg-orange-50/70 text-slate-950 hover:bg-orange-50'
+                        : 'text-slate-800 hover:bg-slate-50'
                   }`}
                 >
-                  <div className="flex items-center gap-2 min-w-0 flex-wrap">
+                  <div className="flex items-center gap-2 min-w-0">
                     <span className="truncate">{item.label}</span>
-                    {isPlans && (
-                      <span
-                        className={`text-[11px] font-mono-tabular font-bold px-2 py-0.5 rounded-md shrink-0 ${
-                          active
-                            ? 'bg-white/20 text-white'
-                            : 'bg-orange-100/90 text-orange-700'
-                        }`}
-                      >
-                        R$ 29,90+
+                    {isPlans && !active && (
+                      <span className="text-[11px] font-mono-tabular font-semibold text-orange-700 shrink-0">
+                        · R$ 29,90+
                       </span>
                     )}
                   </div>
                   <ChevronRight
                     className={`w-4 h-4 shrink-0 ${
-                      isPlans
-                        ? active
-                          ? 'text-white'
-                          : 'text-orange-600'
-                        : active
-                          ? 'text-orange-400'
-                          : 'text-slate-400'
+                      active ? 'text-orange-400' : 'text-slate-400'
                     }`}
                   />
                 </Link>
@@ -207,13 +185,13 @@ export const Header: React.FC = () => {
             })}
           </div>
 
-          <div className="pt-2">
+          <div className="pt-1">
             <a
               href={getWhatsAppLink(getPageMessageKey())}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shadow-md shadow-emerald-600/20 active:scale-[0.98]"
+              className="w-full min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 py-3.5 text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl shadow-sm active:scale-[0.98]"
             >
               <MessageCircle className="w-4 h-4 shrink-0" />
               <span>Falar com Suporte no WhatsApp</span>

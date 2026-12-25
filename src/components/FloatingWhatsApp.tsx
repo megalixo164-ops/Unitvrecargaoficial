@@ -27,10 +27,10 @@ export const FloatingWhatsApp: React.FC = () => {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Falar com suporte UniTV pelo WhatsApp"
-        className="group flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
+        className="group flex items-center gap-2.5 bg-[#059669] hover:bg-[#047857] text-white px-5 py-3 rounded-full shadow-[0_8px_28px_-6px_rgba(5,150,105,0.55)] hover:shadow-[0_12px_32px_-6px_rgba(5,150,105,0.68)] transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 active:scale-[0.98]"
       >
-        <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
-        <span className="text-sm font-semibold whitespace-nowrap">Falar no WhatsApp</span>
+        <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+        <span className="text-[13px] font-bold tracking-[-0.01em] whitespace-nowrap">Falar no WhatsApp</span>
       </a>
     </div>
   );

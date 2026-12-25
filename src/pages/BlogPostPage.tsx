@@ -89,7 +89,7 @@ export const BlogPostPage: React.FC = () => {
       />
 
       {/* Article Header */}
-      <section className="bg-slate-950 text-white py-12 lg:py-16 border-b border-slate-800">
+      <section className="bg-[#070b14] obsidian-hero-glow text-white py-12 lg:py-16 border-b border-white/[0.08]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
 
@@ -103,17 +103,17 @@ export const BlogPostPage: React.FC = () => {
               <span>Atualizado em {post.updatedAt}</span>
             </div>
 
-            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold tracking-tight leading-tight">
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-display font-bold tracking-[-0.03em] leading-[1.12]">
               {post.title}
             </h1>
 
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">{post.excerpt}</p>
+            <p className="text-base sm:text-lg text-slate-300 leading-[1.7] max-w-3xl">{post.excerpt}</p>
           </div>
         </div>
       </section>
 
       {/* Main Article Body + Sidebar */}
-      <section className="py-12 lg:py-16 bg-white border-b border-slate-200">
+      <section className="py-12 lg:py-16 bg-white border-b border-slate-200/70">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Article Content (8 cols) */}
@@ -142,12 +142,12 @@ export const BlogPostPage: React.FC = () => {
 
               {post.sections.map((sec) => (
                 <section key={sec.id} id={sec.id} className="space-y-4 scroll-mt-24">
-                  <h2 className="text-xl sm:text-2xl font-display font-extrabold text-slate-950">
+                  <h2 className="text-xl sm:text-2xl font-display font-bold tracking-[-0.025em] text-[#070b14]">
                     {sec.heading}
                   </h2>
 
                   {sec.paragraphs.map((p, idx) => (
-                    <p key={idx} className="text-base text-slate-700 leading-relaxed">
+                    <p key={idx} className="text-base text-slate-700 leading-[1.75]">
                       {p}
                     </p>
                   ))}
@@ -155,10 +155,10 @@ export const BlogPostPage: React.FC = () => {
                   {sec.subSections && (
                     <div className="space-y-4 pt-2">
                       {sec.subSections.map((sub, sIdx) => (
-                        <div key={sIdx} className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-2">
-                          <h3 className="text-base font-bold text-slate-950">{sub.subHeading}</h3>
+                        <div key={sIdx} className="bg-[#f6f8fb] border border-slate-200/80 rounded-xl p-5 space-y-2">
+                          <h3 className="text-base font-display font-bold text-[#070b14]">{sub.subHeading}</h3>
                           {sub.content.map((c, cIdx) => (
-                            <p key={cIdx} className="text-sm text-slate-600 leading-relaxed">
+                            <p key={cIdx} className="text-sm text-slate-600 leading-[1.7]">
                               {c}
                             </p>
                           ))}
@@ -168,10 +168,10 @@ export const BlogPostPage: React.FC = () => {
                   )}
 
                   {sec.bullets && (
-                    <ul className="space-y-2.5 bg-slate-50 border border-slate-200 rounded-xl p-5">
+                    <ul className="space-y-2.5 bg-[#f6f8fb] border border-slate-200/80 rounded-xl p-5">
                       {sec.bullets.map((bullet, bIdx) => (
-                        <li key={bIdx} className="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
-                          <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                        <li key={bIdx} className="flex items-start gap-2.5 text-sm text-slate-700 leading-[1.65]">
+                          <CheckCircle2 className="w-4 h-4 text-[#059669] shrink-0 mt-0.5" />
                           <span>{bullet}</span>
                         </li>
                       ))}
@@ -180,7 +180,7 @@ export const BlogPostPage: React.FC = () => {
 
                   {sec.closingParagraphs &&
                     sec.closingParagraphs.map((cp, cpIdx) => (
-                      <p key={cpIdx} className="text-base text-slate-700 leading-relaxed">
+                      <p key={cpIdx} className="text-base text-slate-700 leading-[1.75]">
                         {cp}
                       </p>
                     ))}
@@ -190,7 +190,7 @@ export const BlogPostPage: React.FC = () => {
                       {sec.primaryLinkCta && (
                         <Link
                           to={sec.primaryLinkCta.url}
-                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 rounded-xl shadow-md shadow-orange-500/20 transition-all active:scale-[0.98] text-center"
+                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-[#070b14] hover:bg-slate-800 rounded-xl transition-all active:scale-[0.98] text-center"
                         >
                           <span>{sec.primaryLinkCta.label}</span>
                           <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -204,7 +204,7 @@ export const BlogPostPage: React.FC = () => {
                           )}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shadow-md shadow-emerald-600/20 transition-all active:scale-[0.98] text-center"
+                          className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl shadow-[0_8px_24px_-8px_rgba(5,150,105,0.5)] transition-all active:scale-[0.98] text-center"
                         >
                           <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                           <span>{sec.whatsappCta.label}</span>
@@ -229,15 +229,15 @@ export const BlogPostPage: React.FC = () => {
 
               {/* Article FAQ Section */}
               {post.faqSnippet.length > 0 && (
-                <section className="pt-6 border-t border-slate-200 space-y-4">
-                  <h2 className="text-xl font-display font-extrabold text-slate-950">
+                <section className="pt-6 border-t border-slate-200/80 space-y-4">
+                  <h2 className="text-xl font-display font-bold tracking-[-0.02em] text-[#070b14]">
                     Perguntas Rápidas sobre este Tópico
                   </h2>
                   <div className="space-y-3">
                     {post.faqSnippet.map((faq, idx) => (
-                      <div key={idx} className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-1.5">
-                        <h3 className="text-sm sm:text-base font-bold text-slate-900">{faq.question}</h3>
-                        <p className="text-sm text-slate-600 leading-relaxed">{faq.answer}</p>
+                      <div key={idx} className="bg-[#f6f8fb] border border-slate-200/80 rounded-xl p-5 space-y-1.5">
+                        <h3 className="text-sm sm:text-base font-bold text-[#070b14]">{faq.question}</h3>
+                        <p className="text-sm text-slate-600 leading-[1.7]">{faq.answer}</p>
                       </div>
                     ))}
                   </div>
@@ -245,22 +245,22 @@ export const BlogPostPage: React.FC = () => {
               )}
 
               {/* Contextual Article CTA */}
-              <div className="bg-slate-950 text-white rounded-2xl p-6 sm:p-8 space-y-4">
-                <h2 className="text-xl sm:text-2xl font-display font-bold">{post.ctaTitle}</h2>
-                <p className="text-sm text-slate-300 leading-relaxed">{post.ctaDescription}</p>
+              <div className="bg-[#070b14] obsidian-hero-glow border border-white/[0.08] text-white rounded-2xl p-6 sm:p-8 space-y-4">
+                <h2 className="text-xl sm:text-2xl font-display font-bold tracking-[-0.025em]">{post.ctaTitle}</h2>
+                <p className="text-sm text-slate-300 leading-[1.7]">{post.ctaDescription}</p>
                 <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
                   <a
                     href={buildWhatsAppUrl(config.whatsapp.rawNumber, post.whatsappCustomMessage)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors text-center"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all shadow-[0_8px_24px_-8px_rgba(5,150,105,0.5)] text-center"
                   >
                     <MessageCircle className="w-4 h-4 shrink-0" />
                     <span>Falar no WhatsApp Agora</span>
                   </a>
                   <Link
                     to="/planos"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-3 text-sm font-semibold text-white bg-slate-800 hover:bg-slate-700 rounded-xl transition-colors text-center"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-3 text-sm font-semibold text-white bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] rounded-xl transition-colors text-center"
                   >
                     <span>Conferir Planos e Preços</span>
                     <ArrowRight className="w-4 h-4 shrink-0" />
@@ -271,7 +271,7 @@ export const BlogPostPage: React.FC = () => {
               <div className="pt-4">
                 <Link
                   to="/blog"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-950"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#070b14]"
                 >
                   <ArrowLeft className="w-4 h-4" />
                   <span>Voltar para todos os artigos do Blog</span>
@@ -282,8 +282,8 @@ export const BlogPostPage: React.FC = () => {
             {/* Sidebar: Table of Contents & Strategic Internal Links (4 cols) */}
             <aside className="min-w-0 lg:col-span-4 space-y-6 lg:sticky lg:top-24">
               {/* Table of Contents */}
-              <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
-                <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+              <div className="bg-[#f6f8fb] border border-slate-200/80 rounded-2xl p-5 space-y-3">
+                <div className="text-xs font-bold uppercase tracking-[0.05em] text-slate-500">
                   Neste Artigo
                 </div>
                 <ul className="space-y-2 text-xs sm:text-sm">
@@ -291,7 +291,7 @@ export const BlogPostPage: React.FC = () => {
                     <li key={sec.id}>
                       <a
                         href={`#${sec.id}`}
-                        className="text-slate-700 hover:text-orange-600 font-medium transition-colors block"
+                        className="text-slate-700 hover:text-[#ea580c] font-medium transition-colors block"
                       >
                         {sec.heading}
                       </a>
@@ -301,17 +301,17 @@ export const BlogPostPage: React.FC = () => {
               </div>
 
               {/* Quick Conversion Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 space-y-3">
-                <div className="text-xs text-orange-400 font-semibold">Atendimento Rápido</div>
-                <h3 className="text-base font-bold">Precisa de suporte ou quer adquirir sua UniTV?</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
+              <div className="bg-[#070b14] border border-white/[0.08] text-white rounded-2xl p-5 space-y-3">
+                <div className="text-xs text-orange-400 font-semibold uppercase tracking-[0.04em]">Atendimento Rápido</div>
+                <h3 className="text-base font-display font-bold">Precisa de suporte ou quer adquirir sua UniTV?</h3>
+                <p className="text-xs text-slate-300 leading-[1.65]">
                   Receba o link de instalação atualizado ou seu código de recarga de 16 dígitos pelo WhatsApp.
                 </p>
                 <a
                   href={buildWhatsAppUrl(config.whatsapp.rawNumber, post.whatsappCustomMessage)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors"
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-xs font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>Chamar no WhatsApp</span>
@@ -320,8 +320,8 @@ export const BlogPostPage: React.FC = () => {
 
               {/* Related Articles */}
               {relatedPosts.length > 0 && (
-                <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
-                  <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <div className="bg-[#f6f8fb] border border-slate-200/80 rounded-2xl p-5 space-y-3">
+                  <div className="text-xs font-bold uppercase tracking-[0.05em] text-slate-500">
                     Artigos Relacionados
                   </div>
                   <div className="space-y-3">
@@ -329,10 +329,10 @@ export const BlogPostPage: React.FC = () => {
                       <Link
                         key={rel.id}
                         to={`/blog/${rel.slug}`}
-                        className="block p-3 bg-white border border-slate-200 rounded-xl hover:border-orange-500 transition-colors"
+                        className="block p-3.5 studio-card rounded-xl hover:border-[#ea580c]/50 transition-colors"
                       >
-                        <div className="text-xs font-bold text-slate-900 leading-snug">{rel.title}</div>
-                        <div className="text-[11px] text-orange-600 font-medium mt-1">
+                        <div className="text-xs font-bold text-[#070b14] leading-snug">{rel.title}</div>
+                        <div className="text-[11px] text-[#ea580c] font-semibold mt-1">
                           Ler guia →
                         </div>
                       </Link>

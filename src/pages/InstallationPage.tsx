@@ -60,20 +60,16 @@ export const InstallationPage: React.FC = () => {
       />
 
       {/* Page Hero */}
-      <section className="relative bg-[#030712] text-white py-12 sm:py-16 lg:py-20 border-b border-slate-800/90 overflow-hidden">
-        <div
-          className="pointer-events-none absolute -top-28 right-1/4 w-[min(460px,100vw)] h-[460px] rounded-full bg-gradient-to-tr from-orange-600/15 via-rose-600/15 to-purple-600/15 blur-3xl"
-          aria-hidden="true"
-        />
+      <section className="relative bg-[#070b14] obsidian-hero-glow text-white py-14 sm:py-16 lg:py-22 border-b border-white/[0.08] overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Breadcrumbs items={breadcrumbs} dark />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
-              <div className="text-xs font-bold uppercase tracking-wider text-orange-400">
+              <div className="text-xs font-semibold tracking-[0.04em] uppercase text-orange-400">
                 Central de Instalação Passo a Passo · Tutoriais por Dispositivo
               </div>
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight leading-tight">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-[-0.035em] leading-[1.1]">
                 Como Instalar a UniTV no seu Aparelho
               </h1>
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
@@ -130,20 +126,16 @@ export const InstallationPage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Left Column: Step-by-Step Instructions (8 cols) */}
             <div className="lg:col-span-8 space-y-6">
-              <div className="relative bg-slate-50/90 border border-slate-200/90 rounded-2xl p-6 sm:p-8 space-y-4 overflow-hidden shadow-2xs">
-                <div
-                  className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                  aria-hidden="true"
-                />
+              <div className="bg-[#f6f8fb] border border-slate-200/80 rounded-2xl p-6 sm:p-8 space-y-4">
                 <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                  <span className="font-bold text-orange-600">{activeGuide.compatibilityStatus}</span>
+                  <span className="font-semibold text-[#ea580c]">{activeGuide.compatibilityStatus}</span>
                   <span aria-hidden="true">·</span>
                   <span>Tempo estimado: {activeGuide.estimatedTime}</span>
                   <span aria-hidden="true">·</span>
                   <span>Método: {activeGuide.installationMethod}</span>
                 </div>
 
-                <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-slate-950">
+                <h2 className="text-2xl sm:text-3xl font-display font-bold text-slate-950 tracking-[-0.03em]">
                   Tutorial: {activeGuide.name}
                 </h2>
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed">{activeGuide.summary}</p>
@@ -154,13 +146,13 @@ export const InstallationPage: React.FC = () => {
                 {activeGuide.steps.map((step) => (
                   <div
                     key={step.stepNumber}
-                    className="bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-6 space-y-3 shadow-2xs hover:shadow-md transition-all"
+                    className="studio-card rounded-2xl p-5 sm:p-6 space-y-3"
                   >
                     <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-3">
-                      <span className="font-mono-tabular text-xs font-extrabold text-white bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 px-2.5 py-1 rounded-lg shrink-0 shadow-xs">
-                        PASSO {step.stepNumber}
+                      <span className="font-mono-tabular text-xs font-semibold text-[#ea580c] bg-orange-50 border border-orange-200/70 px-2.5 py-1 rounded-lg shrink-0">
+                        {step.stepNumber}.
                       </span>
-                      <h3 className="text-base sm:text-lg font-display font-extrabold text-slate-950 min-w-0">
+                      <h3 className="text-base sm:text-lg font-display font-bold text-slate-950 tracking-[-0.02em] min-w-0">
                         {step.title}
                       </h3>
                     </div>

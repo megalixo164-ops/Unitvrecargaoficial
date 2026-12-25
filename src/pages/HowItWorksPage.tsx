@@ -52,18 +52,18 @@ export const HowItWorksPage: React.FC = () => {
       />
 
       {/* Page Hero */}
-      <section className="bg-slate-950 text-white py-14 lg:py-20 border-b border-slate-800">
+      <section className="bg-[#070b14] obsidian-hero-glow text-white py-14 lg:py-20 border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
 
           <div className="max-w-3xl space-y-4">
-            <div className="text-xs font-semibold text-orange-400">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-orange-400">
               Guia Explicativo Completo · Da Instalação ao Uso Diário
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-[-0.035em] leading-[1.08]">
               Como Funciona a UniTV: O que é, como adquirir, ativar e utilizar
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-300 leading-[1.7]">
               Tudo o que você precisa saber sobre a plataforma UniTV explicado de forma clara, técnica e objetiva
               para tirar suas dúvidas antes de instalar ou contratar.
             </p>
@@ -72,22 +72,22 @@ export const HowItWorksPage: React.FC = () => {
       </section>
 
       {/* Main Content Sections */}
-      <section className="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <section className="py-16 lg:py-24 bg-[#f6f8fb] border-b border-slate-200/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
           {/* Section 1: O que é UniTV & Como funciona */}
           <div id="cf-tecnologia" className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-4">
-              <div className="text-xs font-mono-tabular font-bold text-orange-600">
+              <div className="text-xs font-mono-tabular font-semibold tracking-[0.04em] text-[#ea580c]">
                 01. O QUE É E COMO FUNCIONA
               </div>
-              <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-slate-950">
+              <h2 className="text-2xl sm:text-3xl font-display font-bold tracking-[-0.03em] text-[#070b14]">
                 O que é a UniTV e qual sua tecnologia de funcionamento?
               </h2>
-              <p className="text-base text-slate-600 leading-relaxed">
+              <p className="text-base text-slate-600 leading-[1.7]">
                 A UniTV é uma aplicação multimídia projetada nativamente para o sistema operacional Android (presente
                 em Smart TVs Android TV/Google TV, aparelhos TV Box, Amazon Fire TV Stick e celulares Android).
               </p>
-              <p className="text-base text-slate-600 leading-relaxed">
+              <p className="text-base text-slate-600 leading-[1.7]">
                 Seu funcionamento dispensa antenas externas, cabos coaxiais ou visitas técnicas: toda a comunicação
                 é realizada pela sua conexão de internet doméstica (Wi-Fi ou cabo de rede) ou dados móveis 4G/5G no
                 smartphone. O aplicativo organiza todo o catálogo em categorias intuitivas, com sistema de busca por
@@ -95,8 +95,8 @@ export const HowItWorksPage: React.FC = () => {
               </p>
             </div>
 
-            <div className="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4">
-              <h3 className="text-base font-bold text-slate-900">Requisitos técnicos básicos:</h3>
+            <div className="lg:col-span-5 studio-card rounded-2xl p-6 sm:p-7 space-y-4">
+              <h3 className="text-base font-display font-bold text-[#070b14]">Requisitos técnicos básicos:</h3>
               <ul className="space-y-3 text-sm text-slate-700">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -134,71 +134,71 @@ export const HowItWorksPage: React.FC = () => {
           <hr className="border-slate-200" />
 
           {/* Section 2: Como Adquirir, Ativar e Utilizar */}
-          <div id="cf-etapas" className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 space-y-4">
+          <div id="cf-etapas" className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-mono-tabular font-bold text-orange-600">02. COMO ADQUIRIR</span>
-                <Shield className="w-5 h-5 text-orange-600" />
+                <span className="text-xs font-mono-tabular font-semibold tracking-[0.04em] text-[#ea580c]">02. COMO ADQUIRIR</span>
+                <Shield className="w-5 h-5 text-[#ea580c]" />
               </div>
-              <h3 className="text-xl font-bold text-slate-950">Aquisição segura e sem fidelidade</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <h3 className="text-xl font-display font-bold tracking-[-0.02em] text-[#070b14]">Aquisição segura e sem fidelidade</h3>
+              <p className="text-sm text-slate-600 leading-[1.7]">
                 Para adquirir a UniTV, você escolhe o plano desejado (Mensal de 30 dias, Trimestral de 90 dias,
                 Semestral de 180 dias ou Anual de 365 dias) diretamente com nosso atendimento autorizado no WhatsApp.
               </p>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-[1.7]">
                 Por funcionar no sistema pré-pago, você paga apenas pelo período escolhido via Pix ou cartão, sem
                 fidelidade e sem renovações automáticas indesejadas.
               </p>
               <Link
                 to="/planos"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-orange-600 hover:text-orange-700 pt-2"
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#ea580c] hover:text-[#c2410c] pt-2 transition-colors"
               >
                 <span>Ver Planos e Preços</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 space-y-4">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-mono-tabular font-bold text-orange-600">03. COMO ATIVAR</span>
-                <Key className="w-5 h-5 text-orange-600" />
+                <span className="text-xs font-mono-tabular font-semibold tracking-[0.04em] text-[#ea580c]">03. COMO ATIVAR</span>
+                <Key className="w-5 h-5 text-[#ea580c]" />
               </div>
-              <h3 className="text-xl font-bold text-slate-950">Ativação imediata por código ou conta</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <h3 className="text-xl font-display font-bold tracking-[-0.02em] text-[#070b14]">Ativação imediata por código ou conta</h3>
+              <p className="text-sm text-slate-600 leading-[1.7]">
                 Após a confirmação do seu pedido no WhatsApp, você recebe seu Código de Recarga de 16 dígitos.
               </p>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-[1.7]">
                 Com o aplicativo UniTV aberto na sua TV ou celular, basta acessar a aba <strong>Perfil</strong>,
                 clicar em <strong>Código de Recarga</strong>, digitar os 16 números e confirmar. O tempo contratado é
                 liberado instantaneamente na sua tela.
               </p>
               <Link
                 to="/blog/recarga-unitv-como-comprar-e-ativar"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-orange-600 hover:text-orange-700 pt-2"
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#ea580c] hover:text-[#c2410c] pt-2 transition-colors"
               >
                 <span>Ver como comprar e ativar recarga</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 space-y-4">
+            <div className="studio-card rounded-2xl p-6 sm:p-7 space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-mono-tabular font-bold text-orange-600">04. COMO UTILIZAR</span>
-                <Tv className="w-5 h-5 text-orange-600" />
+                <span className="text-xs font-mono-tabular font-semibold tracking-[0.04em] text-[#ea580c]">04. COMO UTILIZAR</span>
+                <Tv className="w-5 h-5 text-[#ea580c]" />
               </div>
-              <h3 className="text-xl font-bold text-slate-950">Uso simples no dia a dia</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <h3 className="text-xl font-display font-bold tracking-[-0.02em] text-[#070b14]">Uso simples no dia a dia</h3>
+              <p className="text-sm text-slate-600 leading-[1.7]">
                 No uso diário, recomendamos vincular um endereço de e-mail e senha dentro da aba Perfil do
                 aplicativo. Assim, sua conta fica salva na nuvem da UniTV.
               </p>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-[1.7]">
                 Você pode navegar pelas categorias usando o controle remoto da TV, salvar seus conteúdos favoritos,
                 configurar senha de Controle Parental e consultar quantos dias restam no seu plano a qualquer
                 momento.
               </p>
               <Link
                 to="/como-instalar"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-orange-600 hover:text-orange-700 pt-2"
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#ea580c] hover:text-[#c2410c] pt-2 transition-colors"
               >
                 <span>Ver tutoriais de instalação</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -207,12 +207,12 @@ export const HowItWorksPage: React.FC = () => {
           </div>
 
           {/* CTA Box */}
-          <div className="bg-slate-900 text-white rounded-2xl p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div className="bg-[#070b14] obsidian-hero-glow border border-white/[0.08] text-white rounded-2xl p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
-              <h2 className="text-2xl font-display font-bold">
+              <h2 className="text-2xl font-display font-bold tracking-[-0.025em]">
                 Restou alguma dúvida sobre como a UniTV funciona no seu aparelho?
               </h2>
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-sm text-slate-300 leading-[1.7]">
                 Nossa equipe atende todos os dias pelo WhatsApp para orientar a instalação e explicar todos os
                 detalhes de funcionamento.
               </p>
@@ -221,7 +221,7 @@ export const HowItWorksPage: React.FC = () => {
               href={getWhatsAppLink('howItWorks')}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full lg:w-auto inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors text-center lg:whitespace-nowrap shrink-0"
+              className="w-full lg:w-auto inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all shadow-[0_8px_24px_-8px_rgba(5,150,105,0.55)] text-center lg:whitespace-nowrap shrink-0"
             >
               <MessageCircle className="w-5 h-5 shrink-0" />
               <span>Tirar Dúvidas no WhatsApp</span>

@@ -49,21 +49,17 @@ export const FreeTrialPage: React.FC = () => {
       {/* Page Hero */}
       <section
         id="teste-condicoes"
-        className="relative bg-[#030712] text-white py-12 sm:py-16 lg:py-20 border-b border-slate-800/90 overflow-hidden"
+        className="relative bg-[#070b14] obsidian-hero-glow text-white py-14 sm:py-16 lg:py-22 border-b border-white/[0.08] overflow-hidden"
       >
-        <div
-          className="pointer-events-none absolute -top-28 right-1/4 w-[min(480px,100vw)] h-[480px] rounded-full bg-gradient-to-tr from-emerald-600/15 via-orange-600/15 to-purple-600/15 blur-3xl"
-          aria-hidden="true"
-        />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Breadcrumbs items={breadcrumbs} dark />
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-5">
-              <div className="text-xs text-emerald-400 font-bold uppercase tracking-wider">
+              <div className="text-xs text-emerald-400 font-semibold tracking-[0.04em] uppercase">
                 Exclusivo para Novos Usuários · 3 Dias Grátis · Sem Cartão de Crédito
               </div>
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight leading-tight">
+              <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-display font-bold tracking-[-0.035em] leading-[1.08]">
                 UniTV Teste Grátis: Liberamos 3 dias grátis para novos usuários
               </h1>
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
@@ -92,28 +88,26 @@ export const FreeTrialPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-5 rounded-2xl p-[1.5px] bg-gradient-to-br from-emerald-500/50 via-orange-500/40 to-purple-600/50 shadow-2xl">
-              <div className="bg-slate-950 rounded-[14px] p-6 sm:p-8 space-y-5">
-                <div className="flex items-center gap-3 border-b border-slate-800 pb-4">
-                  <ShieldCheck className="w-6 h-6 text-emerald-400 shrink-0" aria-hidden="true" />
-                  <div>
-                    <h2 className="text-base font-bold text-white">Condições Transparentes de Avaliação</h2>
-                    <p className="text-xs text-slate-400">Sem cobrança automática após o período</p>
-                  </div>
+            <div className="lg:col-span-5 obsidian-panel rounded-2xl p-6 sm:p-8 space-y-5 shadow-[0_24px_60px_-28px_rgba(0,0,0,0.75)]">
+              <div className="flex items-center gap-3 border-b border-white/[0.08] pb-4">
+                <ShieldCheck className="w-6 h-6 text-emerald-400 shrink-0" aria-hidden="true" />
+                <div>
+                  <h2 className="text-base font-display font-bold text-white">Condições Transparentes de Avaliação</h2>
+                  <p className="text-xs text-slate-400">Sem cobrança automática após o período</p>
                 </div>
+              </div>
 
-                <ul className="space-y-3">
-                  {config.trial.eligibilityRules.map((rule, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-300">
-                      <Check className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
-                      <span>{rule}</span>
-                    </li>
-                  ))}
-                </ul>
+              <ul className="space-y-3">
+                {config.trial.eligibilityRules.map((rule, idx) => (
+                  <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-300">
+                    <Check className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
+                    <span>{rule}</span>
+                  </li>
+                ))}
+              </ul>
 
-                <div className="pt-3 border-t border-slate-800 text-xs text-slate-400 leading-relaxed">
-                  {config.trial.importantNotice}
-                </div>
+              <div className="pt-3 border-t border-white/[0.08] text-xs text-slate-400 leading-relaxed">
+                {config.trial.importantNotice}
               </div>
             </div>
           </div>
@@ -137,16 +131,12 @@ export const FreeTrialPage: React.FC = () => {
             {config.trial.stepsToTest.map((step) => (
               <div
                 key={step.stepNumber}
-                className="relative bg-slate-50/90 border border-slate-200/90 rounded-2xl p-6 space-y-3 shadow-2xs hover:shadow-md transition-all overflow-hidden"
+                className="studio-card rounded-2xl p-6 sm:p-7 space-y-3"
               >
-                <div
-                  className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                  aria-hidden="true"
-                />
-                <div className="inline-flex items-center px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200/70 text-xs font-mono-tabular font-bold text-orange-600">
-                  ETAPA {step.stepNumber}
+                <div className="text-xs font-mono-tabular font-semibold text-[#ea580c]">
+                  {step.stepNumber}.
                 </div>
-                <h3 className="text-lg font-display font-extrabold text-slate-950">{step.title}</h3>
+                <h3 className="text-lg font-display font-bold text-slate-950 tracking-[-0.02em]">{step.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{step.description}</p>
               </div>
             ))}

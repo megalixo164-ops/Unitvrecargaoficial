@@ -23,8 +23,8 @@ const CustomerAvatar: React.FC<{ name: string; avatarUrl: string; priority?: boo
   const webpUrl = avatarUrl.replace(/\.(jpg|jpeg|png)$/i, '.webp');
 
   return (
-    <div className="w-12 h-12 rounded-full p-[1.5px] bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 shrink-0 shadow-xs">
-      <div className="w-full h-full rounded-full overflow-hidden bg-slate-200 flex items-center justify-center">
+    <div className="w-12 h-12 rounded-full p-[1.5px] bg-slate-200 shrink-0">
+      <div className="w-full h-full rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
         {!imgError ? (
           <picture className="w-full h-full block">
             <source srcSet={webpUrl} type="image/webp" />
@@ -62,49 +62,47 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
   const displayedTestimonials = showAllByDefault ? filteredList : filteredList.slice(0, 4);
 
   return (
-    <section id="sec-clientes" className="py-14 lg:py-20 bg-slate-50/70 border-b border-slate-200/90">
+    <section id="sec-clientes" className="py-16 lg:py-24 bg-[#f6f8fb] border-b border-slate-200/75">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Header + Quantitative Social Proof Banner */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end mb-10">
           <div className="lg:col-span-7 space-y-3">
-            <div className="text-xs font-bold uppercase tracking-wider text-orange-600">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-[#ea580c]">
               Avaliações Reais · Clientes em Todo o Brasil
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold text-slate-950 tracking-tight leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[40px] font-display font-bold text-slate-950 tracking-[-0.03em] leading-[1.15]">
               Mais de 10.000 clientes atendidos com suporte passo a passo no WhatsApp
             </h2>
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-600 leading-[1.7] max-w-2xl">
               Veja o que dizem nossos clientes de diversas regiões do Brasil sobre a estabilidade do aplicativo
               UniTV, o teste grátis de 3 dias e a agilidade do nosso atendimento.
             </p>
           </div>
 
-          {/* Quantitative Proof Metrics Box */}
-          <div className="lg:col-span-5 relative rounded-2xl p-[1.5px] bg-gradient-to-br from-orange-500/60 via-rose-500/50 to-purple-600/60 shadow-lg">
-            <div className="bg-[#030712] text-white rounded-[14px] p-4 sm:p-6 grid grid-cols-3 gap-2 sm:gap-4">
-              <div className="min-w-0">
-                <div className="flex items-center gap-1 text-orange-400 mb-1">
-                  <Users className="w-4 h-4 shrink-0" />
-                </div>
-                <div className="text-base sm:text-2xl font-extrabold font-mono-tabular text-white">+10 mil</div>
-                <div className="text-[11px] text-slate-400 mt-0.5 leading-snug">Clientes atendidos no Brasil</div>
+          {/* Quantitative Proof Metrics Box (Clean Obsidian Hairline) */}
+          <div className="lg:col-span-5 obsidian-panel rounded-2xl p-5 sm:p-6 grid grid-cols-3 gap-3 sm:gap-5 text-white shadow-[0_18px_40px_-24px_rgba(7,11,20,0.6)]">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1 text-orange-400 mb-1.5">
+                <Users className="w-4 h-4 shrink-0" />
               </div>
+              <div className="text-lg sm:text-2xl font-bold font-mono-tabular text-white tracking-tight">+10 mil</div>
+              <div className="text-[11px] text-slate-400 mt-1 leading-snug">Clientes atendidos no Brasil</div>
+            </div>
 
-              <div className="min-w-0 border-l border-slate-800 pl-2.5 sm:pl-4">
-                <div className="flex items-center gap-1 text-amber-400 mb-1">
-                  <Star className="w-4 h-4 fill-amber-400 shrink-0" />
-                </div>
-                <div className="text-base sm:text-2xl font-extrabold font-mono-tabular text-white">4.9/5.0</div>
-                <div className="text-[11px] text-slate-400 mt-0.5 leading-snug">Satisfação com o suporte</div>
+            <div className="min-w-0 border-l border-white/[0.08] pl-3 sm:pl-4">
+              <div className="flex items-center gap-1 text-amber-400 mb-1.5">
+                <Star className="w-4 h-4 fill-amber-400 shrink-0" />
               </div>
+              <div className="text-lg sm:text-2xl font-bold font-mono-tabular text-white tracking-tight">4.9/5.0</div>
+              <div className="text-[11px] text-slate-400 mt-1 leading-snug">Satisfação com o suporte</div>
+            </div>
 
-              <div className="min-w-0 border-l border-slate-800 pl-2.5 sm:pl-4">
-                <div className="flex items-center gap-1 text-emerald-400 mb-1">
-                  <Clock className="w-4 h-4 shrink-0" />
-                </div>
-                <div className="text-base sm:text-2xl font-extrabold font-mono-tabular text-white">3 Dias</div>
-                <div className="text-[11px] text-slate-400 mt-0.5 leading-snug">Teste grátis p/ novos usuários</div>
+            <div className="min-w-0 border-l border-white/[0.08] pl-3 sm:pl-4">
+              <div className="flex items-center gap-1 text-emerald-400 mb-1.5">
+                <Clock className="w-4 h-4 shrink-0" />
               </div>
+              <div className="text-lg sm:text-2xl font-bold font-mono-tabular text-white tracking-tight">3 Dias</div>
+              <div className="text-[11px] text-slate-400 mt-1 leading-snug">Teste grátis p/ novos usuários</div>
             </div>
           </div>
         </div>
@@ -144,7 +142,7 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
           {displayedTestimonials.map((item, idx) => (
             <article
               key={item.id}
-              className="bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-6 flex flex-col justify-between shadow-xs hover:shadow-md hover:border-slate-300 transition-all duration-200"
+              className="studio-card rounded-2xl p-6 flex flex-col justify-between"
             >
               <div>
                 {/* Header: Profile Photo, Name, City/State & Stars */}
@@ -203,27 +201,25 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
         )}
 
         {/* Bottom Conversion Bar */}
-        <div className="mt-10 relative rounded-2xl p-[1.5px] bg-gradient-to-r from-orange-500/60 via-rose-500/50 to-purple-600/60 shadow-xl">
-          <div className="bg-[#030712] text-white rounded-[14px] p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div className="space-y-1.5">
-              <h3 className="text-lg sm:text-xl font-display font-extrabold">
-                Faça como nossos mais de 10.000 clientes em todo o Brasil
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Compre agora sua <strong>renovação ou recarga no app da UniTV</strong> com código de 16 dígitos e
-                atendimento rápido pelo WhatsApp.
-              </p>
-            </div>
-            <a
-              href={getWhatsAppLink('renewal')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-md shadow-emerald-600/20 active:scale-[0.98] text-center md:whitespace-nowrap shrink-0"
-            >
-              <MessageCircle className="w-4 h-4 shrink-0" />
-              <span>Comprar Recarga ou Renovação no WhatsApp</span>
-            </a>
+        <div className="mt-10 bg-[#070b14] border border-white/[0.08] text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-[0_20px_50px_-28px_rgba(7,11,20,0.75)]">
+          <div className="space-y-1.5">
+            <h3 className="text-lg sm:text-xl font-display font-bold tracking-[-0.02em]">
+              Faça como nossos mais de 10.000 clientes em todo o Brasil
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-2xl">
+              Compre agora sua <strong className="text-white font-semibold">renovação ou recarga no app da UniTV</strong> com código de 16 dígitos e
+              atendimento rápido pelo WhatsApp.
+            </p>
           </div>
+          <a
+            href={getWhatsAppLink('renewal')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-[13px] font-bold text-white bg-[#059669] hover:bg-[#047857] rounded-xl transition-all shadow-[0_6px_20px_-8px_rgba(5,150,105,0.55)] active:scale-[0.98] text-center md:whitespace-nowrap shrink-0"
+          >
+            <MessageCircle className="w-4 h-4 shrink-0" />
+            <span>Comprar Recarga ou Renovação no WhatsApp</span>
+          </a>
         </div>
       </div>
     </section>

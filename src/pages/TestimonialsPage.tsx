@@ -46,17 +46,17 @@ export const TestimonialsPage: React.FC = () => {
         schemaData={reviewsSchema}
       />
 
-      <section className="bg-slate-950 text-white py-12 lg:py-16 border-b border-slate-800">
+      <section className="bg-[#070b14] obsidian-hero-glow text-white py-14 lg:py-20 border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
-          <div className="max-w-3xl space-y-3">
-            <div className="text-xs font-semibold text-orange-400">
+          <div className="max-w-3xl space-y-4">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-orange-400">
               Mais de 10.000 Clientes Atendidos · Feedbacks Verificados
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-[-0.035em] leading-[1.08]">
               O que nossos clientes dizem sobre a UniTV e nosso atendimento
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-300 leading-[1.7]">
               Confira relatos reais de clientes de diferentes estados brasileiros que testaram os 3 dias grátis,
               instalaram com nossa ajuda pelo WhatsApp e utilizam a UniTV diariamente.
             </p>

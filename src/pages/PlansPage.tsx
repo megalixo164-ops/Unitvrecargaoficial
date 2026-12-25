@@ -44,18 +44,18 @@ export const PlansPage: React.FC = () => {
       />
 
       {/* Page Hero */}
-      <section className="bg-slate-950 text-white py-14 lg:py-20 border-b border-slate-800">
+      <section className="relative bg-[#070b14] obsidian-hero-glow text-white py-14 lg:py-20 border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} dark />
 
           <div className="max-w-3xl space-y-4">
-            <div className="text-xs font-semibold text-orange-400">
+            <div className="text-xs font-semibold tracking-[0.04em] uppercase text-orange-400">
               Tabela Comercial Autorizada · Sem Fidelidade · Envio Rápido via WhatsApp
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-[-0.035em] leading-[1.1]">
               Planos e Preços da UniTV
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-300 leading-[1.68]">
               Escolha o período de vigência ideal para ativar um novo acesso ou renovar sua conta UniTV. Todos os
               planos oferecem acesso integral à plataforma, sem cobranças recorrentes automáticas e com suporte
               completo pelo WhatsApp.
@@ -65,17 +65,17 @@ export const PlansPage: React.FC = () => {
       </section>
 
       {/* Plans Gift Card Grid */}
-      <section id="planos-tabela" className="py-12 sm:py-16 lg:py-20 bg-[#050a18] text-white border-b border-slate-800/90">
+      <section id="planos-tabela" className="py-14 sm:py-16 lg:py-22 bg-[#070b14] text-white border-b border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-10">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div className="space-y-2 max-w-2xl">
-              <div className="text-xs font-bold uppercase tracking-wider text-sky-400">
+              <div className="text-xs font-semibold tracking-[0.04em] uppercase text-sky-400">
                 Gift Cards Digitais · Código Oficial de 16 Dígitos
               </div>
-              <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-white tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-display font-bold text-white tracking-[-0.03em]">
                 Selecione seu Gift Card de Recarga UniTV
               </h2>
-              <p className="text-xs sm:text-sm text-slate-400">
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
                 Clique em qualquer cartão para ver detalhes completos do período, benefícios, perguntas frequentes e finalizar sua compra pelo WhatsApp.
               </p>
             </div>
@@ -83,7 +83,7 @@ export const PlansPage: React.FC = () => {
               href={getWhatsAppLink('plans')}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full md:w-auto min-h-[46px] inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow-md transition-colors shrink-0"
+              className="w-full md:w-auto min-h-[46px] inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-[13px] font-bold shadow-[0_6px_20px_-8px_rgba(5,150,105,0.5)] transition-colors shrink-0"
             >
               <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>Dúvida rápida no WhatsApp</span>
@@ -93,9 +93,9 @@ export const PlansPage: React.FC = () => {
           <PlanGiftCardGrid headingLevel="h3" />
 
           {/* Commercial Notice Bar */}
-          <div className="mt-8 p-4 bg-slate-900/80 border border-slate-800 rounded-xl text-xs text-slate-400">
+          <div className="mt-10 p-4 bg-white/[0.03] border border-white/[0.08] rounded-xl text-xs text-slate-400">
             <p>
-              <strong className="text-slate-200">Informação Comercial:</strong> {config.commercialDisclaimer}
+              <strong className="text-slate-200 font-semibold">Informação Comercial:</strong> {config.commercialDisclaimer}
             </p>
           </div>
         </div>
