@@ -169,8 +169,8 @@ export const HomePage: React.FC = () => {
   return (
     <>
       <SEOHead
-        title="UniTV — Teste Grátis 3 Dias, Planos e Instalação"
-        description="Portal comercial autorizado UniTV. Teste grátis de 3 dias para novos usuários, planos a partir de R$ 29,90, instalação passo a passo e suporte no WhatsApp."
+        title="UniTV — Recarga, Renovação e Planos no App UniTV"
+        description="Compre sua recarga ou renovação no app da UniTV com código de 16 dígitos via PIX. Planos a partir de R$ 29,90 e atendimento pelo WhatsApp."
         canonicalPath="/"
         schemaData={homeSchema}
       />
@@ -207,21 +207,20 @@ export const HomePage: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                Garanta sua assinatura UniTV com código de 16 dígitos enviado na hora pelo WhatsApp, ou peça seu{' '}
-                <strong className="text-white">Teste Grátis de 3 Dias</strong> (para novos usuários) com auxílio passo a
-                passo para configurar na sua TV, TV Box ou Celular.
+                Compre sua <strong className="text-white">renovação ou recarga no app da UniTV</strong> com código de
+                16 dígitos enviado na hora pelo WhatsApp após o PIX, além de auxílio passo a passo na ativação.
               </p>
 
               {/* Main Sales Action Buttons */}
               <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <a
-                  href={getWhatsAppLink('freeTrial')}
+                  href={getWhatsAppLink('renewal')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="min-h-[54px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-sm sm:text-base font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/25 active:scale-[0.98] text-center"
                 >
                   <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
-                  <span>Pedir Teste Grátis de 3 Dias</span>
+                  <span>Comprar Recarga ou Renovação</span>
                 </a>
 
                 <a
@@ -544,31 +543,31 @@ export const HomePage: React.FC = () => {
             <div className="bg-slate-950 text-white rounded-[14px] p-5 sm:p-7 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
               <div className="space-y-1.5 max-w-2xl">
                 <div className="text-xs font-bold uppercase tracking-wider text-emerald-400">
-                  Quer testar antes de comprar sua recarga?
+                  Recarga e Renovação Rápida no App UniTV
                 </div>
                 <h3 className="text-lg sm:text-xl font-display font-extrabold">
-                  Liberamos 3 Dias de Teste Grátis para Novos Usuários
+                  Compre sua Renovação ou Recarga na Hora via PIX
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Instale na sua Smart TV Android, TV Box, Fire TV Stick ou Celular Android e teste por 72 horas sem
-                  compromisso e sem precisar de cartão de crédito.
+                  Receba seu código de 16 dígitos pelo WhatsApp para renovar ou recarregar sua conta no app da UniTV
+                  sem perder nenhum dia acumulado.
                 </p>
               </div>
               <div className="w-full lg:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
                 <a
-                  href={getWhatsAppLink('freeTrial')}
+                  href={getWhatsAppLink('renewal')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="min-h-[48px] px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold rounded-xl inline-flex items-center justify-center gap-2 shadow-md active:scale-[0.98]"
                 >
                   <MessageCircle className="w-4 h-4 shrink-0" />
-                  <span>Solicitar Teste Grátis no WhatsApp</span>
+                  <span>Comprar Recarga ou Renovação</span>
                 </a>
                 <Link
-                  to="/teste-gratis"
+                  to="/planos"
                   className="min-h-[48px] px-4 py-3 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs sm:text-sm font-semibold rounded-xl inline-flex items-center justify-center gap-1.5 active:scale-[0.98]"
                 >
-                  <span>Regras do teste</span>
+                  <span>Ver planos</span>
                   <ArrowRight className="w-4 h-4 text-orange-400" />
                 </Link>
               </div>
@@ -617,7 +616,7 @@ export const HomePage: React.FC = () => {
                 <a href="#planos" className="font-bold text-orange-600 hover:underline">
                   Anual ({annualPlan.price})
                 </a>
-                , ou peça seu teste grátis de 3 dias.
+                , para ativar ou renovar no app da UniTV.
               </p>
             </div>
 
@@ -956,23 +955,23 @@ export const HomePage: React.FC = () => {
             <span>Comprar Recarga UniTV Oficial · Ativação na Hora via PIX</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold tracking-tight leading-tight">
-            Escolha seu plano ou peça seu Teste Grátis de 3 Dias agora mesmo
+            Escolha seu plano para comprar a renovação ou recarga no app da UniTV
           </h2>
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
             Receba seu código oficial de 16 dígitos imediatamente no WhatsApp após a confirmação do PIX, com suporte
-            humano para instalar e ativar.
+            humano para ativar e renovar.
           </p>
 
           {/* Direct Plan Checkout Buttons */}
           <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             <a
-              href={getWhatsAppLink('freeTrial')}
+              href={getWhatsAppLink('renewal')}
               target="_blank"
               rel="noopener noreferrer"
               className="min-h-[52px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-extrabold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-lg shadow-emerald-600/20 active:scale-[0.98]"
             >
               <MessageCircle className="w-4 h-4 shrink-0" />
-              <span>Pedir Teste Grátis 3 Dias</span>
+              <span>Renovar ou Recarregar Agora</span>
             </a>
 
             <a

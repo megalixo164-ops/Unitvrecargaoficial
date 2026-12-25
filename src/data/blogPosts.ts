@@ -247,7 +247,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'UniTV ou Lista IPTV / OpTV: Qual vale mais a pena assinar na TV e TV Box?',
     seoTitle: 'UniTV ou IPTV / OpTV: Qual Vale Mais a Pena Assinar?',
     metaDescription:
-      'Compare a UniTV com listas IPTV e OpTV comuns. Veja por que o aplicativo oficial UniTV não trava, tem teste grátis de 3 dias e planos de R$ 29,90.',
+      'Compare a UniTV com listas IPTV e OpTV comuns. Veja por que o aplicativo oficial UniTV é estável, com recarga a partir de R$ 29,90 e renovação via WhatsApp.',
     category: 'Avaliação e Recursos',
     publishedAt: '2026-11-08',
     updatedAt: '2026-11-08',
@@ -310,10 +310,10 @@ export const BLOG_POSTS: BlogPost[] = [
           'Recomendamos internet banda larga a partir de 15 Mbps para canais HD/Full HD e 30 Mbps ou mais para conteúdos 4K, preferencialmente conectada via cabo de rede Ethernet ou Wi-Fi 5GHz.',
       },
     ],
-    ctaTitle: 'Quer testar a UniTV por 3 dias grátis ou assinar agora?',
+    ctaTitle: 'Quer comprar sua renovação ou recarga no app da UniTV?',
     ctaDescription:
-      'Chame nossa equipe no WhatsApp para receber o instalador oficial e liberar seu acesso em poucos minutos.',
-    whatsappCustomMessage: 'Olá! Vi o comparativo entre UniTV e IPTV/OpTV no blog e quero testar/assinar a UniTV.',
+      'Chame nossa equipe no WhatsApp para receber seu código de 16 dígitos e ativar ou renovar seu plano na hora.',
+    whatsappCustomMessage: 'Olá! Vi o comparativo entre UniTV e IPTV/OpTV no blog e quero comprar a renovação ou recarga no app da UniTV.',
     relatedSlugs: ['unitv-e-bom-conheca-suas-caracteristicas', 'qual-o-melhor-plano-unitv', 'unitv-preco-planos-e-como-contratar'],
   },
   {
@@ -1021,7 +1021,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Unitv: preço, planos e como contratar? Veja tudo antes de comprar',
     seoTitle: 'Unitv: Preço, Planos e Como Contratar? Guia Completo',
     metaDescription:
-      'Confira os preços e planos da Unitv (Mensal R$ 29,90 ao Anual), veja como contratar via WhatsApp, formas de pagamento e o teste grátis de 3 dias.',
+      'Confira os preços e planos da Unitv (Mensal R$ 29,90 ao Anual) e saiba como comprar a renovação ou recarga no app da Unitv via WhatsApp.',
     category: 'Planos e Ativação',
     publishedAt: '2026-12-10',
     updatedAt: '2026-12-10',
@@ -1115,8 +1115,8 @@ export const BLOG_POSTS: BlogPost[] = [
           url: '/planos',
         },
         whatsappCta: {
-          label: 'CONTRATAR OU TESTAR PELO WHATSAPP',
-          message: 'Olá! Vi os preços e planos da Unitv no blog e quero contratar ou pedir o teste grátis.',
+          label: 'COMPRAR RECARGA OU RENOVAÇÃO',
+          message: 'Olá! Vi os preços e planos da Unitv no blog e quero comprar a renovação ou recarga no app da Unitv.',
         },
       },
     ],
@@ -1147,11 +1147,11 @@ export const BLOG_POSTS: BlogPost[] = [
           'Não. A Unitv funciona no sistema pré-pago: você paga apenas pelo período escolhido e decide quando quer renovar novamente.',
       },
     ],
-    ctaTitle: 'Quer contratar seu plano Unitv ou pedir 3 dias grátis?',
+    ctaTitle: 'Quer comprar sua renovação ou recarga no app da Unitv?',
     ctaDescription:
-      'Chame nossa equipe no WhatsApp para confirmar seu aparelho, receber o instalador oficial e ativar seu acesso.',
+      'Chame nossa equipe no WhatsApp para escolher seu plano, pagar via PIX e receber seu código de 16 dígitos.',
     whatsappCustomMessage:
-      'Olá! Li o guia Unitv: preço, planos e como contratar e gostaria de atendimento no WhatsApp.',
+      'Olá! Li o guia Unitv: preço, planos e como contratar e quero comprar a renovação ou recarga no app da Unitv.',
     relatedSlugs: [
       'qual-o-melhor-plano-unitv',
       'como-comprar-recarga-unitv-16-digitos',

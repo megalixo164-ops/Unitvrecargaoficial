@@ -210,18 +210,18 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
                 Faça como nossos mais de 10.000 clientes em todo o Brasil
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Peça agora seu <strong>Teste Grátis de 3 dias</strong> (para novos usuários) ou ative seu plano com
-                suporte completo pelo WhatsApp.
+                Compre agora sua <strong>renovação ou recarga no app da UniTV</strong> com código de 16 dígitos e
+                atendimento rápido pelo WhatsApp.
               </p>
             </div>
             <a
-              href={getWhatsAppLink('freeTrial')}
+              href={getWhatsAppLink('renewal')}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full md:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-all shadow-md shadow-emerald-600/20 active:scale-[0.98] text-center md:whitespace-nowrap shrink-0"
             >
               <MessageCircle className="w-4 h-4 shrink-0" />
-              <span>Solicitar Meu Teste de 3 Dias no WhatsApp</span>
+              <span>Comprar Recarga ou Renovação no WhatsApp</span>
             </a>
           </div>
         </div>
