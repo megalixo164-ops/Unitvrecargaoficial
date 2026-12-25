@@ -173,10 +173,10 @@ export const HowItWorksPage: React.FC = () => {
                 liberado instantaneamente na sua tela.
               </p>
               <Link
-                to="/blog/como-ativar-unitv"
+                to="/blog/recarga-unitv-como-comprar-e-ativar"
                 className="inline-flex items-center gap-1 text-xs font-semibold text-orange-600 hover:text-orange-700 pt-2"
               >
-                <span>Ver passo a passo de ativação</span>
+                <span>Ver como comprar e ativar recarga</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

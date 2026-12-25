@@ -86,8 +86,6 @@ export const BlogIndexPage: React.FC = () => {
 
   const categories = [
     'Todos',
-    'Guias e Tutoriais',
-    'Compatibilidade',
     'Planos e Ativação',
     'Avaliação e Recursos',
   ];
@@ -109,8 +107,8 @@ export const BlogIndexPage: React.FC = () => {
   return (
     <>
       <SEOHead
-        title="Blog UniTV — Tutoriais de Instalação, Dicas e Planos"
-        description="Guias e tutoriais sobre a UniTV: aprenda como funciona, como conseguir teste grátis de 3 dias, instalar na Smart TV, usar em Samsung e LG e renovar."
+        title="Blog UniTV — Planos, Preços, Recarga e Renovação"
+        description="Guias para comprar e renovar sua UniTV com segurança: compare planos, preços, recarga com código de 16 dígitos via PIX e contratação pelo WhatsApp."
         canonicalPath="/blog"
         breadcrumbs={breadcrumbs}
       />
@@ -122,14 +120,14 @@ export const BlogIndexPage: React.FC = () => {
 
           <div className="max-w-3xl space-y-4">
             <div className="text-xs font-semibold text-orange-400">
-              Artigos Técnicos e Guias Passo a Passo · Conteúdo Atualizado
+              Guias de Compra e Renovação · Planos, Preços e Recarga
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight">
-              Blog e Central de Tutoriais UniTV
+              Blog UniTV: Planos, Recarga e Contratação
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-              Encontre guias detalhados sobre instalação em Smart TVs, funcionamento em TVs Samsung e LG, ativação
-              de código de 16 dígitos, renovação e avaliação da plataforma.
+              Conteúdos diretos para quem deseja escolher o melhor plano, conferir preços atualizados, comprar
+              recarga com código de 16 dígitos e renovar com segurança pelo WhatsApp.
             </p>
 
             <div className="pt-2 max-w-xl relative">
@@ -138,7 +136,7 @@ export const BlogIndexPage: React.FC = () => {
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Buscar artigo (ex: como instalar, Samsung, LG, ativar, renovar)..."
+                placeholder="Buscar artigo (ex: preço, plano anual, recarga 16 dígitos, renovar)..."
                 aria-label="Buscar artigos no blog"
                 className="w-full pl-11 pr-4 py-3.5 bg-slate-900 border border-slate-700 rounded-xl text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-orange-500"
               />

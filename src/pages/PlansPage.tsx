@@ -292,10 +292,10 @@ export const PlansPage: React.FC = () => {
                 </p>
                 <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
                   <Link
-                    to="/blog/como-ativar-unitv"
+                    to="/blog/recarga-unitv-como-comprar-e-ativar"
                     className="text-xs font-semibold text-orange-600 hover:text-orange-700 inline-flex items-center gap-1"
                   >
-                    <span>Ver tutorial de como ativar código</span>
+                    <span>Ver como comprar e ativar recarga</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                   <a

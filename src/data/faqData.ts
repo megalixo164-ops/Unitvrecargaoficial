@@ -75,8 +75,8 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer:
       'Após escolher seu plano pelo nosso atendimento no WhatsApp e realizar o pagamento (como Pix), você recebe seu código de recarga de 16 dígitos ou as instruções de ativação direta na conta. Basta abrir o aplicativo UniTV, acessar a aba "Perfil" ou "Recarga", digitar o código recebido e confirmar para que os dias sejam creditados imediatamente.',
     relatedLink: {
-      label: 'Ver guia de ativação passo a passo',
-      path: '/blog/como-ativar-unitv',
+      label: 'Ver como comprar e ativar recarga',
+      path: '/blog/recarga-unitv-como-comprar-e-ativar',
     },
   },
   {

@@ -97,8 +97,8 @@ export const HomePage: React.FC = () => {
       title: 'Vincular Conta no App UniTV',
       description:
         'Essencial ao criar seu acesso ou ativar seu código de recarga UniTV. Vincular seu e-mail ou número no menu Perfil garante a segurança da sua assinatura caso troque ou formate o aparelho.',
-      linkPath: '/blog/como-ativar-unitv',
-      linkLabel: 'Ver como vincular e ativar',
+      linkPath: '/blog/recarga-unitv-como-comprar-e-ativar',
+      linkLabel: 'Ver como comprar e ativar recarga',
       icon: Lock,
     },
     {
@@ -860,14 +860,14 @@ export const HomePage: React.FC = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
               {[
-                { label: 'UniTV ou IPTV / OpTV: qual vale mais a pena?', path: '/blog/unitv-ou-iptv-qual-melhor-para-assinar' },
-                { label: 'Código Downloader UniTV atualizado + APK', path: '/blog/codigo-downloader-unitv-atualizado-apk' },
+                { label: 'Unitv: preço, planos e como contratar', path: '/blog/unitv-preco-planos-e-como-contratar' },
+                { label: 'Onde comprar recarga UniTV com segurança', path: '/blog/onde-comprar-recarga-unitv-com-seguranca' },
+                { label: 'Recarga UniTV pelo melhor preço', path: '/blog/onde-comprar-recarga-unitv-pelo-melhor-preco' },
+                { label: 'Recarga UniTV com código de 16 dígitos', path: '/blog/como-comprar-recarga-unitv-16-digitos' },
+                { label: 'Recarga UniTV: como comprar e ativar', path: '/blog/recarga-unitv-como-comprar-e-ativar' },
                 { label: 'Qual o melhor plano UniTV (Mensal ou Anual)', path: '/blog/qual-o-melhor-plano-unitv' },
-                { label: 'UniTV no Celular Android + Vincular Conta', path: '/blog/como-instalar-unitv-no-celular' },
-                { label: 'Como usar a UniTV sem travar na TV Box', path: '/blog/como-assistir-unitv-sem-travar-tv-box' },
-                { label: 'Como ativar código de 16 dígitos UniTV', path: '/blog/como-ativar-unitv' },
-                { label: 'Como conseguir Teste Grátis de 3 Dias', path: '/blog/como-conseguir-teste-gratis-da-unitv' },
-                { label: 'Como instalar UniTV na Smart TV Android', path: '/blog/como-instalar-unitv-na-smart-tv' },
+                { label: 'Como renovar UniTV pelo WhatsApp', path: '/blog/como-renovar-unitv' },
+                { label: 'UniTV ou IPTV / OpTV: qual vale mais a pena?', path: '/blog/unitv-ou-iptv-qual-melhor-para-assinar' },
               ].map((guide) => (
                 <Link
                   key={guide.path}

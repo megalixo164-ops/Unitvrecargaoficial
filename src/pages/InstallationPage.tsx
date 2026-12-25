@@ -251,31 +251,31 @@ export const InstallationPage: React.FC = () => {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link
-              to="/blog/como-instalar-unitv-na-smart-tv"
+              to="/dispositivos-compativeis"
               className="p-4 bg-white border border-slate-200 rounded-xl hover:border-orange-500 transition-colors flex items-center justify-between gap-2 text-xs font-semibold text-slate-800"
             >
-              <span>Como instalar UniTV na Smart TV</span>
+              <span>Ver dispositivos e TVs compatíveis</span>
               <ArrowRight className="w-4 h-4 text-orange-600 shrink-0" />
             </Link>
             <Link
-              to="/blog/unitv-funciona-em-samsung"
+              to="/blog/unitv-preco-planos-e-como-contratar"
               className="p-4 bg-white border border-slate-200 rounded-xl hover:border-orange-500 transition-colors flex items-center justify-between gap-2 text-xs font-semibold text-slate-800"
             >
-              <span>UniTV funciona em TV Samsung?</span>
+              <span>Unitv: preço, planos e como contratar</span>
               <ArrowRight className="w-4 h-4 text-orange-600 shrink-0" />
             </Link>
             <Link
-              to="/blog/unitv-funciona-em-lg"
+              to="/blog/como-comprar-recarga-unitv-16-digitos"
               className="p-4 bg-white border border-slate-200 rounded-xl hover:border-orange-500 transition-colors flex items-center justify-between gap-2 text-xs font-semibold text-slate-800"
             >
-              <span>UniTV funciona em TV LG?</span>
+              <span>Recarga UniTV de 16 dígitos</span>
               <ArrowRight className="w-4 h-4 text-orange-600 shrink-0" />
             </Link>
             <Link
-              to="/blog/como-ativar-unitv"
+              to="/blog/recarga-unitv-como-comprar-e-ativar"
               className="p-4 bg-white border border-slate-200 rounded-xl hover:border-orange-500 transition-colors flex items-center justify-between gap-2 text-xs font-semibold text-slate-800"
             >
-              <span>Como ativar código na UniTV</span>
+              <span>Recarga: como comprar e ativar</span>
               <ArrowRight className="w-4 h-4 text-orange-600 shrink-0" />
             </Link>
           </div>

@@ -110,34 +110,34 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link
-                  to="/blog/como-instalar-unitv-na-smart-tv"
+                  to="/blog/unitv-preco-planos-e-como-contratar"
                   className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                 >
-                  Como instalar UniTV na Smart TV
+                  Unitv: preço, planos e como contratar
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/blog/unitv-funciona-em-samsung"
+                  to="/blog/onde-comprar-recarga-unitv-com-seguranca"
                   className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                 >
-                  UniTV para Smart TV Samsung
+                  Onde comprar recarga UniTV com segurança
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/blog/unitv-funciona-em-lg"
+                  to="/blog/como-comprar-recarga-unitv-16-digitos"
                   className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                 >
-                  UniTV para Smart TV LG
+                  Recarga UniTV com código de 16 dígitos
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/blog/como-ativar-unitv"
+                  to="/blog/qual-o-melhor-plano-unitv"
                   className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                 >
-                  Como ativar código de 16 dígitos
+                  Qual o melhor plano UniTV (PIX)
                 </Link>
               </li>
               <li>
