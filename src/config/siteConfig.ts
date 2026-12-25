@@ -78,7 +78,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     supportHours: 'Segunda a Domingo, das 08h às 22h (Horário de Brasília)',
     messages: {
       home: 'Olá! Vim pelo portal da UniTV e gostaria de comprar a renovação ou recarga no app da UniTV.',
-      freeTrial: 'Olá! Gostaria de comprar a renovação ou recarga no app da UniTV.',
+      freeTrial: 'Olá! Sou novo usuário e gostaria de solicitar o teste grátis de 3 dias da UniTV.',
       plans: 'Olá! Gostaria de comprar a renovação ou recarga no app da UniTV e conferir os planos.',
       howItWorks: 'Olá! Gostaria de tirar uma dúvida sobre a recarga ou renovação no app da UniTV.',
       installation: 'Olá! Preciso de ajuda para instalar e ativar minha recarga no app da UniTV.',
