@@ -9,7 +9,11 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const MAIN_STATIC_ROUTES = [
   { path: '/', defaultLastmod: '2026-11-04', changefreq: 'weekly', priority: '1.0' },
   { path: '/teste-gratis', defaultLastmod: '2026-11-04', changefreq: 'weekly', priority: '0.9' },
-  { path: '/planos', defaultLastmod: '2026-11-04', changefreq: 'weekly', priority: '0.9' },
+  { path: '/planos', defaultLastmod: '2026-12-25', changefreq: 'weekly', priority: '0.9' },
+  { path: '/planos/mensal', defaultLastmod: '2026-12-25', changefreq: 'weekly', priority: '0.9' },
+  { path: '/planos/trimestral', defaultLastmod: '2026-12-25', changefreq: 'weekly', priority: '0.9' },
+  { path: '/planos/semestral', defaultLastmod: '2026-12-25', changefreq: 'weekly', priority: '0.9' },
+  { path: '/planos/anual', defaultLastmod: '2026-12-25', changefreq: 'weekly', priority: '0.9' },
   { path: '/avaliacoes', defaultLastmod: '2026-11-04', changefreq: 'weekly', priority: '0.8' },
   { path: '/como-funciona', defaultLastmod: '2026-11-04', changefreq: 'monthly', priority: '0.8' },
   { path: '/como-instalar', defaultLastmod: '2026-11-04', changefreq: 'monthly', priority: '0.9' },

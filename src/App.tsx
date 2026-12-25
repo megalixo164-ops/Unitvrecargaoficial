@@ -14,6 +14,7 @@ import { CookieConsent } from './components/CookieConsent';
 import { HomePage } from './pages/HomePage';
 import { FreeTrialPage } from './pages/FreeTrialPage';
 import { PlansPage } from './pages/PlansPage';
+import { PlanDetailPage } from './pages/PlanDetailPage';
 import { HowItWorksPage } from './pages/HowItWorksPage';
 import { InstallationPage } from './pages/InstallationPage';
 import { CompatibilityPage } from './pages/CompatibilityPage';
@@ -44,6 +45,7 @@ export default function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/teste-gratis" element={<FreeTrialPage />} />
               <Route path="/planos" element={<PlansPage />} />
+              <Route path="/planos/:slug" element={<PlanDetailPage />} />
               <Route path="/avaliacoes" element={<TestimonialsPage />} />
               <Route path="/como-funciona" element={<HowItWorksPage />} />
               <Route path="/como-instalar" element={<InstallationPage />} />

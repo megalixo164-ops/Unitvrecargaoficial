@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   MessageCircle,
-  Check,
   ChevronDown,
   ArrowRight,
   Tv,
@@ -21,6 +20,7 @@ import { useSiteConfig } from '../context/ConfigContext';
 import { SEOHead } from '../components/SEOHead';
 import { FAQ_ITEMS } from '../data/faqData';
 import { CustomerTestimonialsSection } from '../components/CustomerTestimonialsSection';
+import { PlanGiftCardGrid } from '../components/PlanGiftCardGrid';
 import { buildWhatsAppUrl } from '../config/siteConfig';
 
 export const HomePage: React.FC = () => {
@@ -360,182 +360,24 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 2. PLANOS E PREÇOS - VITRINE DE RECARGA OFICIAL COM LOGO E DUPLO BOTÃO */}
-      <section id="planos" className="py-14 lg:py-20 bg-white border-b border-slate-200/90">
+      {/* 2. PLANOS E PREÇOS - VITRINE PROFISSIONAL EM FORMATO GIFT CARD */}
+      <section id="planos" className="py-14 lg:py-20 bg-[#050a18] text-white border-b border-slate-800/90">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-            <div className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-2">
-              UniTV Planos e Preços · Recarga Oficial de 16 Dígitos
+            <div className="text-xs font-bold uppercase tracking-wider text-sky-400 mb-2">
+              UniTV Planos e Preços · Gift Cards Oficiais de 16 Dígitos
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold text-slate-950 tracking-tight">
-              Compare os Planos e Escolha sua Recarga UniTV
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold text-white tracking-tight">
+              Escolha seu Gift Card e Recarregue sua UniTV
             </h2>
-            <p className="mt-2.5 text-sm sm:text-base text-slate-600">
-              Planos pré-pagos sem fidelidade com entrega imediata via PIX e suporte passo a passo no WhatsApp.
+            <p className="mt-2.5 text-sm sm:text-base text-slate-400">
+              Clique em qualquer plano para ver todos os detalhes, tirar dúvidas e finalizar sua recarga pelo WhatsApp via PIX.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-            {config.plans.map((plan) => (
-              <div
-                key={plan.id}
-                className={`group relative rounded-2xl transition-all duration-300 flex flex-col ${
-                  plan.featured
-                    ? 'p-[2px] bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 shadow-2xl shadow-orange-500/20 lg:-translate-y-2'
-                    : 'p-[1.5px] bg-gradient-to-br from-orange-500/40 via-rose-500/35 to-purple-600/40 hover:from-orange-500 hover:via-rose-500 hover:to-purple-600 shadow-md hover:shadow-xl hover:-translate-y-1'
-                }`}
-              >
-                <div
-                  className={`relative rounded-[14px] h-full p-5 sm:p-6 flex flex-col justify-between overflow-hidden ${
-                    plan.featured ? 'bg-slate-950 text-white' : 'bg-white text-slate-900'
-                  }`}
-                >
-                  {/* Top UniTV Logo Gradient Bar */}
-                  <div
-                    className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600"
-                    aria-hidden="true"
-                  />
+          <PlanGiftCardGrid headingLevel="h3" />
 
-                  {/* Subtle ambient logo glow inside card */}
-                  <div
-                    className={`pointer-events-none absolute -top-16 -right-16 w-36 h-36 rounded-full bg-gradient-to-br from-orange-500/20 via-rose-500/15 to-purple-600/20 blur-2xl ${
-                      plan.featured ? 'opacity-100' : 'opacity-60 group-hover:opacity-100'
-                    } transition-opacity`}
-                    aria-hidden="true"
-                  />
-
-                  <div className="relative z-10">
-                    {/* Official Voucher Header with Logo Icon */}
-                    <div className="flex items-start justify-between gap-2 mb-3">
-                      <div className="flex items-center gap-2.5">
-                        <picture className="shrink-0 bg-white p-1.5 rounded-xl border border-slate-200/80 shadow-2xs">
-                          <source srcSet="/assets/images/logo_unitv.webp" type="image/webp" />
-                          <img
-                            src={config.officialLogoUrl}
-                            alt="UniTV"
-                            width={28}
-                            height={28}
-                            loading="lazy"
-                            decoding="async"
-                            className="h-6 w-6 object-contain"
-                          />
-                        </picture>
-                        <div>
-                          <h3
-                            className={`text-base sm:text-lg font-display font-extrabold leading-tight ${
-                              plan.featured ? 'text-white' : 'text-slate-950'
-                            }`}
-                          >
-                            {plan.name}
-                          </h3>
-                          <div
-                            className={`text-[11px] font-medium ${
-                              plan.featured ? 'text-orange-300' : 'text-slate-500'
-                            }`}
-                          >
-                            Assinatura por {plan.periodLabel}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {plan.featured ? (
-                      <div className="mb-3 inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-rose-400 to-purple-400">
-                        <span>★ Mais Escolhido · Melhor Custo</span>
-                      </div>
-                    ) : (
-                      plan.savingsLabel && (
-                        <div className="mb-3 text-[11px] font-bold text-emerald-700">
-                          {plan.savingsLabel}
-                        </div>
-                      )
-                    )}
-
-                    <div
-                      className={`mt-1 pb-4 border-b ${
-                        plan.featured ? 'border-slate-800' : 'border-slate-200'
-                      }`}
-                    >
-                      <div
-                        className={`text-3xl sm:text-4xl font-extrabold font-mono-tabular tracking-tight ${
-                          plan.featured
-                            ? 'text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-rose-400 to-amber-200'
-                            : 'text-slate-950'
-                        }`}
-                      >
-                        {plan.price}
-                      </div>
-                      {plan.equivalentMonthly ? (
-                        <div className={`text-xs mt-1 font-medium ${plan.featured ? 'text-slate-300' : 'text-slate-500'}`}>
-                          {plan.equivalentMonthly}
-                        </div>
-                      ) : (
-                        <div className={`text-xs mt-1 font-medium ${plan.featured ? 'text-slate-300' : 'text-slate-500'}`}>
-                          Plano flexível sem fidelidade
-                        </div>
-                      )}
-                    </div>
-
-                    <p className={`mt-3.5 text-xs leading-relaxed ${plan.featured ? 'text-slate-300' : 'text-slate-600'}`}>
-                      {plan.description}
-                    </p>
-
-                    <ul className="mt-4 space-y-2">
-                      {plan.features.map((feat, idx) => (
-                        <li key={idx} className="flex items-start gap-2 text-xs">
-                          <span
-                            className="w-4 h-4 rounded-full bg-gradient-to-br from-orange-500 via-rose-500 to-purple-600 flex items-center justify-center shrink-0 mt-0.5 shadow-xs"
-                            aria-hidden="true"
-                          >
-                            <Check className="w-2.5 h-2.5 text-white stroke-[3]" />
-                          </span>
-                          <span className={plan.featured ? 'text-slate-200' : 'text-slate-700'}>{feat}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Dual-Action Conversion Footer (Buy + Ask Questions before buying) */}
-                  <div className="mt-6 pt-4 space-y-2.5 relative z-10">
-                    <a
-                      href={buildWhatsAppUrl(config.whatsapp.rawNumber, plan.whatsappMessage)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3 text-xs sm:text-sm font-bold rounded-xl transition-all text-center sm:whitespace-nowrap shadow-md active:scale-[0.98] ${
-                        plan.featured
-                          ? 'bg-gradient-to-r from-orange-500 via-rose-500 to-purple-600 hover:from-orange-400 hover:via-rose-400 hover:to-purple-500 text-white shadow-orange-500/25'
-                          : 'bg-slate-950 hover:bg-gradient-to-r hover:from-orange-500 hover:via-rose-500 hover:to-purple-600 text-white'
-                      }`}
-                    >
-                      <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                      <span>Comprar {plan.name}</span>
-                    </a>
-
-                    <p
-                      className={`text-center text-[11px] leading-snug ${
-                        plan.featured ? 'text-slate-400' : 'text-slate-500'
-                      }`}
-                    >
-                      Código enviado na hora pelo WhatsApp após o PIX.
-                    </p>
-
-                    <a
-                      href="#sec-faq"
-                      className={`w-full min-h-[40px] inline-flex items-center justify-center px-3 py-2 text-xs font-semibold rounded-xl border transition-colors ${
-                        plan.featured
-                          ? 'border-slate-800 bg-slate-900/70 text-slate-300 hover:bg-slate-900 hover:text-white'
-                          : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 hover:text-slate-950'
-                      }`}
-                    >
-                      Tirar dúvidas antes de comprar
-                    </a>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Fast Trial Callout Strip right under Plans */}
+          {/* Fast Renewal Callout Strip right under Plans */}
           <div
             id="sec-teste-gratis"
             className="mt-10 rounded-2xl p-[1.5px] bg-gradient-to-r from-emerald-500/60 via-orange-500/50 to-purple-600/60 shadow-md"
@@ -605,17 +447,17 @@ export const HomePage: React.FC = () => {
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Veja os planos UniTV:{' '}
-                <a href="#planos" className="font-bold text-orange-600 hover:underline">
+                <Link to="/planos/mensal" className="font-bold text-orange-600 hover:underline">
                   Mensal ({monthlyPlan.price})
-                </a>
+                </Link>
                 ,{' '}
-                <a href="#planos" className="font-bold text-orange-600 hover:underline">
+                <Link to="/planos/trimestral" className="font-bold text-orange-600 hover:underline">
                   Trimestral ({quarterlyPlan.price})
-                </a>{' '}
+                </Link>{' '}
                 ou{' '}
-                <a href="#planos" className="font-bold text-orange-600 hover:underline">
+                <Link to="/planos/anual" className="font-bold text-orange-600 hover:underline">
                   Anual ({annualPlan.price})
-                </a>
+                </Link>
                 , para ativar ou renovar no app da UniTV.
               </p>
             </div>
