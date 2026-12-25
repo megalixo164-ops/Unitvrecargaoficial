@@ -49,28 +49,6 @@ export const Header: React.FC = () => {
 
   return (
     <header className="sticky top-0 z-40 w-full max-w-full overflow-x-clip bg-white/92 backdrop-blur-xl border-b border-slate-200/75">
-      {/* Slim editorial announcement bar (no decorative status dots or rainbow bar) */}
-      <div className="bg-[#070b14] text-slate-300 border-b border-white/[0.06] text-[11px] sm:text-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-3 overflow-hidden">
-          <div className="flex items-center gap-2 min-w-0 flex-1 tracking-[0.01em]">
-            <span className="font-semibold text-white shrink-0">UniTV Oficial</span>
-            <span aria-hidden="true" className="text-slate-600 shrink-0">·</span>
-            <span className="truncate min-w-0 text-slate-300">
-              A partir de <strong className="font-mono-tabular text-white font-semibold">R$ 24,15/mês</strong> no Anual · Código entregue na hora via PIX
-            </span>
-          </div>
-          <div className="hidden sm:flex items-center gap-4 shrink-0 font-medium">
-            <Link to="/teste-gratis" className="text-slate-300 hover:text-white transition-colors">
-              Teste Grátis 3 Dias
-            </Link>
-            <span aria-hidden="true" className="text-slate-700">·</span>
-            <Link to="/planos" className="text-orange-400 hover:text-orange-300 transition-colors">
-              Ver Planos →
-            </Link>
-          </div>
-        </div>
-      </div>
-
       {/* Main 3-zone top bar: clean typography links with underline indicator */}
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 sm:gap-8 px-4 sm:px-6 lg:px-8 h-[68px]">
         {/* Zone 1: Brand lockup */}
@@ -149,7 +127,7 @@ export const Header: React.FC = () => {
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-2xl max-h-[calc(100dvh-6rem)] overflow-y-auto">
+        <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-2xl max-h-[calc(100dvh-4.5rem)] overflow-y-auto">
           <div className="divide-y divide-slate-100 border border-slate-200/80 rounded-2xl overflow-hidden bg-white">
             {allMobileLinks.map((item) => {
               const active = isActive(item.path);
