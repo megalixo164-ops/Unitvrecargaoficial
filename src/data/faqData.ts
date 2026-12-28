@@ -1,6 +1,6 @@
 export interface FaqItem {
   id: string;
-  category: 'geral' | 'teste-gratis' | 'planos-renovacao' | 'instalacao-dispositivos' | 'suporte';
+  category: 'geral' | 'planos-renovacao' | 'instalacao-dispositivos' | 'suporte';
   categoryLabel: string;
   question: string;
   answer: string;
@@ -34,26 +34,6 @@ export const FAQ_ITEMS: FaqItem[] = [
       label: 'Ler análise completa no Blog',
       path: '/blog/unitv-e-bom-conheca-suas-caracteristicas',
     },
-  },
-  {
-    id: 'como-funciona-teste-gratis',
-    category: 'teste-gratis',
-    categoryLabel: 'Teste Grátis',
-    question: 'Como funciona o teste grátis de 3 dias da UniTV?',
-    answer:
-      'Liberamos um Teste Grátis de 3 dias (72 horas) para novos usuários em dispositivos Android compatíveis (que ainda não utilizaram degustação anteriormente). Durante esses 3 dias, o novo usuário pode avaliar toda a navegação, a organização dos menus e a estabilidade na sua internet sem precisar cadastrar cartão de crédito.',
-    relatedLink: {
-      label: 'Solicitar Teste Grátis de 3 Dias',
-      path: '/teste-gratis',
-    },
-  },
-  {
-    id: 'teste-gratis-cobra-depois',
-    category: 'teste-gratis',
-    categoryLabel: 'Teste Grátis',
-    question: 'O teste grátis gera alguma cobrança automática?',
-    answer:
-      'Não. Para instalar o aplicativo e verificar a disponibilidade do período de teste no seu aparelho Android, não é solicitado cartão de crédito nem dados bancários. Após o término do período de avaliação, o acesso simplesmente aguarda a ativação de um plano caso você decida continuar utilizando.',
   },
   {
     id: 'quais-os-planos',

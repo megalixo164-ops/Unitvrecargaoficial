@@ -75,7 +75,7 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-[1.7] max-w-2xl">
               Veja o que dizem nossos clientes de diversas regiões do Brasil sobre a estabilidade do aplicativo
-              UniTV, o teste grátis de 3 dias e a agilidade do nosso atendimento.
+              UniTV, o envio rápido do código de recarga via PIX e a agilidade do nosso atendimento.
             </p>
           </div>
 
@@ -101,8 +101,8 @@ export const CustomerTestimonialsSection: React.FC<CustomerTestimonialsSectionPr
               <div className="flex items-center gap-1 text-emerald-400 mb-1.5">
                 <Clock className="w-4 h-4 shrink-0" />
               </div>
-              <div className="text-lg sm:text-2xl font-bold font-mono-tabular text-white tracking-tight">3 Dias</div>
-              <div className="text-[11px] text-slate-400 mt-1 leading-snug">Teste grátis p/ novos usuários</div>
+              <div className="text-lg sm:text-2xl font-bold font-mono-tabular text-white tracking-tight">PIX</div>
+              <div className="text-[11px] text-slate-400 mt-1 leading-snug">Código enviado na hora</div>
             </div>
           </div>
         </div>

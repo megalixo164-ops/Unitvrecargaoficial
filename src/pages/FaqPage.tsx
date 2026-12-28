@@ -15,7 +15,6 @@ export const FaqPage: React.FC = () => {
   const categories = [
     { id: 'todos', label: 'Todas as Dúvidas' },
     { id: 'geral', label: 'Sobre a UniTV' },
-    { id: 'teste-gratis', label: 'Teste Grátis' },
     { id: 'planos-renovacao', label: 'Planos e Renovação' },
     { id: 'instalacao-dispositivos', label: 'Instalação e TVs' },
     { id: 'suporte', label: 'Suporte' },
@@ -52,7 +51,7 @@ export const FaqPage: React.FC = () => {
     <>
       <SEOHead
         title="Dúvidas Frequentes UniTV (FAQ) — Central de Ajuda"
-        description="Respostas rápidas sobre a UniTV: como funciona o teste grátis de 3 dias, planos, ativação do código de 16 dígitos, Smart TVs compatíveis e suporte."
+        description="Respostas rápidas sobre a UniTV: planos, recarga via PIX, ativação do código de 16 dígitos, Smart TVs compatíveis e atendimento pelo WhatsApp."
         canonicalPath="/duvidas-frequentes"
         breadcrumbs={breadcrumbs}
         schemaData={faqSchema}
@@ -72,7 +71,7 @@ export const FaqPage: React.FC = () => {
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-[1.7]">
               Pesquise abaixo sua dúvida ou navegue pelas categorias para encontrar respostas rápidas sobre planos,
-              teste grátis, instalação e renovação da UniTV.
+              recarga via PIX, instalação e renovação da UniTV.
             </p>
 
             {/* Search Input */}
@@ -82,7 +81,7 @@ export const FaqPage: React.FC = () => {
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Pesquisar dúvida (ex: Samsung, código, teste grátis, Pix)..."
+                placeholder="Pesquisar dúvida (ex: Samsung, código 16 dígitos, renovar, Pix)..."
                 aria-label="Pesquisar nas dúvidas frequentes"
                 className="w-full pl-11 pr-4 py-3.5 bg-white/[0.05] border border-white/[0.12] rounded-xl text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-orange-400/70 focus:bg-white/[0.08] transition-colors"
               />

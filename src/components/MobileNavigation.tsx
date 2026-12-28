@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   Home,
-  Gift,
   CreditCard,
   Compass,
   MessageCircle,
@@ -40,7 +39,6 @@ export const MobileNavigation: React.FC = () => {
   // Contextual WhatsApp key
   const getPageMessageKey = () => {
     const path = location.pathname;
-    if (path.startsWith('/teste-gratis')) return 'freeTrial';
     if (path.startsWith('/planos')) return 'plans';
     if (path.startsWith('/como-instalar')) return 'installation';
     if (path.startsWith('/como-funciona')) return 'howItWorks';
@@ -61,26 +59,13 @@ export const MobileNavigation: React.FC = () => {
         topics: [
           { id: 'top-inicio', label: 'Apresentação e Ofertas', type: 'anchor', target: 'sec-hero' },
           { id: 'top-planos', label: 'Planos e Preços', type: 'anchor', target: 'planos' },
-          { id: 'top-teste', label: 'Teste 3 Dias Grátis', type: 'anchor', target: 'sec-teste-gratis' },
+          { id: 'top-recarga', label: 'Recarga Rápida PIX', type: 'anchor', target: 'sec-recarga-rapida' },
           { id: 'top-passos', label: 'Como Comprar e Ativar', type: 'anchor', target: 'sec-como-funciona' },
           { id: 'top-instalar', label: 'Baixar por Aparelho', type: 'anchor', target: 'sec-instalacao-rapida' },
           { id: 'top-dicas', label: 'Dicas e Vínculo de Conta', type: 'anchor', target: 'sec-dicas-uso' },
           { id: 'top-clientes', label: 'Avaliações (+10 mil)', type: 'anchor', target: 'sec-clientes' },
           { id: 'top-topicos', label: 'Central de Tópicos', type: 'anchor', target: 'sec-topicos' },
           { id: 'top-faq', label: 'Dúvidas antes de Comprar', type: 'anchor', target: 'sec-faq' },
-        ],
-      };
-    }
-
-    if (path.startsWith('/teste-gratis')) {
-      return {
-        pageLabel: 'Tópicos do Teste Grátis',
-        topics: [
-          { id: 'tg-regras', label: 'Regras de Avaliação', type: 'anchor', target: 'teste-condicoes' },
-          { id: 'tg-etapas', label: '3 Passos para Testar', type: 'anchor', target: 'teste-passo-a-passo' },
-          { id: 'tg-explicacao', label: 'Como Funciona no App', type: 'anchor', target: 'teste-esclarecimento' },
-          { id: 'tg-instalar', label: 'Como Instalar', type: 'route', target: '/como-instalar' },
-          { id: 'tg-planos', label: 'Ver Planos', type: 'route', target: '/planos' },
         ],
       };
     }
@@ -92,7 +77,7 @@ export const MobileNavigation: React.FC = () => {
           { id: 'pl-tabela', label: 'Tabela de Preços', type: 'anchor', target: 'planos-tabela' },
           { id: 'pl-pagamento', label: 'Formas de Pagamento', type: 'anchor', target: 'planos-pagamento' },
           { id: 'pl-renovacao', label: 'Como Ativar e Renovar', type: 'anchor', target: 'planos-ativacao' },
-          { id: 'pl-teste', label: 'Teste Grátis', type: 'route', target: '/teste-gratis' },
+          { id: 'pl-instalar', label: 'Como Instalar', type: 'route', target: '/como-instalar' },
         ],
       };
     }
@@ -153,7 +138,7 @@ export const MobileNavigation: React.FC = () => {
           { id: 'cf-oquee', label: 'O que é UniTV', type: 'anchor', target: 'cf-tecnologia' },
           { id: 'cf-etapas', label: 'Adquirir, Ativar e Usar', type: 'anchor', target: 'cf-etapas' },
           { id: 'cf-planos', label: 'Planos e Preços', type: 'route', target: '/planos' },
-          { id: 'cf-teste', label: 'Teste Grátis', type: 'route', target: '/teste-gratis' },
+          { id: 'cf-instalar', label: 'Como Instalar', type: 'route', target: '/como-instalar' },
         ],
       };
     }
@@ -193,7 +178,6 @@ export const MobileNavigation: React.FC = () => {
       pageLabel: 'Navegação Rápida UniTV',
       topics: [
         { id: 'nav-home', label: 'Início', type: 'route', target: '/' },
-        { id: 'nav-teste', label: 'Teste Grátis', type: 'route', target: '/teste-gratis' },
         { id: 'nav-planos', label: 'Planos e Preços', type: 'route', target: '/planos' },
         { id: 'nav-instalar', label: 'Como Instalar', type: 'route', target: '/como-instalar' },
         { id: 'nav-comp', label: 'Compatibilidade', type: 'route', target: '/dispositivos-compativeis' },
@@ -253,24 +237,6 @@ export const MobileNavigation: React.FC = () => {
           </Link>
 
           <Link
-            to="/teste-gratis"
-            className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
-              isBottomTabActive('/teste-gratis')
-                ? 'text-slate-950 font-bold'
-                : 'text-slate-500 hover:text-slate-950'
-            }`}
-          >
-            {isBottomTabActive('/teste-gratis') && (
-              <span
-                className="absolute top-0.5 w-6 h-[2.5px] rounded-full bg-[#ea580c]"
-                aria-hidden="true"
-              />
-            )}
-            <Gift className="w-5 h-5" />
-            <span className="text-[11px] tracking-tight mt-0.5 whitespace-nowrap">Teste</span>
-          </Link>
-
-          <Link
             to="/planos"
             className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
               isBottomTabActive('/planos') ? 'text-slate-950 font-bold' : 'text-slate-500 hover:text-slate-950'
@@ -284,6 +250,24 @@ export const MobileNavigation: React.FC = () => {
             )}
             <CreditCard className="w-5 h-5" />
             <span className="text-[11px] tracking-tight mt-0.5 whitespace-nowrap">Planos</span>
+          </Link>
+
+          <Link
+            to="/como-instalar"
+            className={`relative flex flex-col items-center justify-center min-w-0 min-h-[48px] px-0.5 rounded-xl transition-all active:scale-[0.95] ${
+              isBottomTabActive('/como-instalar')
+                ? 'text-slate-950 font-bold'
+                : 'text-slate-500 hover:text-slate-950'
+            }`}
+          >
+            {isBottomTabActive('/como-instalar') && (
+              <span
+                className="absolute top-0.5 w-6 h-[2.5px] rounded-full bg-[#ea580c]"
+                aria-hidden="true"
+              />
+            )}
+            <Tv className="w-5 h-5" />
+            <span className="text-[11px] tracking-tight mt-0.5 whitespace-nowrap">Instalar</span>
           </Link>
 
           <button
@@ -431,7 +415,6 @@ export const MobileNavigation: React.FC = () => {
                 <div className="grid grid-cols-2 gap-2">
                   {[
                     { label: 'Página Inicial', path: '/', icon: Home },
-                    { label: 'Teste 3 Dias Grátis', path: '/teste-gratis', icon: Gift },
                     { label: 'Planos (R$ 29,90+)', path: '/planos', icon: CreditCard },
                     { label: 'Clientes (+10 mil)', path: '/avaliacoes', icon: CheckCircle2 },
                     { label: 'Como Funciona', path: '/como-funciona', icon: Layers },

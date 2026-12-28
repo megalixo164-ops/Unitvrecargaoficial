@@ -25,7 +25,7 @@ export const CUSTOMER_TESTIMONIALS: CustomerTestimonial[] = [
     rating: 5,
     dateLabel: 'Há 2 dias',
     comment:
-      'Comecei pedindo o teste grátis de 3 dias pelo WhatsApp porque queria ver se não ia travar na minha internet. O pessoal me atendeu super rápido, me mandou o código do Downloader e em 5 minutos já estava funcionando na minha TV TCL. Hoje já estou no segundo plano trimestral e indico de olhos fechados.',
+      'Comprei minha recarga de 30 dias pelo WhatsApp para conferir como rodava na minha internet e em menos de 3 minutos já recebi o código de 16 dígitos após o Pix. O pessoal ainda me mandou o código do Downloader para minha TV TCL. Hoje já estou no segundo plano trimestral e indico de olhos fechados.',
   },
   {
     id: 'fernanda-curitiba',
@@ -95,7 +95,7 @@ export const CUSTOMER_TESTIMONIALS: CustomerTestimonial[] = [
     rating: 5,
     dateLabel: 'Há 2 semanas',
     comment:
-      'Fiz o teste de 3 dias grátis primeiro e fiquei impressionada com a rapidez para abrir tudo no Fire Stick 4K. Quando acabou os 3 dias, chamei no WhatsApp e peguei o plano semestral. Muito prático não precisar cadastrar cartão de crédito e poder renovar por código quando quiser.',
+      'Fiquei impressionada com a rapidez para receber o código e abrir tudo no Fire Stick 4K. Fiz o Pix pelo WhatsApp e peguei o plano semestral na hora. Muito prático não precisar cadastrar cartão de crédito e poder renovar por código de 16 dígitos quando quiser.',
   },
   {
     id: 'anderson-rj',
@@ -123,7 +123,7 @@ export const CUSTOMER_TESTIMONIALS: CustomerTestimonial[] = [
     rating: 5,
     dateLabel: 'Há 3 semanas',
     comment:
-      'Atendimento impecável! Chamei no WhatsApp só para tirar uma dúvida sobre como funcionava na minha TV Sony e acabei testando os 3 dias grátis na mesma hora. O aplicativo tem tudo muito bem separado por categorias, até minha mãe consegue usar sozinha pelo controle remoto.',
+      'Atendimento impecável! Chamei no WhatsApp para confirmar se funcionava na minha TV Sony e já fiz a recarga mensal na mesma hora via Pix. O aplicativo tem tudo muito bem separado por categorias, até minha mãe consegue usar sozinha pelo controle remoto.',
   },
   {
     id: 'eduardo-campinas',
@@ -151,6 +151,6 @@ export const CUSTOMER_TESTIMONIALS: CustomerTestimonial[] = [
     rating: 5,
     dateLabel: 'Há 1 mês',
     comment:
-      'Nota 1000 para o suporte! Eu tinha acabado de comprar meu Fire Stick para colocar na minha TV LG e não sabia instalar nada. O pessoal do WhatsApp me mandou o passo a passo certinho, liberou os 3 dias grátis de teste para eu conhecer e desde então renovo sempre por aqui.',
+      'Nota 1000 para o suporte! Eu tinha acabado de comprar meu Fire Stick para colocar na minha TV LG e não sabia instalar nada. O pessoal do WhatsApp me mandou o passo a passo certinho, ativou meu primeiro código de recarga na hora e desde então renovo sempre por aqui.',
   },
 ];

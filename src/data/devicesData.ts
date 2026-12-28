@@ -56,23 +56,23 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       },
       {
         stepNumber: '03',
-        title: 'Solicite o link ou código atualizado no nosso WhatsApp',
+        title: 'Baixe o aplicativo pelo Downloader e avance a configuração',
         description:
-          'Abra o aplicativo Downloader e insira o endereço ou código oficial fornecido pelo nosso suporte no WhatsApp para baixar a versão atualizada do APK para Smart TV.',
-        tip: 'Utilize sempre a versão dedicada para TV (TV Version), que é otimizada para uso com o controle remoto.',
+          'Abra o Downloader by AFTVnews, acesse a página de download e clique em “Baixar agora”. Utilize sempre a versão dedicada para TV (TV Version), que é otimizada para controle remoto.',
+        tip: 'Se o aplicativo solicitar atualização ao abrir, pode atualizar normalmente e continuar clicando em “Próximo”.',
       },
       {
         stepNumber: '04',
         title: 'Conclua a instalação e abra a UniTV',
         description:
-          'Assim que o download terminar, clique em "Instalar" e em seguida em "Abrir". O ícone da UniTV ficará disponível na tela inicial da sua Smart TV para acesso imediato.',
+          'Assim que o download terminar, clique em "Instalar" e em seguida em "Abrir". Se for a primeira vez no aparelho, clique em “Começar agora” quando oferecer os 3 dias de teste grátis automático.',
       },
     ],
     technicalNotes: [
       'Priorize conectar sua Smart TV via cabo de rede (Ethernet) ou rede Wi-Fi de 5GHz para maior estabilidade.',
       'Caso sua Smart TV solicite permissão do Google Play Protect durante a instalação, selecione "Instalar assim mesmo" por se tratar de um aplicativo instalado fora da Play Store.',
     ],
-    whatsappCustomMessage: 'Olá! Preciso de ajuda para instalar a UniTV na minha Smart TV Android / Google TV.',
+    whatsappCustomMessage: 'Olá! Quero comprar a recarga ou renovação da UniTV para minha Smart TV Android / Google TV.',
   },
   {
     id: 'tv-box',
@@ -86,7 +86,7 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
     minInternetSpeed: '15 Mbps a 30 Mbps estáveis',
     recommendedStorage: 'Mínimo de 150 MB livres',
     summary:
-      'Qualquer aparelho TV Box com sistema Android transforma televisores comuns ou Smart TVs de outros sistemas em uma central completa100% compatível com a UniTV.',
+      'Qualquer aparelho TV Box com sistema Android transforma televisores comuns ou Smart TVs de outros sistemas em uma central completa 100% compatível com a UniTV.',
     installationMethod: 'Navegador Chrome, Downloader ou Pendrive (USB)',
     estimatedTime: '3 a 5 minutos',
     steps: [
@@ -113,14 +113,14 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
         stepNumber: '04',
         title: 'Inicie o aplicativo e faça login ou recarga',
         description:
-          'Abra a UniTV na lista de aplicativos da sua TV Box. Na tela inicial, você poderá testar (se elegível) ou inserir seus dados de acesso / código de recarga de 16 dígitos.',
+          'Abra a UniTV na lista de aplicativos da sua TV Box. Na tela inicial, insira seus dados de acesso ou ative seu código de recarga de 16 dígitos adquirido pelo WhatsApp.',
       },
     ],
     technicalNotes: [
       'A versão para TV Box é totalmente compatível com o controle remoto padrão (setas direcionais e botão OK).',
       'Mantenha pelo menos 300 MB livres na sua TV Box para garantir que atualizações automáticas ocorram sem travamentos.',
     ],
-    whatsappCustomMessage: 'Olá! Preciso de ajuda para instalar a UniTV na minha TV Box.',
+    whatsappCustomMessage: 'Olá! Quero comprar a recarga ou renovação da UniTV para minha TV Box.',
   },
   {
     id: 'fire-tv-stick',
@@ -168,7 +168,7 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       'O controle remoto Alexa Voice do Fire TV Stick funciona com total precisão na navegação pelos menus da UniTV.',
       'Excelente solução para quem possui Smart TV Samsung ou LG e deseja alto desempenho.',
     ],
-    whatsappCustomMessage: 'Olá! Preciso de ajuda para instalar a UniTV no meu Amazon Fire TV Stick.',
+    whatsappCustomMessage: 'Olá! Quero comprar a recarga ou renovação da UniTV para meu Amazon Fire TV Stick.',
   },
   {
     id: 'celular-android',
@@ -209,7 +209,7 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       'Importante: certifique-se de instalar a versão Mobile no celular e a versão TV nos televisores, pois a interface é adaptada para cada tipo de tela.',
       'Dispositivos Apple (iPhone / iPad com sistema iOS) não suportam arquivos APK do sistema Android.',
     ],
-    whatsappCustomMessage: 'Olá! Preciso de ajuda para instalar a UniTV no meu celular Android.',
+    whatsappCustomMessage: 'Olá! Quero comprar a recarga ou renovação da UniTV para meu celular Android.',
   },
   {
     id: 'samsung-lg',
@@ -251,6 +251,6 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       'Alternativa secundária: caso você já tenha a UniTV instalada no seu celular Android, também é possível espelhar a tela do smartphone para a TV Samsung ou LG, embora o uso de um Fire TV Stick ou TV Box ofereça uma experiência muito mais prática com controle remoto.',
       'Nossa equipe no WhatsApp pode orientar qual dispositivo HDMI tem o melhor custo-benefício para o modelo da sua TV.',
     ],
-    whatsappCustomMessage: 'Olá! Tenho uma Smart TV Samsung/LG e gostaria de orientação sobre como usar a UniTV.',
+    whatsappCustomMessage: 'Olá! Quero comprar a recarga ou renovação da UniTV.',
   },
 ];

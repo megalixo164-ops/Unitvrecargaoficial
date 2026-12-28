@@ -9,7 +9,6 @@ export const FloatingWhatsApp: React.FC = () => {
 
   const getContextKey = () => {
     const path = location.pathname;
-    if (path.startsWith('/teste-gratis')) return 'freeTrial';
     if (path.startsWith('/planos')) return 'plans';
     if (path.startsWith('/como-instalar')) return 'installation';
     if (path.startsWith('/como-funciona')) return 'howItWorks';

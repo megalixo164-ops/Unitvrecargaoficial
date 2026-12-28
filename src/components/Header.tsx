@@ -10,7 +10,6 @@ export const Header: React.FC = () => {
 
   const getPageMessageKey = () => {
     const path = location.pathname;
-    if (path.startsWith('/teste-gratis')) return 'freeTrial';
     if (path.startsWith('/planos')) return 'plans';
     if (path.startsWith('/como-instalar')) return 'installation';
     if (path.startsWith('/como-funciona')) return 'howItWorks';
@@ -22,7 +21,6 @@ export const Header: React.FC = () => {
   };
 
   const primaryNavLinks = [
-    { label: 'Teste Grátis', path: '/teste-gratis' },
     { label: 'Planos', path: '/planos' },
     { label: 'Como Instalar', path: '/como-instalar' },
     { label: 'Clientes', path: '/avaliacoes' },
@@ -31,7 +29,6 @@ export const Header: React.FC = () => {
 
   const allMobileLinks = [
     { label: 'Página Inicial', path: '/' },
-    { label: 'Teste Grátis de 3 Dias', path: '/teste-gratis' },
     { label: 'Planos e Preços', path: '/planos' },
     { label: 'Avaliações de Clientes (+10 mil)', path: '/avaliacoes' },
     { label: 'Como Funciona', path: '/como-funciona' },

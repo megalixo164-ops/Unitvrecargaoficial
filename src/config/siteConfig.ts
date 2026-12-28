@@ -29,19 +29,6 @@ export interface PlanItem {
   planFaqs: PlanFaqItem[];
 }
 
-export interface TrialConfig {
-  available: boolean;
-  headline: string;
-  durationDescription: string;
-  eligibilityRules: string[];
-  stepsToTest: {
-    stepNumber: string;
-    title: string;
-    description: string;
-  }[];
-  importantNotice: string;
-}
-
 export interface SiteConfig {
   brandName: string;
   portalSubtitle: string;
@@ -55,7 +42,6 @@ export interface SiteConfig {
     supportHours: string;
     messages: {
       home: string;
-      freeTrial: string;
       plans: string;
       howItWorks: string;
       installation: string;
@@ -72,7 +58,6 @@ export interface SiteConfig {
     defaultTitle: string;
     defaultDescription: string;
   };
-  trial: TrialConfig;
   plans: PlanItem[];
   paymentMethods: {
     name: string;
@@ -95,7 +80,6 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     supportHours: 'Segunda a Domingo, das 08h às 22h (Horário de Brasília)',
     messages: {
       home: 'Olá! Vim pelo portal da UniTV e gostaria de comprar a renovação ou recarga no app da UniTV.',
-      freeTrial: 'Olá! Sou novo usuário e gostaria de solicitar o teste grátis de 3 dias da UniTV.',
       plans: 'Olá! Gostaria de comprar a renovação ou recarga no app da UniTV e conferir os planos.',
       howItWorks: 'Olá! Gostaria de tirar uma dúvida sobre a recarga ou renovação no app da UniTV.',
       installation: 'Olá! Preciso de ajuda para instalar e ativar minha recarga no app da UniTV.',
@@ -112,40 +96,6 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     defaultTitle: 'UniTV — Recarga, Renovação e Planos no App UniTV',
     defaultDescription:
       'Compre sua recarga ou renovação no app da UniTV com código de 16 dígitos via PIX. Planos a partir de R$ 29,90 e atendimento pelo WhatsApp.',
-  },
-  trial: {
-    available: true,
-    headline: 'Liberamos Teste Grátis de 3 Dias para novos usuários conhecerem toda a plataforma UniTV',
-    durationDescription:
-      'Novos usuários contam com 3 dias de Teste Grátis (72 horas) para avaliar todos os recursos, canais, filmes, séries e a estabilidade do aplicativo no seu aparelho compatível antes de contratar um plano.',
-    eligibilityRules: [
-      '3 dias completos de Teste Grátis liberados exclusivamente para novos usuários e aparelhos em primeiro acesso.',
-      'Disponível para dispositivos Android (Smart TV Android/Google TV, TV Box, Fire TV Stick ou Celular Android).',
-      'Requer conexão de internet banda larga estável (recomendado mínimo de 15 Mbps a 30 Mbps).',
-      '100% sem compromisso: não exige cartão de crédito nem gera cobrança automática após os 3 dias.',
-    ],
-    stepsToTest: [
-      {
-        stepNumber: '01',
-        title: 'Solicite seu Teste de 3 Dias no WhatsApp',
-        description:
-          'Chame nosso atendimento no WhatsApp informando qual é o seu aparelho (Smart TV Android, TV Box, Fire TV Stick ou celular Android).',
-      },
-      {
-        stepNumber: '02',
-        title: 'Instale o aplicativo oficial UniTV',
-        description:
-          'Receba o passo a passo e o código atualizado de instalação para baixar o aplicativo oficial em poucos minutos.',
-      },
-      {
-        stepNumber: '03',
-        title: 'Aproveite 3 dias grátis de acesso completo',
-        description:
-          'Ative sua avaliação de novo usuário e teste toda a grade e qualidade da plataforma durante 3 dias sem qualquer custo.',
-      },
-    ],
-    importantNotice:
-      'O Teste Grátis de 3 dias é válido exclusivamente para novos usuários (primeira ativação/instalação no dispositivo compatível). Chame nossa equipe no WhatsApp para receber o guia de instalação e liberar sua avaliação gratuita.',
   },
   plans: [
     {

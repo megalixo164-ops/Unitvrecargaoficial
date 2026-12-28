@@ -6,7 +6,6 @@ import {
   ArrowRight,
   Tv,
   Smartphone,
-  Gift,
   HelpCircle,
   BookOpen,
   Layers,
@@ -143,11 +142,11 @@ export const HomePage: React.FC = () => {
       icon: Layers,
     },
     {
-      title: 'Teste Grátis de 3 Dias',
-      description: 'Regras de elegibilidade e como liberar 72 horas grátis para novos usuários.',
-      path: '/teste-gratis',
-      linkText: 'Detalhes do Teste Grátis',
-      icon: Gift,
+      title: 'Planos e Gift Cards de Recarga',
+      description: 'Compare Mensal, Trimestral, Semestral e Anual e receba seu código de 16 dígitos via PIX.',
+      path: '/planos',
+      linkText: 'Ver Planos e Preços',
+      icon: Zap,
     },
     {
       title: 'Dúvidas Frequentes (FAQ)',
@@ -363,7 +362,7 @@ export const HomePage: React.FC = () => {
 
           {/* Fast Renewal Callout Strip right under Plans (Clean Obsidian Hairline) */}
           <div
-            id="sec-teste-gratis"
+            id="sec-recarga-rapida"
             className="mt-12 obsidian-panel rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6"
           >
             <div className="space-y-1.5 max-w-2xl">

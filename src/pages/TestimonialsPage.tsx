@@ -40,7 +40,7 @@ export const TestimonialsPage: React.FC = () => {
     <>
       <SEOHead
         title="Avaliações de Clientes UniTV — +10 Mil Atendidos"
-        description="Confira avaliações reais de clientes da UniTV em todo o Brasil sobre a estabilidade do aplicativo, o teste grátis de 3 dias e o suporte pelo WhatsApp."
+        description="Confira avaliações reais de clientes da UniTV em todo o Brasil sobre a estabilidade do aplicativo, o envio rápido da recarga via PIX e o suporte pelo WhatsApp."
         canonicalPath="/avaliacoes"
         breadcrumbs={breadcrumbs}
         schemaData={reviewsSchema}
@@ -57,8 +57,8 @@ export const TestimonialsPage: React.FC = () => {
               O que nossos clientes dizem sobre a UniTV e nosso atendimento
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-[1.7]">
-              Confira relatos reais de clientes de diferentes estados brasileiros que testaram os 3 dias grátis,
-              instalaram com nossa ajuda pelo WhatsApp e utilizam a UniTV diariamente.
+              Confira relatos reais de clientes de diferentes estados brasileiros que compraram sua recarga via PIX,
+              instalaram com nossa ajuda pelo WhatsApp e renovam a UniTV conosco.
             </p>
           </div>
         </div>

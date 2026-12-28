@@ -154,13 +154,13 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         id: 'como-avaliar-no-seu-aparelho',
-        heading: 'Como tirar a prova na sua própria internet?',
+        heading: 'Como começar a usar no seu aparelho hoje mesmo?',
         paragraphs: [
-          'A melhor maneira de avaliar se o aplicativo atende às suas expectativas é realizando a instalação no seu dispositivo Android compatível e verificando a disponibilidade do período de teste inicial.',
+          'A maneira mais prática de começar na UniTV é escolher o plano pré-pago ideal (a partir de R$ 29,90 no Mensal, sem fidelidade), receber o código de 16 dígitos via PIX pelo WhatsApp e ativar em poucos minutos no seu dispositivo Android compatível.',
         ],
         internalLink: {
-          text: 'Veja como solicitar o Teste Grátis da UniTV',
-          url: '/teste-gratis',
+          text: 'Confira os Planos e Gift Cards de Recarga UniTV',
+          url: '/planos',
         },
       },
     ],
@@ -171,10 +171,10 @@ export const BLOG_POSTS: BlogPost[] = [
           'Desde que a TV Box possua Android 5.0 ou superior e esteja conectada a uma internet estável (preferencialmente via cabo ou Wi-Fi próximo ao roteador), o aplicativo possui ótimo desempenho por ser leve.',
       },
     ],
-    ctaTitle: 'Tire suas dúvidas diretamente com nossa equipe',
+    ctaTitle: 'Pronto para comprar sua recarga ou renovação UniTV?',
     ctaDescription:
-      'Quer saber mais sobre os recursos ou testar no seu aparelho? Nosso suporte responde rapidamente no WhatsApp.',
-    whatsappCustomMessage: 'Olá! Gostaria de saber mais sobre a UniTV e seus planos.',
+      'Escolha seu plano e receba seu código oficial de 16 dígitos na hora via PIX pelo nosso WhatsApp.',
+    whatsappCustomMessage: 'Olá! Gostaria de comprar a renovação ou recarga no app da UniTV.',
     relatedSlugs: ['unitv-ou-iptv-qual-melhor-para-assinar', 'unitv-preco-planos-e-como-contratar', 'qual-o-melhor-plano-unitv'],
   },
   {
@@ -286,11 +286,11 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        id: 'teste-gratis-e-planos-sem-fidelidade',
-        heading: 'Como testar grátis por 3 dias antes de assinar?',
+        id: 'planos-pre-pagos-sem-fidelidade',
+        heading: 'Planos pré-pagos sem fidelidade com ativação imediata via PIX',
         paragraphs: [
-          'Enquanto listas IPTV comuns liberam testes curtos de apenas 1 ou 2 horas, a UniTV disponibiliza 3 dias (72 horas) de Teste Grátis para novos usuários que instalam o aplicativo pela primeira vez em seu aparelho compatível.',
-          'Após conhecer a plataforma, você pode escolher planos pré-pagos a partir de R$ 29,90 (Mensal), R$ 79,90 (Trimestral), R$ 159,90 (Semestral) ou R$ 289,90 (Anual — equivalente a apenas R$ 24,15/mês), com envio imediato do código de recarga após o pagamento via PIX.',
+          'Na UniTV você não precisa cadastrar cartão de crédito nem assinar contrato com fidelidade. Você escolhe o período que prefere e paga apenas pelo tempo contratado.',
+          'Os planos pré-pagos custam R$ 29,90 (Mensal), R$ 79,90 (Trimestral), R$ 159,90 (Semestral) ou R$ 289,90 (Anual — equivalente a apenas R$ 24,15/mês), com envio imediato do código de recarga de 16 dígitos após o pagamento via PIX.',
         ],
         internalLink: {
           text: 'Compare todos os Planos e Preços Oficiais da UniTV',
@@ -353,7 +353,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'Confira quanto você economiza em cada modalidade de recarga pré-paga da UniTV:',
         ],
         bullets: [
-          'Plano Mensal (30 dias — R$ 29,90): Ideal para quem acabou de sair do teste grátis de 3 dias e quer experimentar o primeiro mês completo com total flexibilidade.',
+          'Plano Mensal (30 dias — R$ 29,90): Ideal para quem quer comprar a primeira recarga ou renovar mês a mês com total flexibilidade e sem fidelidade.',
           'Plano Trimestral (90 dias — R$ 79,90): Excelente equilíbrio, saindo por apenas R$ 26,63 por mês e evitando a necessidade de renovar todo mês.',
           'Plano Semestral (180 dias — R$ 159,90): Garante meio ano de acesso contínuo com ótimo desconto.',
           'Plano Anual (365 dias — R$ 289,90): O campeão em custo-benefício! Equivale a apenas R$ 24,15 por mês, gerando a maior economia anual e 12 meses inteiros sem preocupação.',
@@ -1080,7 +1080,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'Compatibilidade do aparelho: o aplicativo Unitv roda nativamente em Smart TVs Android TV / Google TV, TV Box Android, Amazon Fire TV Stick e celulares/tablets Android.',
           'TVs Samsung, LG ou Roku: como utilizam sistemas fechados (Tizen, WebOS ou Roku OS), basta conectar um Fire TV Stick ou TV Box Android na entrada HDMI para usar a Unitv normalmente.',
           'Velocidade da internet: recomenda-se conexão estável a partir de 15 Mbps para HD/Full HD e 30 Mbps ou mais para conteúdos 4K (de preferência via cabo Ethernet ou Wi-Fi 5GHz).',
-          'Teste grátis de 3 dias para novos usuários: se é o seu primeiro acesso no dispositivo, você pode pedir 72 horas gratuitas no WhatsApp antes mesmo de pagar qualquer plano.',
+          'Ativação rápida via PIX: pagamento único sem fidelidade, com envio imediato do código oficial de 16 dígitos pelo WhatsApp.',
         ],
         internalLink: {
           text: 'Verifique se a sua TV é compatível na página de Dispositivos Compatíveis',
@@ -1094,7 +1094,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'Contratar ou renovar sua Unitv pelo nosso portal leva apenas alguns minutos e conta com acompanhamento do início ao fim:',
         ],
         bullets: [
-          '1. Escolha o plano desejado (Mensal, Trimestral, Semestral ou Anual) ou solicite o teste grátis de 3 dias se for novo usuário.',
+          '1. Escolha o plano desejado (Mensal, Trimestral, Semestral ou Anual).',
           '2. Clique no botão de WhatsApp e informe qual é o seu dispositivo (Smart TV Android, TV Box, Fire Stick ou celular Android).',
           '3. Caso ainda não tenha o app instalado, nossa equipe envia o código do Downloader ou o link atualizado para instalação rápida.',
           '4. Escolha a forma de pagamento (Pix com confirmação imediata ou link seguro no cartão de crédito).',
@@ -1132,9 +1132,9 @@ export const BLOG_POSTS: BlogPost[] = [
           'Não. Todos os planos (Mensal, Trimestral, Semestral e Anual) oferecem acesso completo à plataforma Unitv; muda apenas a quantidade de dias contratados e o desconto progressivo.',
       },
       {
-        question: 'Posso testar a Unitv grátis antes de contratar um plano?',
+        question: 'Como recebo meu código após escolher um plano?',
         answer:
-          'Sim. Novos usuários e aparelhos em primeiro acesso podem solicitar 3 dias de Teste Grátis (72 horas) pelo WhatsApp, sem cartão de crédito e sem compromisso.',
+          'Assim que você confirma o pagamento via PIX pelo WhatsApp, enviamos imediatamente o código oficial de recarga de 16 dígitos para ativar ou renovar seu aplicativo UniTV.',
       },
       {
         question: 'Quais formas de pagamento são aceitas na contratação?',

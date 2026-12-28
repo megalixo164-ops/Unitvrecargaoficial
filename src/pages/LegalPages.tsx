@@ -91,7 +91,7 @@ export const TermsOfUsePage: React.FC = () => {
     <>
       <SEOHead
         title="Termos de Uso e Avisos Comerciais — Portal UniTV"
-        description="Leia os Termos de Uso, condições comerciais dos planos pré-pagos, regras do teste grátis de 3 dias e requisitos técnicos de compatibilidade da UniTV."
+        description="Leia os Termos de Uso, condições comerciais dos planos pré-pagos, envio do código de recarga de 16 dígitos e requisitos técnicos de compatibilidade da UniTV."
         canonicalPath="/termos-de-uso"
         breadcrumbs={breadcrumbs}
       />
@@ -129,8 +129,13 @@ export const TermsOfUsePage: React.FC = () => {
             plataforma.
           </p>
 
-          <h2 className="text-xl font-bold text-slate-950">4. Período de Avaliação (Teste Grátis)</h2>
-          <p>{config.trial.importantNotice}</p>
+          <h2 className="text-xl font-display font-bold text-[#070b14]">4. Envio e Ativação do Código de Recarga</h2>
+          <p>
+            Após a confirmação do pagamento do plano escolhido via PIX no atendimento pelo WhatsApp, o código numérico
+            oficial de 16 dígitos é enviado diretamente ao cliente para ativação ou renovação imediata na aba Perfil
+            do aplicativo UniTV. A comercialização é realizada diretamente pelos planos pré-pagos Mensal, Trimestral,
+            Semestral e Anual.
+          </p>
         </div>
       </section>
     </>
@@ -162,7 +167,7 @@ export const ContactPage: React.FC = () => {
     <>
       <SEOHead
         title="Contato e Suporte UniTV — Atendimento via WhatsApp"
-        description="Fale com o atendimento comercial e suporte técnico da UniTV pelo WhatsApp. Tire dúvidas sobre planos, teste grátis de 3 dias, instalação e ativação."
+        description="Fale com o atendimento comercial e suporte técnico da UniTV pelo WhatsApp. Compre sua recarga, renove seu plano e receba seu código de 16 dígitos via PIX."
         canonicalPath="/contato"
         breadcrumbs={breadcrumbs}
       />
@@ -178,8 +183,8 @@ export const ContactPage: React.FC = () => {
               Fale com Nossa Equipe pelo WhatsApp
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-[1.7]">
-              Precisa de ajuda para instalar a UniTV na sua TV, quer consultar o teste grátis ou adquirir seu código
-              de recarga de 16 dígitos? Nosso atendimento é rápido e humanizado.
+              Quer comprar sua recarga, renovar seu plano ou receber seu código oficial de 16 dígitos na hora via PIX?
+              Nosso atendimento pelo WhatsApp é rápido e direto.
             </p>
           </div>
         </div>
@@ -293,10 +298,10 @@ export const ContactPage: React.FC = () => {
                         onChange={(e) => setSubject(e.target.value)}
                         className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-sm text-slate-900 focus:outline-none focus:border-orange-600"
                       >
-                        <option value="Conhecer o Teste Grátis">Conhecer o Teste Grátis</option>
+                        <option value="Comprar Recarga (Código de 16 Dígitos)">Comprar Recarga (Código de 16 Dígitos)</option>
                         <option value="Conhecer Planos e Preços">Conhecer Planos e Preços</option>
-                        <option value="Ajuda para Instalar a UniTV">Ajuda para Instalar a UniTV</option>
                         <option value="Renovar meu acesso UniTV">Renovar meu acesso UniTV</option>
+                        <option value="Ajuda para Instalar a UniTV">Ajuda para Instalar a UniTV</option>
                         <option value="Tirar dúvida de compatibilidade">Tirar dúvida de compatibilidade</option>
                       </select>
                     </div>

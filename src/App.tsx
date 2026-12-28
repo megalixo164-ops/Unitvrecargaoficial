@@ -4,7 +4,7 @@
  */
 
 import React, { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import { ConfigProvider } from './context/ConfigContext';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -12,7 +12,6 @@ import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { MobileNavigation } from './components/MobileNavigation';
 import { CookieConsent } from './components/CookieConsent';
 import { HomePage } from './pages/HomePage';
-import { FreeTrialPage } from './pages/FreeTrialPage';
 import { PlansPage } from './pages/PlansPage';
 import { PlanDetailPage } from './pages/PlanDetailPage';
 import { HowItWorksPage } from './pages/HowItWorksPage';
@@ -43,7 +42,7 @@ export default function App() {
           <main className="flex-1 w-full max-w-full min-w-0">
             <Routes>
               <Route path="/" element={<HomePage />} />
-              <Route path="/teste-gratis" element={<FreeTrialPage />} />
+              <Route path="/teste-gratis" element={<Navigate to="/planos" replace />} />
               <Route path="/planos" element={<PlansPage />} />
               <Route path="/planos/:slug" element={<PlanDetailPage />} />
               <Route path="/avaliacoes" element={<TestimonialsPage />} />

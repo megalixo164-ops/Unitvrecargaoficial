@@ -31,8 +31,8 @@ export const Footer: React.FC = () => {
               </span>
             </Link>
             <p className="text-sm text-slate-400 leading-[1.7] max-w-sm">
-              Portal comercial autorizado especializado em planos de acesso, códigos de recarga de 16 dígitos,
-              orientação de teste inicial e suporte técnico passo a passo para dispositivos Android.
+              Portal comercial autorizado especializado em planos de acesso, códigos de recarga de 16 dígitos via PIX,
+              renovação imediata e suporte técnico passo a passo para dispositivos Android.
             </p>
             <div className="pt-1 space-y-2.5 text-xs text-slate-400 tracking-[0.01em]">
               <div className="flex items-center gap-2.5">
@@ -56,11 +56,6 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/" className="text-slate-400 hover:text-white transition-colors inline-block py-0.5">
                   Página Inicial
-                </Link>
-              </li>
-              <li>
-                <Link to="/teste-gratis" className="text-slate-400 hover:text-white transition-colors inline-block py-0.5">
-                  Teste Grátis UniTV
                 </Link>
               </li>
               <li>
@@ -160,7 +155,7 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-3 space-y-4">
             <h2 className="text-[12px] font-bold tracking-[0.04em] uppercase text-white">Canais de Atendimento</h2>
             <p className="text-xs sm:text-sm text-slate-400 leading-[1.65]">
-              Solicite suporte de instalação, consulte o teste grátis ou adquira seu código de recarga diretamente
+              Compre sua recarga, renove seu acesso ou receba seu código oficial de 16 dígitos via PIX diretamente
               pelo nosso WhatsApp oficial.
             </p>
             <a
