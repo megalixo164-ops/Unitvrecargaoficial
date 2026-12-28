@@ -56,9 +56,9 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       },
       {
         stepNumber: '03',
-        title: 'Baixe o aplicativo pelo Downloader e avance a configuração',
+        title: 'Abra o Downloader e digite o código 3311608',
         description:
-          'Abra o Downloader by AFTVnews, acesse a página de download e clique em “Baixar agora”. Utilize sempre a versão dedicada para TV (TV Version), que é otimizada para controle remoto.',
+          'Abra o app Downloader by AFTVnews, coloque o código 3311608 na barra de pesquisa, clique em "Go" e depois aperte em “Baixar agora”. Utilize sempre a versão dedicada para TV (TV Version), que é otimizada para controle remoto.',
         tip: 'Se o aplicativo solicitar atualização ao abrir, pode atualizar normalmente e continuar clicando em “Próximo”.',
       },
       {
@@ -98,9 +98,9 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       },
       {
         stepNumber: '02',
-        title: 'Baixe o instalador oficial para TV',
+        title: 'Digite o código 3311608 no Downloader e baixe o app',
         description:
-          'Digite o link de download informado pela nossa equipe no WhatsApp e aguarde a conclusão do arquivo instalador (.apk).',
+          'Abra o app Downloader by AFTVnews, coloque o código 3311608 na barra de pesquisa, clique em "Go" e depois aperte em “Baixar agora” para baixar o arquivo instalador (.apk).',
       },
       {
         stepNumber: '03',
@@ -153,9 +153,9 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
       },
       {
         stepNumber: '03',
-        title: 'Digite o código de download no Downloader',
+        title: 'Digite o código 3311608 no Downloader',
         description:
-          'Abra o aplicativo Downloader, digite o código numérico ou link oficial enviado pelo nosso atendimento no WhatsApp e clique em "Go".',
+          'Abra o app Downloader, coloque o código 3311608 na barra de pesquisa, clique em "Go" e depois aperte em “Baixar agora”.',
       },
       {
         stepNumber: '04',

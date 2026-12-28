@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { MessageCircle, CheckCircle2, Info, ArrowRight, Download } from 'lucide-react';
+import { MessageCircle, CheckCircle2, Info, ArrowRight, Download, Copy, Check } from 'lucide-react';
 import { useSiteConfig } from '../context/ConfigContext';
 import { SEOHead } from '../components/SEOHead';
 import { Breadcrumbs } from '../components/Breadcrumbs';
@@ -9,7 +9,17 @@ import { DEVICE_GUIDES } from '../data/devicesData';
 export const InstallationPage: React.FC = () => {
   const { getWhatsAppLink } = useSiteConfig();
   const [searchParams, setSearchParams] = useSearchParams();
+  const [copiedCode, setCopiedCode] = useState(false);
   const initialDeviceParam = searchParams.get('dispositivo');
+
+  const DOWNLOADER_CODE = '3311608';
+  const handleCopyCode = () => {
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(DOWNLOADER_CODE).catch(() => {});
+    }
+    setCopiedCode(true);
+    window.setTimeout(() => setCopiedCode(false), 2000);
+  };
 
   const [selectedDeviceId, setSelectedDeviceId] = useState<string>(() => {
     const exists = DEVICE_GUIDES.some((d) => d.id === initialDeviceParam);
@@ -124,9 +134,40 @@ export const InstallationPage: React.FC = () => {
                   <p className="text-sm sm:text-base text-slate-600 leading-[1.7]">
                     Na sua Smart TV Android, Google TV ou TV Box, abra a loja <strong>Google Play Store</strong>, pesquise
                     por <strong>“Downloader by AFTVnews”</strong> (esse aplicativo laranja da imagem) e faça a instalação.
-                    Depois, libere a permissão para instalar apps desconhecidos nas configurações do aparelho para o
-                    Downloader.
+                    Depois, libere a permissão para instalar apps desconhecidos nas configurações do aparelho,{' '}
+                    <strong>abra o app Downloader</strong>, digite o código{' '}
+                    <strong className="font-mono-tabular text-slate-950">3311608</strong> na barra de pesquisa e aperte
+                    em <strong>Go</strong>.
                   </p>
+
+                  {/* Destaque do Código do Downloader com cópia rápida */}
+                  <div className="pt-1 flex flex-wrap items-center gap-3">
+                    <div className="inline-flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#070b14] border border-slate-800 text-white">
+                      <span className="text-[11px] font-semibold uppercase tracking-[0.05em] text-slate-400">
+                        Código Downloader
+                      </span>
+                      <span className="font-mono-tabular text-lg sm:text-xl font-bold tracking-[0.08em] text-orange-400">
+                        {DOWNLOADER_CODE}
+                      </span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={handleCopyCode}
+                      className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-xs font-bold text-slate-900 transition-colors active:scale-[0.98]"
+                    >
+                      {copiedCode ? (
+                        <>
+                          <Check className="w-4 h-4 text-[#059669]" aria-hidden="true" />
+                          <span className="text-[#059669]">Código copiado!</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="w-4 h-4 text-[#ea580c]" aria-hidden="true" />
+                          <span>Copiar código</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
                 </div>
               </div>
 
@@ -151,8 +192,12 @@ export const InstallationPage: React.FC = () => {
                       num: '01',
                       text: (
                         <>
-                          Ao acessar a página, clique em <strong>“Baixar agora”</strong> para iniciar o download do
-                          aplicativo.
+                          <strong>Abra o app Downloader</strong>, coloque o código{' '}
+                          <strong className="font-mono-tabular text-slate-950 bg-orange-50 border border-orange-200/80 px-1.5 py-0.5 rounded">
+                            3311608
+                          </strong>{' '}
+                          na barra de pesquisa e aperte em <strong>Go</strong>. Ao acessar a página, clique em{' '}
+                          <strong>“Baixar agora”</strong> para iniciar o download do aplicativo.
                         </>
                       ),
                     },
