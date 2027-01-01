@@ -8,13 +8,31 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.unitvportal.com.br/teste-gratis</loc>
-    <lastmod>2026-11-04</lastmod>
+    <loc>https://www.unitvportal.com.br/planos</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.unitvportal.com.br/planos</loc>
+    <loc>https://www.unitvportal.com.br/planos/mensal</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.unitvportal.com.br/planos/trimestral</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.unitvportal.com.br/planos/semestral</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.unitvportal.com.br/planos/anual</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -51,12 +69,18 @@
   </url>
   <url>
     <loc>https://www.unitvportal.com.br/blog</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Artigos Estratégicos do Blog (Cauda Longa SEO - Mais recentes primeiro) -->
+  <url>
+    <loc>https://www.unitvportal.com.br/blog/onde-comprar-recarga-unitv-online-renovar-acesso</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://www.unitvportal.com.br/blog/unitv-preco-planos-e-como-contratar</loc>
     <lastmod>2026-12-10</lastmod>

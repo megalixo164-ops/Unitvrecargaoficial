@@ -90,14 +90,22 @@ export const BlogIndexPage: React.FC = () => {
     'Avaliação e Recursos',
   ];
 
-  const filteredPosts = BLOG_POSTS.filter((post) => {
-    const matchesCat = selectedCategory === 'Todos' || post.category === selectedCategory;
-    const matchesQuery =
-      searchQuery.trim() === '' ||
-      post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      post.excerpt.toLowerCase().includes(searchQuery.toLowerCase());
-    return matchesCat && matchesQuery;
-  });
+  const filteredPosts = [...BLOG_POSTS]
+    .sort((a, b) => {
+      const pubDiff = b.publishedAt.localeCompare(a.publishedAt);
+      if (pubDiff !== 0) return pubDiff;
+      const updDiff = b.updatedAt.localeCompare(a.updatedAt);
+      if (updDiff !== 0) return updDiff;
+      return Number(b.id) - Number(a.id);
+    })
+    .filter((post) => {
+      const matchesCat = selectedCategory === 'Todos' || post.category === selectedCategory;
+      const matchesQuery =
+        searchQuery.trim() === '' ||
+        post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        post.excerpt.toLowerCase().includes(searchQuery.toLowerCase());
+      return matchesCat && matchesQuery;
+    });
 
   const breadcrumbs = [
     { name: 'Início', path: '/' },
